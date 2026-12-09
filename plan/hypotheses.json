@@ -1,0 +1,112 @@
+{
+  "_comment": "The falsifiable hypotheses and the pre-declared objects, locked before any Layer A statistic was computed on real athlete identities. Transcribed from the analysis plan sections 2 and 4.9. Every hypothesis is reported with its effect size, a 95% bootstrap CI and the pre-declared detection floor, whatever the outcome.",
+
+  "notation": {
+    "drill": "d",
+    "year": "y, one of 2023, 2024, 2025",
+    "position_class": "p, the combine_position of combine_results.csv"
+  },
+
+  "H1": {
+    "name": "cross-year measurement invariance",
+    "role": "primary",
+    "null": "For every drill d and every year pair, all of the following are statistically indistinguishable across years: (i) athlete coverage per drill; (ii) attempt-level recorded duration; (iii) within-position class mean and class SD of each standardized drill metric; (iv) within-position rank correlation between year pairs.",
+    "alternative": "At least one drill shows a systematic, statistically supported cross-year shift in (i)-(iv).",
+    "falsification": "A drill is flagged only when the pre-registered rule in the verdict rules fires. An eyeballed difference is not a finding.",
+    "consequence_if_null": "The writeup's headline is a null: the Combine tracking battery is comparable across 2023-2025 at the resolution we test, with these documented exceptions. The artifact becomes the standardised protocol, the coverage table, and the sample sizes other teams' downstream questions need."
+  },
+
+  "H2": {
+    "name": "comparability verdicts have consequences",
+    "role": "secondary",
+    "null": "Flagging a drill as non-comparable does not change anything downstream: the drill's cross-year coefficient is materially the same as green drills'.",
+    "alternative": "A drill flagged non-comparable shows a materially smaller cross-year coefficient than green drills.",
+    "effect_size_threshold_sd": 0.10,
+    "interval": "95% bootstrap CI excluding 0",
+    "model": "metric ~ year + position class + other-green-drill-metrics, with an interaction between year and the drill's non-comparability flag",
+    "used_only_with": ["H2", "H3"]
+  },
+
+  "H3": {
+    "name": "the green-drill ranking is decision-stable",
+    "role": "secondary",
+    "null": "The information ranking of green drills is not stable under leave-one-draft-year-out re-estimation (Spearman rho between the full-sample ranking and each LODO ranking < 0.6).",
+    "alternative": "The ranking is stable (rho >= 0.6 in every LODO fold).",
+    "stability_threshold": 0.60,
+    "consequence_if_null": "No recommended three-drill shortlist is published. The instability is the result, together with the sample size a stable ranking would need.",
+    "lodo_never_used_for": "out-of-sample predictive performance of Combine traits"
+  },
+
+  "H4": {
+    "name": "Layer A' minimum game-side linkage",
+    "role": "gate satisfaction",
+    "null": "No drill is flagged red/yellow, OR the flagged drill produces zero rank inversions between the 'unaffected drills only' and 'flagged drill included' rankings.",
+    "alternative": "At least one flagged drill inverts the Combine-derived ranking of at least 1 athlete, and those athletes' pre-declared regular-season outcome distribution is reported alongside.",
+    "A_prime_1": {
+      "name": "measurement-side rank inversion cost of a comparability flag",
+      "computation": "For the flagged drill, count the athletes whose Combine-derived ranking inverts depending on whether the flagged drill is included, and report the distribution of their regular-season in-game movement alongside the rank change.",
+      "descriptive_only": true
+    },
+    "A_prime_2": {
+      "name": "within-position-class association between a green drill's measurement and regular-season in-game top speed",
+      "computation": "For every drill Layer A judged green: the within-position-class Spearman rho between the drill's athlete-level measurement and the athlete's regular-season in-game top speed, with a bootstrap CI and the athlete count.",
+      "no_model": true,
+      "no_out_of_sample_r2": true,
+      "no_scouting_score": true,
+      "no_prediction_claim": true
+    },
+    "null_rule": "A'-2 is computed and reported whatever it shows. If no association is detectable, the writeup says so, with the effect size, its interval and the smallest effect that could have been detected."
+  },
+
+  "pre_declared_objects": {
+    "outcome_metric": {
+      "name": "athlete-level regular-season in-game top speed",
+      "definition": "the 95th percentile of the in-game speed series, regular-season plays only",
+      "source_files": ["game_tracking_2023.csv", "game_tracking_2024.csv", "game_tracking_2025.csv"],
+      "speed_column": "s",
+      "fallback_if_unavailable": "in-game mean acceleration magnitude",
+      "season_scope": {
+        "primary": "regular season only",
+        "secondary": "preseason and postseason enter only as clearly labelled supporting analyses and cannot displace the primary",
+        "why": "Gate 1's own text asks the writeup to link regular-season NFL game performance."
+      },
+      "host_permission": {
+        "thread": 760644,
+        "verbatim": [
+          "Yes -- that would qualify as a performance outcome.",
+          "Using in game movement such as speed or acceleration is fine to use as an outcome metric."
+        ]
+      }
+    },
+    "A_prime_1_drill_rule": "If any drill is red or yellow, take the one whose drill_type sorts first in the frozen drills.lock.json order; if none is flagged, A'-1 reports H4-null and only A'-2 runs.",
+    "A_prime_1_drill_order": "the drill_type field of plan/drills.lock.json, sorted ascending, then the drill_name within a drill_type, sorted ascending",
+    "computation": "as described in A'-1 and A'-2, per drill and per draft year"
+  },
+
+  "cohorts": {
+    "layer_A": {
+      "n": 510,
+      "definition": "all prospects in the competition data",
+      "why": "Layer A audits whether the measurement protocol was the same across drafts, so every athlete's measurements count and no game-side data is involved."
+    },
+    "layer_A_prime": {
+      "n": 497,
+      "definition": "the prospects who have on-field plays",
+      "why": "The other 13 have no game-side outcome to link to.",
+      "excluded_13_named_in": "analysis plan section 3"
+    }
+  },
+
+  "never_computed": {
+    "statement": "Layer A' fits no model, reports no out-of-sample R2, produces no scouting score; it uses game-side kinematics only as the outcome side, never as a predictor; it computes no translation coefficient, no reliability ceiling, and no increment over the stopwatch.",
+    "reserved_quantities": [
+      "attempt_to_attempt_reliability",
+      "split_half_reliability",
+      "reliability_ceiling",
+      "increment_over_official_stopwatch",
+      "combine_to_game_translation_coefficient",
+      "snaps_required_for_combine_grade_reliability",
+      "draft_market_response"
+    ]
+  }
+}

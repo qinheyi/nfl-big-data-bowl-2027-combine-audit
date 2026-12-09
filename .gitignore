@@ -1,0 +1,13 @@
+# The competition data is CC BY-NC 4.0: the files and every derived table stay local.
+data/
+# The generated stand-in CSVs: regenerate them with fixtures/make_fixture.py
+fixtures/*.csv
+fixtures/THIS_IS_A_SCHEMA_STANDIN.txt
+
+# The internal working notes are not part of the published freeze: they are written
+# for the person running the project, not for a reader of the repository.
+docs/
+
+# The project virtual environment. It carries the Kaggle client, which only
+# downloads the competition files; it is not part of the frozen set.
+.venv/

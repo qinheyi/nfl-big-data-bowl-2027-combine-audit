@@ -1,0 +1,197 @@
+{
+  "_comment": "Every threshold, rule and seed used by the Layer A analysis, locked before any Layer A statistic was computed on real athlete identities. The numbers here are transcribed from the analysis plan (sections 4.9 and 5.2), and they are the only numbers the code is allowed to decide with. Changing any value in this file after the freeze invalidates the freeze and must be logged in CHANGELOG.md.",
+  "freeze": {
+    "layer": "A",
+    "planned_freeze_utc": "2026-12-12T12:00:00Z",
+    "rev4_freeze_utc": "2026-12-20T12:00:00Z",
+    "note": "The first freeze is the plan plus this file plus the drill list plus the code. The second freeze (rev. 4) is made after the first run on real identities and carries its own hash set."
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "interval": "percentile",
+    "stratified_by": "position_class",
+    "clustered_by": "athlete",
+    "seed": 20261210,
+    "comment": "One athlete's attempts move together in a resample, so a single athlete cannot inflate precision. The seed is fixed here so the intervals reproduce exactly.",
+    "seed_note": "the date the estimator was written; any fixed value would do, and it is recorded here so the intervals reproduce exactly"
+  },
+  "multiplicity": {
+    "method": "holm_bonferroni",
+    "family": "drill_x_metric",
+    "applies_to": [
+      "class_mean_shift_sd",
+      "variance_ratio_log",
+      "rank_separation_r"
+    ],
+    "does_not_apply_to": [
+      "coverage",
+      "truncation"
+    ],
+    "comment": "Coverage and truncation are data-integrity checks, not inferential tests, so they are not corrected. The family has three members because the rank criterion needs a significance test of its own: a paired correlation would have had a threshold on its scale, but the rank-biserial correlation between two disjoint cohorts has to be read against a p value, so it joins the family the other two are in.",
+    "family_size": "drill x {class_mean_shift, log_variance_ratio, rank_separation}"
+  },
+  "verdict_rules": {
+    "RED": {
+      "any_of": [
+        {
+          "rule": "coverage_truncated_year",
+          "detail": "coverage in a year < 0.50 * median(coverage of the other two years)"
+        },
+        {
+          "rule": "duration_truncated_at_upper_end",
+          "detail": "p95(attempt duration) in that year < 0.75 * median(p95 of the other two years), or a hard ceiling found by the change-point scan"
+        },
+        {
+          "rule": "class_mean_shift",
+          "detail": "|class_mean_shift_sd| >= 0.30 AND the 95% bootstrap CI excludes 0 AND the shift persists in at least 2 position classes",
+          "threshold": 0.3,
+          "min_persistent_position_classes": 2,
+          "note": "the two-class requirement belongs to this rule only. A year pair with one position class is still computed normally (D14)."
+        },
+        {
+          "rule": "host_named_not_repetition_consistent",
+          "detail": "the drill is one of the two the host names as not repetition-consistent",
+          "drills": [
+            "BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION",
+            "PASS_RUSH_DROP"
+          ],
+          "unconditional": true
+        }
+      ]
+    },
+    "YELLOW": {
+      "any_of": [
+        {
+          "rule": "class_mean_shift",
+          "detail": "|class_mean_shift_sd| >= 0.15 AND the 95% bootstrap CI excludes 0",
+          "threshold": 0.15
+        },
+        {
+          "rule": "variance_ratio",
+          "detail": "|log(variance ratio)| >= 0.20 AND the 95% bootstrap CI excludes 0",
+          "threshold": 0.2
+        },
+        {
+          "rule": "rank_separation",
+          "detail": "|rank_separation_r| >= 0.10 AND the rank-separation test's p value is rejected after the Holm correction",
+          "threshold": 0.1
+        },
+        {
+          "rule": "coverage_low",
+          "detail": "coverage in that year < 0.80 * median(coverage of the other two years)",
+          "threshold": 0.8
+        },
+        {
+          "rule": "single_attempt_athletes",
+          "detail": "more than 40% of that year's athletes in the cell contribute a single attempt",
+          "threshold": 0.4
+        }
+      ]
+    },
+    "GREEN": {
+      "rule": "none_of_the_above"
+    },
+    "precedence": "red > yellow > green; red in any year makes the drill red overall, yellow in any year makes the drill yellow overall"
+  },
+  "cell_rules": {
+    "min_athletes_in_class_for_inferential_rules": 10,
+    "min_athletes_for_any_reported_statistic": 2,
+    "comment": "A position class with fewer than 10 athletes in either year of a pair is reported but excluded from the pass/fail rules, and the exclusion is printed on the face of the table. A year pair needs at least one position class with data; the requirement of two classes applies only to the RED class-mean-shift rule.",
+    "min_position_classes_per_year_pair": 1,
+    "min_classes_for_a_red_class_mean_shift": 2
+  },
+  "truncation_scan": {
+    "change_point_fraction_of_range": 0.15,
+    "min_share_above_the_ceiling": 0.05,
+    "comment": "The change-point scan looks for a hard ceiling in the ordered attempt durations: the largest gap between consecutive values, as a fraction of the range, flagged when it exceeds 0.15 and at least 5% of the cell's attempts sit above it."
+  },
+  "detection_floor": {
+    "power": 0.8,
+    "alpha": 0.05,
+    "two_sided": true,
+    "comment": "The minimum detectable class-mean shift, computed from the observed per-cell variances and the observed n per cell. Reported in the writeup; when it exceeds 0.30 SD for most cells, the writeup says the rules are not powered to detect shifts smaller than that."
+  },
+  "coverage": {
+    "denominator": "athletes of that draft year whose combine_position appears among the participants of the drill in any year",
+    "comment": "The denominator is a property of the drill and not of the year, which is what makes the three years comparable."
+  },
+  "position_class": {
+    "source": "combine_results.csv",
+    "column": "combine_position",
+    "values": [
+      "DB",
+      "DL",
+      "OL",
+      "TE",
+      "WR"
+    ],
+    "comment": "players.csv carries nfl_position with 17 finer values. That is a different variable and is not the stratum. nfl_position is used only for the secondary controlled replication."
+  },
+  "attempt_key": {
+    "fields": [
+      "event_id",
+      "nfl_id",
+      "drill_name",
+      "attempt"
+    ],
+    "comment": "The key carries event_id. Without it the count silently becomes 6,301 instead of the published 6,310."
+  },
+  "duration": {
+    "definition": "max(time) - min(time) over the attempt's rows, time parsed from ISO-8601",
+    "reported_variants": [
+      "player_only",
+      "combined_with_ball"
+    ],
+    "primary": "player_only",
+    "comment": "The three timed drills carry no BALL frames, so the two variants coincide for them and the stopwatch comparison is unaffected."
+  },
+  "athlete_level_metric": {
+    "definition": "median of the athlete's attempt durations within the (drill, draft_year) cell, using the player-only duration",
+    "single_attempt": "that attempt's duration"
+  },
+  "reserved_quantities_never_computed": [
+    "attempt_to_attempt_reliability",
+    "split_half_reliability",
+    "reliability_ceiling",
+    "increment_over_official_stopwatch",
+    "combine_to_game_translation_coefficient",
+    "snaps_required_for_combine_grade_reliability",
+    "draft_market_response"
+  ],
+  "rank_separation": {
+    "statistic": "rank-biserial correlation, 2U/(n1*n2) - 1, computed inside a position class and a year pair on the pooled ranks of the athlete-level metric",
+    "ties": "average ranks",
+    "p_value": "Mann-Whitney normal approximation with continuity correction",
+    "why_not_a_paired_correlation": "The three draft cohorts are disjoint: no athlete was measured in two drafts. A paired Spearman rho between two years is therefore not defined, and a threshold of 0.80 on it would have no meaning.",
+    "threshold_calibration": "For two equally sized normal cohorts whose means differ by delta standard deviations, the rank-biserial correlation is 2*Phi(delta/sqrt(2)) - 1. Inverting: delta = 0.15 SD gives r = 0.085, delta = 0.30 SD gives r = 0.168, and r = 0.10 corresponds to delta = 0.178 SD. The bar of 0.10 therefore sits between the 0.15 and 0.30 standard deviation bars of the two other rules, so the three inferential rules are on one scale.",
+    "column": "rank_separation_r, taken as the largest absolute value across the year pairs",
+    "auxiliary": "the old paired correlation is kept in the appendix as a secondary scale and is labelled as such"
+  },
+  "constants": {
+    "DEFAULT_SEED": 20261210,
+    "N_BOOTSTRAP": 2000,
+    "ALPHA": 0.05,
+    "CI_LOW_FRACTION": 0.025,
+    "CI_HIGH_FRACTION": 0.975,
+    "DETECTION_POWER": 0.8,
+    "MIN_POSITION_CLASSES_PER_PAIR": 1,
+    "FLOAT_TOLERANCE": 1e-06,
+    "shift_red": 0.3,
+    "shift_yellow": 0.15,
+    "variance_ratio_yellow": 0.2,
+    "rank_separation_yellow": 0.1,
+    "coverage_red_ratio": 0.5,
+    "coverage_yellow_ratio": 0.8,
+    "single_attempt_yellow_share": 0.4,
+    "min_class_size": 10,
+    "min_classes_for_red_shift": 2,
+    "censoring_p95_ratio": 0.75,
+    "changepoint_gap_ratio": 0.15,
+    "changepoint_min_mass": 0.05,
+    "HOLM_FAMILY_METRICS": [
+      "class_mean_shift",
+      "log_variance_ratio",
+      "rank_separation"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+# requirements.lock.txt — NFL Big Data Bowl 2027 analysis
+#
+# The frozen analysis set has NO third-party Python dependency.
+#
+# Every script under src/ imports only the Python standard library. The single
+# interpreter requirement is Python 3.9 (the version the numbers were produced on
+# is recorded in plan/environment.md).
+#
+# There is deliberately no pinned numpy, no pinned scipy and no pinned pandas:
+# a bootstrap interval that can change because a dependency was upgraded is not
+# a reproducible number, and the whole point of the freeze is that the same
+# code on the same interpreter gives the same digits.
+#
+# `kaggle` (1.7.4.5) is used only to download the competition archive and is
+# installed in the project virtual environment, which is not part of the frozen
+# set. It is listed below for completeness, marked as not-an-analysis-dependency.
+#
+# kaggle==1.7.4.5        # download only; not imported by any analysis script
+#
+# --- standard library modules used, for the record ---
+# argparse, collections, csv, datetime, hashlib, itertools, json, math, os,
+# random, re, shutil, statistics, sys, tempfile, unittest
