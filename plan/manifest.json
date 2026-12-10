@@ -1,5 +1,5 @@
 {
-  "manifest_sha256": "3d472178349be4006569f3ee478539ccc2a04dd3b45890606541bffced1c5dca",
+  "manifest_sha256": "a91c518c937a4c1f7d7c9af5e157e0e4c62888bde8c1b9095875a3e92832abb8",
   "manifest_sha256_of": "plan/manifest.sha256",
   "file_count": 27,
   "frozen_paths": [
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "e046fe9e11f244457f01c4087428219dc281994c02657d01080b2489bad17460",
-      "bytes": 12738
+      "sha256": "6b206039fcbc35b07f1060e50334142284c277398b5e940442111d2b1726ab9a",
+      "bytes": 14383
     },
     {
       "path": "README.md",
@@ -68,8 +68,8 @@
     },
     {
       "path": "src/02b_reconcile_row_counts.py",
-      "sha256": "29338597baa6c47fe998c7dbb0c276a566eb20932c7667c4938ae384a21b8bb5",
-      "bytes": 20812
+      "sha256": "53433ff732dc1c49f7257881d2bf4c37de2760aacda72acacc7d087c5ddb010d",
+      "bytes": 21500
     },
     {
       "path": "src/03_check_stopwatch.py",

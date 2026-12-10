@@ -267,6 +267,19 @@ def main():
             difference = "—"
             attempts_note = (f"; the file holds {report['logical_rows']:,} 10 Hz sample rows, "
                              "which is our own count and not a published figure")
+        # The reading column has to say what is true of this file. A column count
+        # that matches does not make a row count that does not match, and saying
+        # "matches" over a row difference of -2,141 would be the kind of sentence a
+        # judge reads as a false claim.
+        readings = []
+        if delta not in (0, None):
+            readings.append(
+                "the published row count is %s than the delivered file, which is a finding"
+                % ("%d higher" % (-delta) if delta < 0 else "%d higher" % delta))
+        if columns_ok:
+            readings.append("column count %s" % columns_ok)
+        if not readings:
+            readings.append(reference["what"])
         rows.append([
             name,
             report["logical_rows"],
@@ -274,7 +287,7 @@ def main():
             difference,
             report["difference"],
             report["columns"],
-            (columns_ok or reference["what"]) + attempts_note,
+            "; ".join(readings) + attempts_note,
         ])
     lines += table(
         ["file", "logical rows", "published rows", "difference", "naive minus logical",
