@@ -17,6 +17,7 @@ PY=${PYTHON:-python3}
 "$PY" "$HERE/src/04_check_drill_coverage.py"
 "$PY" "$HERE/src/05_check_entity_aliases.py"
 "$PY" "$HERE/src/06_build_data_dictionary.py"
+"$PY" "$HERE/src/12_check_units.py"
 "$PY" "$HERE/src/check_leakage.py"
 
 printf '\n[run_all] reports written to %s\n' "$HERE/reports"

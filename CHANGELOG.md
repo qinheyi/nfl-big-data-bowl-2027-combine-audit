@@ -123,7 +123,75 @@ stand-in data never exercised them, because the stand-in used a made-up column l
 | `05_check_entity_aliases.py` | the candidate `name` matched `drill_name`, so the alias check compared 56 drill names as if they were player names | a partial match now needs a candidate of at least five characters and a match on a token boundary |
 | `05_check_entity_aliases.py` | the official name column is `display_name`, which was not in the candidate list, so the alias check ran against **no names at all** | `display_name` was added to the candidate list. With it, the check found that **two athletes share a name**: `anthony johnson` (ids 56107, 56629) and `leonard taylor` (ids 56363, 57434) — and one of the two Leonards is among the 13 prospects who never took the field. That is the concrete case for joining on `nfl_id` and never on the name |
 
-### 2026-12-10 — the leakage self-check is green apart from one legitimate finding
+### 2026-12-11 — three new forum threads, one of them the host's, and what they changed
+
+A daily sweep of the competition discussion list found three threads we had not read.
+All three are now read verbatim in `competitions/nfl-new-threads-verbatim-2026-12-11.md`.
+
+**1. The host says the released file is a selection (discussion 762970).**
+Tom Bliss, verbatim: `Attempts with poor/unusable tracking data are not included in the
+data.` → **the 6,310 attempts are the attempts that survived the release, not the
+attempts that were run.** This changes how Layer A's coverage number has to be read: a
+year with lower coverage may be a year with more attempts dropped for tracking quality
+rather than a year with a different measurement protocol, and the released files cannot
+separate the two. The plan now says so in §3 and §4.2, and §5.2 gains a **reporting
+requirement** — a coverage flag has to be published next to the alternative explanation.
+
+**The thresholds did not move.** The 50% and 80% coverage thresholds were fixed on
+2026-12-05, before any of this data existed, and §7.1 item 8 forbids changing a verdict
+threshold after verdicts are computed. Changing them now, after the coverage table has
+been produced, is exactly the thing this log exists to prevent. The flag is unchanged;
+what is added is the sentence that has to accompany it.
+
+**2. A participant measured the `dis` column, and we measured it too (discussion 764565).**
+papajams reports that `dis` is in metres in `combine_tracking.csv` while `x`/`y` are in
+yards, and that the game-tracking file uses yards for both. **The host did not reply to
+that thread — zero comments — so it is a third-party measurement and not an official
+statement, and it is cited that way everywhere.**
+
+`src/12_check_units.py` now tests the same claim against the delivered file, and it is
+in the pipeline. Two results, and they are not the same result:
+
+- **`dis` is not the raw per-frame coordinate step.** Reading the frames of a
+  forty-yard dash directly: `dis` climbs and then plateaus at about 0.035 per frame
+  while the coordinate step keeps growing past 0.5. A quantity that stops growing while
+  the athlete keeps accelerating is neither a per-frame nor a cumulative distance in the
+  athlete's frame. It is a smoothed displacement.
+- **On the straight-line drill the metres reading is reproduced.** For the forty-yard
+  dash, where the path rebuilt from `x`/`y` equals the net displacement, the median
+  `sum(dis) / path(x,y)` over 793 attempts is **0.9114** against **0.9144** for
+  metres-to-yards — our own measurement reproduces the third-party claim by 0.003.
+
+**Where the test stops.** For the direction-changing drills the same ratio is far below
+both candidates (0.34 to 0.64), and that is **not** evidence about units: the path
+rebuilt from `x`/`y` is inflated by tracking noise on every short step, and those drills
+have many short steps. **The unit of `dis` in the curved drills is not settled, and the
+plan does not claim it is.** Layer A is unaffected either way — its metric is a duration,
+and a duration has no unit to mix up — but any path-length feature built from `dis` must
+be checked against the same file's `x`/`y` before it is compared with a displacement
+taken from `x`/`y`. The companion observation is checked too: `dir` at near-zero speed is
+noise, with the largest per-frame heading change at **180 degrees** (1,800 degrees per
+second at 10 Hz) while the athlete moves slower than 1 yd/s, so any angular feature
+needs a stated speed floor.
+
+**3. A new neighbour appeared two days ago (discussion 766074).** WOOSUNG YOON's
+"Beyond The Ball" publishes the **Athletic Transfer Index**: how far a rookie's actual
+off-ball impact beats their Combine projection, within-position z-score, with a
+seven-athlete leaderboard. This is the closest published neighbour to our Layer A′, and
+it was posted after our boundary analysis was compiled. The plan now has **§9.8e**,
+which names it, sets out the difference object by object — composite index and
+leaderboard against a descriptive association with an interval; a projection against no
+model, no score and no prediction — and states what we must not do: not describe A′-2
+as novel in this field of comparison, not reuse their name, formula or index, not
+publish a per-athlete table of the same kind, and not ignore the post.
+
+### 2026-12-11 — the freeze set grew by one script
+
+`src/12_check_units.py` joins the pipeline and the frozen set. The frozen set is now 28
+files. Its manifest hash is recomputed and the new value is the one the freeze commit
+will cite.
+
+
 
 After the window fix the audit reports **one** high-severity finding, and it is the finding
 the check exists to make: `player_career_successes.csv` holds five outcome columns, and

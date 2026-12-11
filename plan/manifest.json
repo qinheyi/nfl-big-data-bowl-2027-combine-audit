@@ -1,7 +1,7 @@
 {
-  "manifest_sha256": "a91c518c937a4c1f7d7c9af5e157e0e4c62888bde8c1b9095875a3e92832abb8",
+  "manifest_sha256": "c81b1f3daac812c9e060857d22c449af91ac4a6a1a5c05a3f0edfd241c38c612",
   "manifest_sha256_of": "plan/manifest.sha256",
-  "file_count": 27,
+  "file_count": 28,
   "frozen_paths": [
     "CHANGELOG.md",
     "README.md",
@@ -18,8 +18,8 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "6b206039fcbc35b07f1060e50334142284c277398b5e940442111d2b1726ab9a",
-      "bytes": 14383
+      "sha256": "e058faf16c1c293f1f8d079dc3d8f9d0c6418fd50f516511b5e274992f2f047b",
+      "bytes": 18925
     },
     {
       "path": "README.md",
@@ -28,8 +28,8 @@
     },
     {
       "path": "plan/analysis_plan.md",
-      "sha256": "4fe57e12a5c67c383e3795e56009a572cd2bdf4d17c0938963a0a110d378fb66",
-      "bytes": 174068
+      "sha256": "156cb646e4d54110086b218721099c93b25d7dcea80922910a6dda51ddbec3d1",
+      "bytes": 184308
     },
     {
       "path": "plan/drills.lock.json",
@@ -102,6 +102,11 @@
       "bytes": 7202
     },
     {
+      "path": "src/12_check_units.py",
+      "sha256": "05c81364e0cfc23dd519c6bcfee98072558f2cd561b543ca1394989ad422c81a",
+      "bytes": 15703
+    },
+    {
       "path": "src/check_leakage.py",
       "sha256": "414f22dd7d600287b2489a20b5e73a2eeaafb4ba32b5b61a27bbabe689eccabe",
       "bytes": 37704
@@ -143,8 +148,8 @@
     },
     {
       "path": "src/run_all.sh",
-      "sha256": "e32011ff59cc0ae55c3984efcd82410f28040bfecc5a85d06d4a65a4a96f50cb",
-      "bytes": 750
+      "sha256": "52ce61f50453ab7669aafb6ebf52b6c7f80bbfe54de64a8fb012b20df8575379",
+      "bytes": 786
     },
     {
       "path": "tests/test_layer_a.py",
