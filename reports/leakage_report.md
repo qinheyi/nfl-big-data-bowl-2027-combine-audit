@@ -4,7 +4,7 @@ Four checks, because the price of a leak is not a docked point but a voided subm
 
 ## 1. Time leakage
 
-The Combine is measured in February of the draft year. The rookie season of that class runs from September of the same year into January. Any frame outside the Combine window, or any outcome measured after it, is a time leak.
+The Combine is measured in a window in late February and early March of the draft year. The rookie season of that class runs from September of the same year into January. Any frame outside the Combine window, or any outcome measured after it, is a time leak.
 
 | draft class | Combine window | rookie season window | Combine files | first frame | last frame | frames outside the Combine window |
 | --- | --- | --- | --- | --- | --- | --- |

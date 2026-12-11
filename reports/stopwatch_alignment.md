@@ -18,7 +18,7 @@ The host's statement (forum post 751371): the tracking frames cover a whole dril
 ### combine_tracking.csv
 
 - - player_id: used 'nfl_id'
-- - player_name: used 'drill_name' by partial match for 'name'
+- - player_name: none of ['player_name', 'name', 'player_full_name'] found in combine_tracking.csv
 - - attempt_id: used 'attempt'
 - - event_id: used 'event_id'
 - - frame_id: none of ['frame_id', 'frame', 'frame_num'] found in combine_tracking.csv
@@ -35,7 +35,7 @@ The host's statement (forum post 751371): the tracking frames cover a whole dril
 - - attempt key: player + event_id + drill_name + attempt
 - - shape: frames per attempt
 - - player_id: used 'nfl_id'
-- - player_name: used 'drill_name' by partial match for 'name'
+- - player_name: none of ['player_name', 'name', 'player_full_name'] found in combine_tracking.csv
 - - attempt_id: used 'attempt'
 - - event_id: used 'event_id'
 - - frame_id: none of ['frame_id', 'frame', 'frame_num'] found in combine_tracking.csv

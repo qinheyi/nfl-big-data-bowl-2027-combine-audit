@@ -67,21 +67,21 @@ Where the non official count still appears in this project's documents, and whet
 
 | document | line | what it says |
 | --- | --- | --- |
-| competitions/nfl-cut1-analysis-plan.md | 131 | - **Each number carries its owner, and we never merge them into one:** **6,310** is the official **attempt** count of `combine_tracking.csv` (Data page) — **not |
-| competitions/nfl-cut1-analysis-plan.md | 151 | - **What "6,310" actually is, settled by counting.** The tracking file holds one row per 10 Hz tracking sample, so its row count is not the published figure. Th |
-| competitions/nfl-cut1-analysis-plan.md | 245 | **D2 — Attempt.** An attempt is a distinct `(event_id, nfl_id, drill_name, attempt)` group of rows. This is the definition that reproduces the published 6,310 ( |
-| competitions/nfl-cut1-analysis-plan.md | 524 | Their artifact is a public discussion post, *"My entry — what the acceleration curve doesn't add beyond the 40-yard dash"*, with **his own count of 6,301 featur |
-| competitions/nfl-cut1-analysis-plan.md | 525 | **Overlap:** both of us work at attempt level — we over the file's 6,310 attempts, he over the 6,301 he featurised — and both may report nulls. Their null is ab |
+| competitions/nfl-cut1-analysis-plan.md | 133 | - **Each number carries its owner, and we never merge them into one:** **6,310** is the official **attempt** count of `combine_tracking.csv` (Data page) — **not |
+| competitions/nfl-cut1-analysis-plan.md | 153 | - **What "6,310" actually is, settled by counting.** The tracking file holds one row per 10 Hz tracking sample, so its row count is not the published figure. Th |
+| competitions/nfl-cut1-analysis-plan.md | 249 | **D2 — Attempt.** An attempt is a distinct `(event_id, nfl_id, drill_name, attempt)` group of rows. This is the definition that reproduces the published 6,310 ( |
+| competitions/nfl-cut1-analysis-plan.md | 546 | Their artifact is a public discussion post, *"My entry — what the acceleration curve doesn't add beyond the 40-yard dash"*, with **his own count of 6,301 featur |
+| competitions/nfl-cut1-analysis-plan.md | 547 | **Overlap:** both of us work at attempt level — we over the file's 6,310 attempts, he over the 6,301 he featurised — and both may report nulls. Their null is ab |
 | competitions/nfl-host-verbatim.md | 81 | > `I featurised all 6,301 tracked attempts across 510 prospects and tested four pre-declared hypotheses — playing time, success rate, availability, and explosiv |
 | competitions/nfl-host-verbatim.md | 83 | - **口径提醒**：`6,301` 是**他自己的计数**（官方 Data 页为 6,310 attempts），引用时要说清是参与者的计数；四个假设的**名字**现在有逐字依据（playing time / success rate / availability / explosive-play rate），不是二 |
 | competitions/nfl-bdb-2027-brief.md | 14 | | 同上但**去掉** `event_id` | 6,301 | — | 与 Teneti 的 6,301 同源；官方 6,310 多的那 9 个是跨 event 的 | |
 | competitions/nfl-bdb-2027-brief.md | 160 | - **可用特征**：combine_tracking **6,310 attempts**（官方 Data 页数；此前本简报写的 6,301 为旧口径）× **原表 14 列**（我们提取后的特征表 24 列，与公开 notebook 日志 `event features: 6310 attempts x 24 co |
 | competitions/nfl-bdb-2027-brief.md | 234 | | My entry — what the acceleration curve doesn't add beyond the 40-yard dash | https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/discussion/760108 | Di |
-| nfl/plan/analysis_plan.md | 131 | - **Each number carries its owner, and we never merge them into one:** **6,310** is the official **attempt** count of `combine_tracking.csv` (Data page) — **not |
-| nfl/plan/analysis_plan.md | 151 | - **What "6,310" actually is, settled by counting.** The tracking file holds one row per 10 Hz tracking sample, so its row count is not the published figure. Th |
-| nfl/plan/analysis_plan.md | 245 | **D2 — Attempt.** An attempt is a distinct `(event_id, nfl_id, drill_name, attempt)` group of rows. This is the definition that reproduces the published 6,310 ( |
-| nfl/plan/analysis_plan.md | 524 | Their artifact is a public discussion post, *"My entry — what the acceleration curve doesn't add beyond the 40-yard dash"*, with **his own count of 6,301 featur |
-| nfl/plan/analysis_plan.md | 525 | **Overlap:** both of us work at attempt level — we over the file's 6,310 attempts, he over the 6,301 he featurised — and both may report nulls. Their null is ab |
+| nfl/plan/analysis_plan.md | 133 | - **Each number carries its owner, and we never merge them into one:** **6,310** is the official **attempt** count of `combine_tracking.csv` (Data page) — **not |
+| nfl/plan/analysis_plan.md | 153 | - **What "6,310" actually is, settled by counting.** The tracking file holds one row per 10 Hz tracking sample, so its row count is not the published figure. Th |
+| nfl/plan/analysis_plan.md | 249 | **D2 — Attempt.** An attempt is a distinct `(event_id, nfl_id, drill_name, attempt)` group of rows. This is the definition that reproduces the published 6,310 ( |
+| nfl/plan/analysis_plan.md | 546 | Their artifact is a public discussion post, *"My entry — what the acceleration curve doesn't add beyond the 40-yard dash"*, with **his own count of 6,301 featur |
+| nfl/plan/analysis_plan.md | 547 | **Overlap:** both of us work at attempt level — we over the file's 6,310 attempts, he over the 6,301 he featurised — and both may report nulls. Their null is ab |
 | nfl/data/shuffled/_pipeline_dry_run/reports/dry_run_row_count_reconciliation.md | 45 | | 6,301 | Dilip Teneti's own count of the attempts he featurised, from his discussion post 760108 (`I featurised all 6,301 tracked attempts across 510 prospects |
 | nfl/data/shuffled/_pipeline_dry_run/reports/dry_run_row_count_reconciliation.md | 48 | - The other two numbers come from two different contestants, and their scopes are different. 6,301 is the number of attempts Dilip Teneti says he featurised in  |
 | nfl/data/shuffled/_pipeline_dry_run/reports/dry_run_row_count_reconciliation.md | 58 | | nfl_id + drill_name + attempt | 6,301 | |
@@ -91,37 +91,49 @@ Where the non official count still appears in this project's documents, and whet
 | nfl/reports/row_count_reconciliation.md | 45 | | 6,301 | Dilip Teneti's own count of the attempts he featurised, from his discussion post 760108 (`I featurised all 6,301 tracked attempts across 510 prospects |
 | nfl/reports/row_count_reconciliation.md | 48 | - The other two numbers come from two different contestants, and their scopes are different. 6,301 is the number of attempts Dilip Teneti says he featurised in  |
 | nfl/reports/row_count_reconciliation.md | 58 | | nfl_id + drill_name + attempt | 6,301 | |
-| nfl/reports/row_count_reconciliation.md | 72 | | competitions/nfl-cut1-analysis-plan.md | 483 | Their artifact is a public discussion post, *"My entry — what the acceleration curve doesn't add beyond the 40- |
-| nfl/reports/row_count_reconciliation.md | 73 | | competitions/nfl-cut1-analysis-plan.md | 484 | **Overlap:** both of us work at attempt level — we over the file's 6,310 attempts, he over the 6,301 he featuri |
-| nfl/reports/row_count_reconciliation.md | 74 | | competitions/nfl-host-verbatim.md | 81 | > `I featurised all 6,301 tracked attempts across 510 prospects and tested four pre-declared hypotheses — playing tim |
-| nfl/reports/row_count_reconciliation.md | 75 | | competitions/nfl-host-verbatim.md | 83 | - **口径提醒**：`6,301` 是**他自己的计数**（官方 Data 页为 6,310 attempts），引用时要说清是参与者的计数；四个假设的**名字**现在有逐字依据（playing time / success rat |
-| nfl/reports/row_count_reconciliation.md | 76 | | competitions/nfl-bdb-2027-brief.md | 133 | - **可用特征**：combine_tracking **6,310 attempts**（官方 Data 页数；此前本简报写的 6,301 为旧口径）× **原表 14 列**（我们提取后的特征表 24 列，与公开 noteb |
-| nfl/reports/row_count_reconciliation.md | 78 | | nfl/reports/row_count_reconciliation.md | 43 | | 6,301 | Dilip Teneti's own count of the attempts he featurised, from his discussion post 760108 (`I featurise |
-| nfl/reports/row_count_reconciliation.md | 79 | | nfl/reports/row_count_reconciliation.md | 46 | - The other two numbers come from two different contestants, and their scopes are different. 6,301 is the numbe |
-| nfl/reports/row_count_reconciliation.md | 82 | | nfl/reports/row_count_reconciliation.md | 63 | | competitions/nfl-cut1-analysis-plan.md | 457 | **Overlap:** both of us work at attempt level — we over the fi |
-| nfl/reports/row_count_reconciliation.md | 83 | | nfl/reports/row_count_reconciliation.md | 64 | | competitions/nfl-host-verbatim.md | 81 | > `I featurised all 6,301 tracked attempts across 510 prospects and  |
-| nfl/reports/row_count_reconciliation.md | 84 | | nfl/reports/row_count_reconciliation.md | 65 | | competitions/nfl-host-verbatim.md | 83 | - **口径提醒**：`6,301` 是**他自己的计数**（官方 Data 页为 6,310 attempts），引用时要说清是参与者 |
-| nfl/reports/row_count_reconciliation.md | 85 | | nfl/reports/row_count_reconciliation.md | 66 | | competitions/nfl-bdb-2027-brief.md | 133 | - **可用特征**：combine_tracking **6,310 attempts**（官方 Data 页数；此前本简报写的  |
-| nfl/reports/row_count_reconciliation.md | 86 | | nfl/reports/row_count_reconciliation.md | 68 | | nfl/reports/row_count_reconciliation.md | 45 | | 6,301 | Dilip Teneti's own count of the attempts he featuris |
-| nfl/reports/row_count_reconciliation.md | 87 | | nfl/reports/row_count_reconciliation.md | 69 | | nfl/reports/row_count_reconciliation.md | 48 | - The other two numbers come from two different contestants, a |
-| nfl/reports/row_count_reconciliation.md | 89 | | nfl/reports/row_count_reconciliation.md | 73 | | nfl/reports/row_count_reconciliation.md | 60 | | competitions/nfl-host-verbatim.md | 81 | > `I featurised all |
-| nfl/reports/row_count_reconciliation.md | 90 | | nfl/reports/row_count_reconciliation.md | 74 | | nfl/reports/row_count_reconciliation.md | 61 | | competitions/nfl-host-verbatim.md | 83 | - **口径提醒**：`6,301`  |
-| nfl/reports/row_count_reconciliation.md | 92 | | nfl/reports/row_count_reconciliation.md | 76 | | nfl/reports/row_count_reconciliation.md | 64 | | nfl/reports/row_count_reconciliation.md | 43 | | 6,301 | Dil |
-| nfl/reports/row_count_reconciliation.md | 95 | | nfl/reports/row_count_reconciliation.md | 80 | | nfl/reports/row_count_reconciliation.md | 69 | | nfl/reports/row_count_reconciliation.md | 58 | | competition |
-| nfl/reports/row_count_reconciliation.md | 96 | | nfl/reports/row_count_reconciliation.md | 82 | | nfl/reports/row_count_reconciliation.md | 71 | | nfl/reports/row_count_reconciliation.md | 61 | | nfl/reports |
-| nfl/reports/row_count_reconciliation.md | 100 | | nfl/reports/row_count_reconciliation.md | 90 | | nfl/reports/row_count_reconciliation.md | 85 | | reports/daily-2026-12-05.md | 25 | - **修掉三处归属错误**：6,301 是参赛者 |
-| nfl/reports/row_count_reconciliation.md | 102 | | nfl/reports/row_count_reconciliation.md | 92 | | nfl/reports/row_count_reconciliation.md | 87 | | reports/daily-2026-12-06.md | 48 | - `combine_tracking.csv`： |
-| nfl/reports/row_count_reconciliation.md | 103 | | nfl/reports/row_count_reconciliation.md | 93 | | nfl/reports/row_count_reconciliation.md | 88 | | reports/daily-2026-12-07.md | 47 | - `combine_tracking.csv`： |
-| nfl/reports/row_count_reconciliation.md | 104 | | nfl/reports/row_count_reconciliation.md | 94 | | reports/daily-2026-12-05.md | 25 | - **修掉三处归属错误**：6,301 是参赛者 Teneti 自己 featurise 的 attempt 数（不是文件行数，官方是 6,310 |
-| nfl/reports/row_count_reconciliation.md | 105 | | nfl/reports/row_count_reconciliation.md | 95 | | reports/daily-2026-12-05.md | 57 | - `combine_tracking.csv` 官方口径：**6,310 attempts × 14 列**；"24 列"是我们提取后的特征列数； |
-| nfl/reports/row_count_reconciliation.md | 106 | | nfl/reports/row_count_reconciliation.md | 96 | | reports/daily-2026-12-06.md | 48 | - `combine_tracking.csv`：**6,310 attempts × 14 列**；"24 列"是提取后的特征列数；"6,301" |
-| nfl/reports/row_count_reconciliation.md | 107 | | nfl/reports/row_count_reconciliation.md | 97 | | reports/daily-2026-12-07.md | 47 | - `combine_tracking.csv`：**6,310 attempts × 14 列**；"24 列"是提取后的特征列数；"6,301" |
-| nfl/reports/row_count_reconciliation.md | 108 | | nfl/reports/data_profile.md | 187 | | pre_snap_home_team_win_probability | float | 0.0% | 20000+ |  |  |  | 0.488722234964371, 0.925716301426291 | | |
-| nfl/reports/row_count_reconciliation.md | 109 | | reports/daily-2026-12-05.md | 25 | - **修掉三处归属错误**：6,301 是参赛者 Teneti 自己 featurise 的 attempt 数（不是文件行数，官方是 6,310）；24 是 nailong 展开后的特征列数；5.9/11.5/10.0 秒是提问者自报、5.5 |
-| nfl/reports/row_count_reconciliation.md | 110 | | reports/daily-2026-12-05.md | 57 | - `combine_tracking.csv` 官方口径：**6,310 attempts × 14 列**；"24 列"是我们提取后的特征列数；"6,301"是 Teneti 的计数 —— **这三个数是三个不同主体的三个不同的数**。 | |
-| nfl/reports/row_count_reconciliation.md | 111 | | reports/daily-2026-12-06.md | 48 | - `combine_tracking.csv`：**6,310 attempts × 14 列**；"24 列"是提取后的特征列数；"6,301"是 **Dilip Teneti 自己 featurise 的计数**——三个数、三个不同主体。  |
-| nfl/reports/row_count_reconciliation.md | 112 | | reports/daily-2026-12-07.md | 47 | - `combine_tracking.csv`：**6,310 attempts × 14 列**；"24 列"是提取后的特征列数；"6,301"是 **Dilip Teneti 自己 featurise 的计数**——三个数、三个不同主体。  |
-| nfl/reports/row_count_reconciliation.md | 134 | | distinct nfl_id + drill_name + attempt | 6,301 | +0 against the target | |
+| nfl/reports/row_count_reconciliation.md | 73 | | competitions/nfl-cut1-analysis-plan.md | 524 | Their artifact is a public discussion post, *"My entry — what the acceleration curve doesn't add beyond the 40- |
+| nfl/reports/row_count_reconciliation.md | 74 | | competitions/nfl-cut1-analysis-plan.md | 525 | **Overlap:** both of us work at attempt level — we over the file's 6,310 attempts, he over the 6,301 he featuri |
+| nfl/reports/row_count_reconciliation.md | 75 | | competitions/nfl-host-verbatim.md | 81 | > `I featurised all 6,301 tracked attempts across 510 prospects and tested four pre-declared hypotheses — playing tim |
+| nfl/reports/row_count_reconciliation.md | 76 | | competitions/nfl-host-verbatim.md | 83 | - **口径提醒**：`6,301` 是**他自己的计数**（官方 Data 页为 6,310 attempts），引用时要说清是参与者的计数；四个假设的**名字**现在有逐字依据（playing time / success rat |
+| nfl/reports/row_count_reconciliation.md | 77 | | competitions/nfl-bdb-2027-brief.md | 14 | | 同上但**去掉** `event_id` | 6,301 | — | 与 Teneti 的 6,301 同源；官方 6,310 多的那 9 个是跨 event 的 | | |
+| nfl/reports/row_count_reconciliation.md | 78 | | competitions/nfl-bdb-2027-brief.md | 160 | - **可用特征**：combine_tracking **6,310 attempts**（官方 Data 页数；此前本简报写的 6,301 为旧口径）× **原表 14 列**（我们提取后的特征表 24 列，与公开 noteb |
+| nfl/reports/row_count_reconciliation.md | 83 | | nfl/plan/analysis_plan.md | 524 | Their artifact is a public discussion post, *"My entry — what the acceleration curve doesn't add beyond the 40-yard dash"*,  |
+| nfl/reports/row_count_reconciliation.md | 84 | | nfl/plan/analysis_plan.md | 525 | **Overlap:** both of us work at attempt level — we over the file's 6,310 attempts, he over the 6,301 he featurised — and bot |
+| nfl/reports/row_count_reconciliation.md | 85 | | nfl/data/shuffled/_pipeline_dry_run/reports/dry_run_row_count_reconciliation.md | 45 | | 6,301 | Dilip Teneti's own count of the attempts he featurised, from  |
+| nfl/reports/row_count_reconciliation.md | 86 | | nfl/data/shuffled/_pipeline_dry_run/reports/dry_run_row_count_reconciliation.md | 48 | - The other two numbers come from two different contestants, and their  |
+| nfl/reports/row_count_reconciliation.md | 87 | | nfl/data/shuffled/_pipeline_dry_run/reports/dry_run_row_count_reconciliation.md | 58 | | nfl_id + drill_name + attempt | 6,301 | | |
+| nfl/reports/row_count_reconciliation.md | 89 | | nfl/data/shuffled/_pipeline_dry_run/reports/dry_run_row_count_reconciliation.md | 92 | | distinct nfl_id + drill_name + attempt | 6,301 | +0 against the targe |
+| nfl/reports/row_count_reconciliation.md | 90 | | nfl/data/shuffled/_pipeline_dry_run/reports/dry_run_data_profile.md | 187 | | pre_snap_home_team_win_probability | float | 0.0% | 20000+ |  |  |  | 0.48872223 |
+| nfl/reports/row_count_reconciliation.md | 91 | | nfl/reports/row_count_reconciliation.md | 45 | | 6,301 | Dilip Teneti's own count of the attempts he featurised, from his discussion post 760108 (`I featurise |
+| nfl/reports/row_count_reconciliation.md | 92 | | nfl/reports/row_count_reconciliation.md | 48 | - The other two numbers come from two different contestants, and their scopes are different. 6,301 is the numbe |
+| nfl/reports/row_count_reconciliation.md | 93 | | nfl/reports/row_count_reconciliation.md | 58 | | nfl_id + drill_name + attempt | 6,301 | | |
+| nfl/reports/row_count_reconciliation.md | 95 | | nfl/reports/row_count_reconciliation.md | 73 | | competitions/nfl-cut1-analysis-plan.md | 484 | **Overlap:** both of us work at attempt level — we over the fi |
+| nfl/reports/row_count_reconciliation.md | 96 | | nfl/reports/row_count_reconciliation.md | 74 | | competitions/nfl-host-verbatim.md | 81 | > `I featurised all 6,301 tracked attempts across 510 prospects and  |
+| nfl/reports/row_count_reconciliation.md | 97 | | nfl/reports/row_count_reconciliation.md | 75 | | competitions/nfl-host-verbatim.md | 83 | - **口径提醒**：`6,301` 是**他自己的计数**（官方 Data 页为 6,310 attempts），引用时要说清是参与者 |
+| nfl/reports/row_count_reconciliation.md | 98 | | nfl/reports/row_count_reconciliation.md | 76 | | competitions/nfl-bdb-2027-brief.md | 133 | - **可用特征**：combine_tracking **6,310 attempts**（官方 Data 页数；此前本简报写的  |
+| nfl/reports/row_count_reconciliation.md | 99 | | nfl/reports/row_count_reconciliation.md | 78 | | nfl/reports/row_count_reconciliation.md | 43 | | 6,301 | Dilip Teneti's own count of the attempts he featuris |
+| nfl/reports/row_count_reconciliation.md | 100 | | nfl/reports/row_count_reconciliation.md | 79 | | nfl/reports/row_count_reconciliation.md | 46 | - The other two numbers come from two different contestants, a |
+| nfl/reports/row_count_reconciliation.md | 102 | | nfl/reports/row_count_reconciliation.md | 83 | | nfl/reports/row_count_reconciliation.md | 64 | | competitions/nfl-host-verbatim.md | 81 | > `I featurised all |
+| nfl/reports/row_count_reconciliation.md | 103 | | nfl/reports/row_count_reconciliation.md | 84 | | nfl/reports/row_count_reconciliation.md | 65 | | competitions/nfl-host-verbatim.md | 83 | - **口径提醒**：`6,301`  |
+| nfl/reports/row_count_reconciliation.md | 105 | | nfl/reports/row_count_reconciliation.md | 86 | | nfl/reports/row_count_reconciliation.md | 68 | | nfl/reports/row_count_reconciliation.md | 45 | | 6,301 | Dil |
+| nfl/reports/row_count_reconciliation.md | 108 | | nfl/reports/row_count_reconciliation.md | 90 | | nfl/reports/row_count_reconciliation.md | 74 | | nfl/reports/row_count_reconciliation.md | 61 | | competition |
+| nfl/reports/row_count_reconciliation.md | 109 | | nfl/reports/row_count_reconciliation.md | 92 | | nfl/reports/row_count_reconciliation.md | 76 | | nfl/reports/row_count_reconciliation.md | 64 | | nfl/reports |
+| nfl/reports/row_count_reconciliation.md | 112 | | nfl/reports/row_count_reconciliation.md | 100 | | nfl/reports/row_count_reconciliation.md | 90 | | nfl/reports/row_count_reconciliation.md | 85 | | reports/da |
+| nfl/reports/row_count_reconciliation.md | 115 | | nfl/reports/row_count_reconciliation.md | 104 | | nfl/reports/row_count_reconciliation.md | 94 | | reports/daily-2026-12-05.md | 25 | - **修掉三处归属错误**：6,301 是参赛 |
+| nfl/reports/row_count_reconciliation.md | 117 | | nfl/reports/row_count_reconciliation.md | 106 | | nfl/reports/row_count_reconciliation.md | 96 | | reports/daily-2026-12-06.md | 48 | - `combine_tracking.csv` |
+| nfl/reports/row_count_reconciliation.md | 118 | | nfl/reports/row_count_reconciliation.md | 107 | | nfl/reports/row_count_reconciliation.md | 97 | | reports/daily-2026-12-07.md | 47 | - `combine_tracking.csv` |
+| nfl/reports/row_count_reconciliation.md | 119 | | nfl/reports/row_count_reconciliation.md | 108 | | nfl/reports/data_profile.md | 187 | | pre_snap_home_team_win_probability | float | 0.0% | 20000+ |  |  |  |  |
+| nfl/reports/row_count_reconciliation.md | 120 | | nfl/reports/row_count_reconciliation.md | 109 | | reports/daily-2026-12-05.md | 25 | - **修掉三处归属错误**：6,301 是参赛者 Teneti 自己 featurise 的 attempt 数（不是文件行数，官方是 6,31 |
+| nfl/reports/row_count_reconciliation.md | 121 | | nfl/reports/row_count_reconciliation.md | 110 | | reports/daily-2026-12-05.md | 57 | - `combine_tracking.csv` 官方口径：**6,310 attempts × 14 列**；"24 列"是我们提取后的特征列数 |
+| nfl/reports/row_count_reconciliation.md | 122 | | nfl/reports/row_count_reconciliation.md | 111 | | reports/daily-2026-12-06.md | 48 | - `combine_tracking.csv`：**6,310 attempts × 14 列**；"24 列"是提取后的特征列数；"6,301 |
+| nfl/reports/row_count_reconciliation.md | 123 | | nfl/reports/row_count_reconciliation.md | 112 | | reports/daily-2026-12-07.md | 47 | - `combine_tracking.csv`：**6,310 attempts × 14 列**；"24 列"是提取后的特征列数；"6,301 |
+| nfl/reports/row_count_reconciliation.md | 124 | | nfl/reports/row_count_reconciliation.md | 134 | | distinct nfl_id + drill_name + attempt | 6,301 | +0 against the target | | |
+| nfl/reports/row_count_reconciliation.md | 125 | | nfl/reports/data_profile.md | 187 | | pre_snap_home_team_win_probability | float | 0.0% | 20000+ |  |  |  | 0.488722234964371, 0.925716301426291 | | |
+| nfl/reports/row_count_reconciliation.md | 126 | | reports/daily-2026-12-05.md | 25 | - **修掉三处归属错误**：6,301 是参赛者 Teneti 自己 featurise 的 attempt 数（不是文件行数，官方是 6,310）；24 是 nailong 展开后的特征列数；5.9/11.5/10.0 秒是提问者自报、5.5 |
+| nfl/reports/row_count_reconciliation.md | 127 | | reports/daily-2026-12-05.md | 57 | - `combine_tracking.csv` 官方口径：**6,310 attempts × 14 列**；"24 列"是我们提取后的特征列数；"6,301"是 Teneti 的计数 —— **这三个数是三个不同主体的三个不同的数**。 | |
+| nfl/reports/row_count_reconciliation.md | 128 | | reports/daily-2026-12-06.md | 48 | - `combine_tracking.csv`：**6,310 attempts × 14 列**；"24 列"是提取后的特征列数；"6,301"是 **Dilip Teneti 自己 featurise 的计数**——三个数、三个不同主体。  |
+| nfl/reports/row_count_reconciliation.md | 129 | | reports/daily-2026-12-07.md | 47 | - `combine_tracking.csv`：**6,310 attempts × 14 列**；"24 列"是提取后的特征列数；"6,301"是 **Dilip Teneti 自己 featurise 的计数**——三个数、三个不同主体。  |
+| nfl/reports/row_count_reconciliation.md | 151 | | distinct nfl_id + drill_name + attempt | 6,301 | +0 against the target | |
 | nfl/reports/data_profile.md | 187 | | pre_snap_home_team_win_probability | float | 0.0% | 20000+ |  |  |  | 0.488722234964371, 0.925716301426291 | |
 | reports/daily-2026-12-05.md | 25 | - **修掉三处归属错误**：6,301 是参赛者 Teneti 自己 featurise 的 attempt 数（不是文件行数，官方是 6,310）；24 是 nailong 展开后的特征列数；5.9/11.5/10.0 秒是提问者自报、5.5 秒是第三方自定阈值。以及一个会让我们**所有按届分组的脚本读空**的文件 |
 | reports/daily-2026-12-05.md | 57 | - `combine_tracking.csv` 官方口径：**6,310 attempts × 14 列**；"24 列"是我们提取后的特征列数；"6,301"是 Teneti 的计数 —— **这三个数是三个不同主体的三个不同的数**。 |
