@@ -92,9 +92,22 @@ def main():
     if not run_tests():
         return 2
 
-    code, output = run(["git", "rev-parse", "--short", "HEAD"])
-    base_commit = output.strip()
+    code, git_output = run(["git", "rev-parse", "--short", "HEAD"])
+    base_commit = git_output.strip()
     print("base commit: %s" % base_commit)
+
+    # The manifest hash and the file count are read from the manifest itself.
+    # Reading them back out of the verification output would be fragile: that
+    # output carries a commit hash too, and the two are not the same thing.
+    import json
+    manifest_json = os.path.join(NFL_DIR, "plan", "manifest.json")
+    manifest_hash = ""
+    file_count = ""
+    if os.path.exists(manifest_json):
+        with open(manifest_json, "r", encoding="utf-8") as handle:
+            payload = json.load(handle)
+        manifest_hash = payload.get("manifest_sha256", "")
+        file_count = str(payload.get("file_count", ""))
 
     print("\n[3/4] writing plan/FREEZE.md")
     body = """# Freeze {layer}
@@ -135,18 +148,7 @@ manifest it records.
 - **Not in this repository:** the competition data, and the player-level derived
   table that is work on it.
 """.format(layer=args.layer, utc=utc_text, local=local_text,
-           manifest=output.strip().split()[-1] if output.strip() else "",
-           count="see `plan/manifest.json`", base=base_commit)
-    # 清单里的文件数从 manifest.json 读，读不到就留空
-    manifest_json = os.path.join(NFL_DIR, "plan", "manifest.json")
-    if os.path.exists(manifest_json):
-        import json
-        with open(manifest_json, "r", encoding="utf-8") as handle:
-            payload = json.load(handle)
-        body = body.replace("see `plan/manifest.json`", str(payload.get("file_count", "")))
-        body = body.replace("| **manifest hash (SHA-256)** | `` |",
-                            "| **manifest hash (SHA-256)** | `%s` |"
-                            % payload.get("manifest_sha256", ""))
+           manifest=manifest_hash, count=file_count, base=base_commit)
     freeze_path = os.path.join(NFL_DIR, "plan", "FREEZE.md")
     if args.dry_run:
         print("dry run: nothing written, nothing committed")
@@ -170,8 +172,7 @@ manifest it records.
                "CSVs by the code in this set.\n\n"
                "Verify with: python3 src/11_freeze_hash.py --root . --check\n"
                ).format(layer=args.layer, utc=utc_text, local=local_text,
-                        manifest=body.split("**manifest hash (SHA-256)** | `")[1].split("`")[0],
-                        count=body.split("**files in the frozen set** | ")[1].split(" |")[0])
+                        manifest=manifest_hash, count=file_count)
     message_path = "/tmp/nfl_freeze_commit_message.txt"
     with open(message_path, "w", encoding="utf-8") as handle:
         handle.write(message)

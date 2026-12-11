@@ -1,5 +1,5 @@
 {
-  "manifest_sha256": "117a7730dde9099f97e05ab6ac2472a94d4a8b43c13f1bec28e0fe43f9e993f6",
+  "manifest_sha256": "5f795cfa27b9de44bf03e9555f6865861f712c1fb34023f717a805940ef4d7e1",
   "manifest_sha256_of": "plan/manifest.sha256",
   "file_count": 29,
   "frozen_paths": [
@@ -108,8 +108,8 @@
     },
     {
       "path": "src/13_freeze.py",
-      "sha256": "f4064b58e5dd1396dd68acf7dcffa0edf5b06c1aac3174f0c88edc8b9016ede8",
-      "bytes": 8300
+      "sha256": "f12e8e38a36f51e794d4d4c85e4eb108975f8d8cec76cb88f387115d776bc7b7",
+      "bytes": 8139
     },
     {
       "path": "src/check_leakage.py",
