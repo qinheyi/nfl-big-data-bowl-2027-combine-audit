@@ -1,5 +1,5 @@
 {
-  "manifest_sha256": "c81b1f3daac812c9e060857d22c449af91ac4a6a1a5c05a3f0edfd241c38c612",
+  "manifest_sha256": "7e6f432c1042068c9eed0ee9988409758b3b7e373dcc9bfffb3c63f358305621",
   "manifest_sha256_of": "plan/manifest.sha256",
   "file_count": 28,
   "frozen_paths": [
@@ -28,8 +28,8 @@
     },
     {
       "path": "plan/analysis_plan.md",
-      "sha256": "156cb646e4d54110086b218721099c93b25d7dcea80922910a6dda51ddbec3d1",
-      "bytes": 184308
+      "sha256": "c404e2aa84d08bb2b6a25ec944fd1517758524b35cc6128419bd29ab33289592",
+      "bytes": 184264
     },
     {
       "path": "plan/drills.lock.json",
