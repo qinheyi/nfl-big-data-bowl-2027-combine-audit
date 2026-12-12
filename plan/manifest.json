@@ -1,5 +1,5 @@
 {
-  "manifest_sha256": "47f0027ef6139e8adb1417216d1dfee2fb40e81df79dca86cabcd43f65bb67f7",
+  "manifest_sha256": "e74886962e278bc8988b0299b4421d0c07c9656262dfcfb149d9fa39d210f24c",
   "manifest_sha256_of": "plan/manifest.sha256",
   "file_count": 35,
   "frozen_paths": [
@@ -34,8 +34,8 @@
     },
     {
       "path": "audits/README.md",
-      "sha256": "e1aa332fd35117659caef621da6bf6e452663b0471ec5f97fb881578b91beb59",
-      "bytes": 1413
+      "sha256": "abbb65f72b6078a4aac18b5837fa7c014b9883dc65132a7121ed38655de2524d",
+      "bytes": 1529
     },
     {
       "path": "audits/compare_runs.py",
@@ -49,13 +49,13 @@
     },
     {
       "path": "audits/verdict_audit.md",
-      "sha256": "1c8bc42276e87c7412afdd7da44e521dda9d330b31d1ad3a13e7c036f8abdcc8",
-      "bytes": 29649
+      "sha256": "f050fd817d4835fa1a278eeeff80d5a7b8789889c379ddbeaa9c0f4e9f6b151c",
+      "bytes": 29751
     },
     {
       "path": "audits/verdict_cases.md",
-      "sha256": "d3590636d409d3a742434ee081eb1c4159a29add5d0b703eb95d0295a59487a5",
-      "bytes": 25310
+      "sha256": "6c3715dd4acd7cf100714af7dd86848c82e7561982fedaecc9f4ad23f7259e5f",
+      "bytes": 25412
     },
     {
       "path": "audits/verdict_cases.py",
@@ -64,8 +64,8 @@
     },
     {
       "path": "plan/analysis_plan.md",
-      "sha256": "c404e2aa84d08bb2b6a25ec944fd1517758524b35cc6128419bd29ab33289592",
-      "bytes": 184264
+      "sha256": "c31e13fddfde768f1d71005d5f0418e64a947728d79cc486a5480b29abb9c58f",
+      "bytes": 185173
     },
     {
       "path": "plan/drills.lock.json",
