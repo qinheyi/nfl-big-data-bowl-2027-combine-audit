@@ -328,6 +328,32 @@ def analyse_pair(drill, pair, class_table, n_boot, base_seed):
     }
 
 
+def family_decisions(drill_results):
+    """The Holm-Bonferroni decisions of the drill x metric family (D10).
+
+    The family is ONE family over drill x metric, as `plan/thresholds.json`
+    names it: the three metrics are corrected together, not separately.  The
+    test of a drill and a metric is the p value of the class that carries the
+    rule of that metric (see :func:`qualifying_record`); a drill and a metric
+    without such a class are not part of the family.
+
+    Returns the decisions, the p values and the size of the family.
+    """
+    p_values = {}
+    for result in drill_results:
+        drill = result["drill"]
+        for metric, picker in (
+            ("shift", rule_shift),
+            ("log_vr", rule_variance),
+            ("rank", rule_rank),
+        ):
+            record = picker(result)
+            p_values["%s|%s" % (metric, drill)] = record["p_value"] if record else None
+    decisions = stats.holm_bonferroni(p_values, alpha=stats.ALPHA)
+    family_size = len([value for value in p_values.values() if value is not None])
+    return decisions, p_values, family_size
+
+
 def analyse_drill(drill, cells, position_class, n_boot, base_seed):
     """Every statistic of one drill."""
     class_table = features.drill_class_table(cells, drill, position_class)
@@ -362,6 +388,81 @@ def worst_shift(drill_result):
                     "bootstrap_se": record["shift"]["bootstrap_se"],
                 }
     return best
+
+
+def qualifying_record(drill_result, key, threshold, needs_interval):
+    """The class record that carries the rule of one metric for one drill.
+
+    Section 5.2 states that the class mean shift persists *in at least two
+    position classes*.  The test that enters the family correction therefore
+    cannot be the p value of the class with the largest effect whatever its
+    interval: a class whose interval crosses zero carries no evidence, and it
+    must not veto the classes that do carry it.
+
+    The record returned is the class with the largest effect among the classes
+    that satisfy the metric's own conditions (the effect has to reach the
+    threshold of the metric, and the interval has to exclude zero; for the rank
+    separation the p value has to exist).  The year pair it belongs to is the
+    pair the verdict rules count the classes in, so that the classes named in
+    the reason and the test that enters the family come from the same pair.
+
+    ``None`` when no class of the drill carries the metric.
+    """
+    best = None
+    for pair in drill_result["pairs"]:
+        if pair["status"] != "ok":
+            continue
+        for name in sorted(pair["classes"]):
+            record = pair["classes"][name]
+            if not record["eligible"]:
+                continue
+            summary = record[key]
+            estimate = summary.get("estimate")
+            if estimate is None:
+                continue
+            if abs(estimate) < threshold:
+                continue
+            if needs_interval:
+                interval = summary.get("ci")
+                if interval is None or interval[0] is None or interval[1] is None:
+                    continue
+                if not (interval[0] > 0 or interval[1] < 0):
+                    continue
+            elif summary.get("p_value") is None:
+                continue
+            if best is None or abs(estimate) > abs(best["estimate"]):
+                best = {
+                    "estimate": estimate,
+                    "class": name,
+                    "pair": pair["pair"],
+                    "ci": summary.get("ci"),
+                    "ci_low": summary.get("ci_low"),
+                    "ci_high": summary.get("ci_high"),
+                    "p_value": summary.get("p_value"),
+                    "bootstrap_se": summary.get("bootstrap_se"),
+                }
+    return best
+
+
+def rule_shift(drill_result):
+    """The class that carries the class mean shift rule of a drill."""
+    return qualifying_record(
+        drill_result, "shift", verdicts.THRESHOLDS["shift_yellow"], True
+    )
+
+
+def rule_variance(drill_result):
+    """The class that carries the log variance ratio rule of a drill."""
+    return qualifying_record(
+        drill_result, "log_vr", verdicts.THRESHOLDS["variance_ratio_yellow"], True
+    )
+
+
+def rule_rank(drill_result):
+    """The class that carries the rank separation rule of a drill."""
+    return qualifying_record(
+        drill_result, "rank", verdicts.THRESHOLDS["rank_separation_yellow"], False
+    )
 
 
 def worst_variance(drill_result):
@@ -1353,25 +1454,8 @@ def run_full(data_dir, files, args):
         drill_results.append(analyse_drill(drill, cells, position_class, args.n_bootstrap, args.seed))
 
     # the family of drill by metric tests of the inferential statistics: the
-    # class mean shift, the log variance ratio and the rank separation.
-    shift_p_values = {}
-    variance_p_values = {}
-    rank_p_values = {}
-    for result in drill_results:
-        shift = worst_shift(result)
-        variance = worst_variance(result)
-        rank = worst_rank(result)
-        shift_p_values[result["drill"]] = shift["p_value"] if shift else None
-        variance_p_values[result["drill"]] = variance["p_value"] if variance else None
-        rank_p_values[result["drill"]] = rank["p_value"] if rank else None
-    holm_shift = stats.holm_bonferroni(shift_p_values, alpha=stats.ALPHA)
-    holm_variance = stats.holm_bonferroni(variance_p_values, alpha=stats.ALPHA)
-    holm_rank = stats.holm_bonferroni(rank_p_values, alpha=stats.ALPHA)
-    family_size = (
-        len([value for value in shift_p_values.values() if value is not None])
-        + len([value for value in variance_p_values.values() if value is not None])
-        + len([value for value in rank_p_values.values() if value is not None])
-    )
+    # class mean shift, the log variance ratio and the rank separation (D10).
+    decisions, p_values, family_size = family_decisions(drill_results)
 
     drill_entries = []
     year_rows = []
@@ -1390,9 +1474,21 @@ def run_full(data_dir, files, args):
         variance = worst_variance(result)
         rank = worst_rank(result)
 
-        shift_classes = classes_of_pair(result, shift["pair"]) if shift else {}
-        variance_classes = classes_of_pair(result, variance["pair"]) if variance else {}
-        rank_classes = classes_of_pair(result, rank["pair"]) if rank else {}
+        # the classes the verdict rules count are the classes of the pair that
+        # carries the rule of the metric: the test that enters the family and
+        # the classes named in the reason come from the same year pair.
+        shift_evidence = rule_shift(result)
+        variance_evidence = rule_variance(result)
+        rank_evidence = rule_rank(result)
+
+        shift_classes = classes_of_pair(result, shift_evidence["pair"]) if shift_evidence else {}
+        variance_classes = (
+            classes_of_pair(result, variance_evidence["pair"]) if variance_evidence else {}
+        )
+        rank_classes = classes_of_pair(result, rank_evidence["pair"]) if rank_evidence else {}
+
+        # the table keeps the worst case over the classes and the pairs (D9).
+        shift_table_classes = classes_of_pair(result, shift["pair"]) if shift else {}
 
         if not any(pair["status"] == "ok" for pair in result["pairs"]):
             n_drills_without_pair += 1
@@ -1403,8 +1499,8 @@ def run_full(data_dir, files, args):
 
         shift_red_count = 0
         shift_yellow_count = 0
-        for name in sorted(shift_classes):
-            record = shift_classes[name]
+        for name in sorted(shift_table_classes):
+            record = shift_table_classes[name]
             if not record["eligible"]:
                 continue
             estimate = record["shift"]["estimate"]
@@ -1428,9 +1524,9 @@ def run_full(data_dir, files, args):
             "variance_classes": flatten_classes(variance_classes, "log_vr"),
             "rank_classes": flatten_classes(rank_classes, "rank"),
             "holm": {
-                "shift": holm_shift.get(drill, {}),
-                "log_vr": holm_variance.get(drill, {}),
-                "rank": holm_rank.get(drill, {}),
+                "shift": decisions.get("shift|%s" % drill, {}),
+                "log_vr": decisions.get("log_vr|%s" % drill, {}),
+                "rank": decisions.get("rank|%s" % drill, {}),
             },
         }
 
@@ -1489,6 +1585,8 @@ def run_full(data_dir, files, args):
                 entry["p95_reason"] = reason
                 scan = stats.changepoint_scan(
                     features.cell_durations(entry["cell"], "player_only"),
+                    n_athletes=len(entry["cell"]["athletes"]),
+                    min_athletes=verdicts.THRESHOLDS["min_class_size"],
                     gap_ratio_limit=verdicts.THRESHOLDS["changepoint_gap_ratio"],
                     mass_limit=verdicts.THRESHOLDS["changepoint_min_mass"],
                 )
@@ -1650,9 +1748,9 @@ def run_full(data_dir, files, args):
                     "detection_limit_class": detection_best["class"] if detection_best else None,
                     "detection_limit_pair": detection_best["pair"] if detection_best else None,
                     "holm_family_size": family_size,
-                    "holm_class_mean_shift_reject": holm_shift.get(drill, {}).get("reject"),
-                    "holm_variance_ratio_reject": holm_variance.get(drill, {}).get("reject"),
-                    "holm_rank_separation_reject": holm_rank.get(drill, {}).get("reject"),
+                    "holm_class_mean_shift_reject": decisions.get("shift|%s" % drill, {}).get("reject"),
+                    "holm_variance_ratio_reject": decisions.get("log_vr|%s" % drill, {}).get("reject"),
+                    "holm_rank_separation_reject": decisions.get("rank|%s" % drill, {}).get("reject"),
                     "verdict": verdict,
                     "verdict_rules": rules_text,
                     "verdict_reasons": "; ".join(reason["text"] for reason in reasons),
@@ -1770,7 +1868,7 @@ def run_full(data_dir, files, args):
                 "shift_pair": shift["pair"] if shift else "n/a",
                 "shift_ci_text": format_interval(shift["ci"]) if shift else "n/a",
                 "shift_p_value": shift["p_value"] if shift else None,
-                "shift_holm_text": _decision_text(holm_shift.get(drill)),
+                "shift_holm_text": _decision_text(decisions.get("shift|%s" % drill)),
                 "shift_class_count_text": "%d at or above %.2f, %d at or above %.2f"
                 % (
                     shift_red_count,
@@ -1782,12 +1880,12 @@ def run_full(data_dir, files, args):
                 "variance_pair": variance["pair"] if variance else "n/a",
                 "variance_ci_text": format_interval(variance["ci"]) if variance else "n/a",
                 "variance_p_value": variance["p_value"] if variance else None,
-                "variance_holm_text": _decision_text(holm_variance.get(drill)),
+                "variance_holm_text": _decision_text(decisions.get("log_vr|%s" % drill)),
                 "rank_class_text": rank["class"] if rank else "n/a",
                 "rank_pair": rank["pair"] if rank else "n/a",
                 "rank_ci_text": format_interval(rank["ci"]) if rank else "n/a",
                 "rank_p_value": rank["p_value"] if rank else None,
-                "rank_holm_text": _decision_text(holm_rank.get(drill)),
+                "rank_holm_text": _decision_text(decisions.get("rank|%s" % drill)),
                 "verdict": verdict,
                 "rules_text": rules_text,
                 "excluded_classes_text": excluded_pair_text,

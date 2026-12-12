@@ -7,6 +7,7 @@ level (RED, YELLOW or GREEN) and the reasons behind it.
 Thresholds are the ones written in the plan; none of them is chosen here.
 """
 
+import json
 import os
 import sys
 
@@ -77,6 +78,39 @@ YEAR_PAIRS = (("2023", "2024"), ("2023", "2025"), ("2024", "2025"))
 HOLM_FAMILY_METRICS = ("class_mean_shift", "log_variance_ratio", "rank_separation")
 
 
+def _load_protocol_map():
+    """Which drills the host wrote a protocol out for.
+
+    The drill lock file of the frozen plan carries, for every drill of the
+    delivered file, whether the host published an official written protocol.
+    Section 4.1 of the plan says so itself: "The host writes these protocols
+    out for only a limited number of drills, and says so ... whether a drill
+    has an official written protocol is itself a graded property ... and that
+    difference is one of the yellow conditions in section 5.2".
+
+    A drill that is not in the lock file is not a drill of the delivered file,
+    so the question does not apply to it and the rule stays not evaluated.
+    """
+    path = os.path.join(
+        os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+        "plan",
+        "drills.lock.json",
+    )
+    try:
+        with open(path, encoding="utf-8") as handle:
+            blob = json.load(handle)
+    except (OSError, ValueError):
+        return {}
+    return {
+        item["drill_name"]: item.get("official_written_protocol")
+        for item in blob.get("drills", [])
+    }
+
+
+#: drill name -> "known" or "not_documented", from the frozen drill lock file.
+PROTOCOL_BY_DRILL = _load_protocol_map()
+
+
 def _pair_label(pair):
     return "%s-%s" % (pair[0], pair[1])
 
@@ -108,6 +142,35 @@ def evaluate_drill(result):
     drill = result["drill"]
     reasons = []
     verdict = GREEN
+
+    # rule — the drill has no official written protocol (section 5.2, YELLOW).
+    # The host writes protocols out for only a limited number of drills, so the
+    # window rule of a drill the host did not document is ours rather than
+    # theirs, and the plan grades that drill yellow.
+    protocol = PROTOCOL_BY_DRILL.get(drill)
+    if protocol is not None and protocol != "known":
+        reasons.append(
+            {
+                "rule": "protocol",
+                "level": YELLOW,
+                "text": (
+                    "the host published no official written protocol for this drill, so its "
+                    "window rule is ours rather than theirs (host post 751165)"
+                ),
+            }
+        )
+        verdict = _worse(verdict, YELLOW)
+    elif protocol is None:
+        reasons.append(
+            {
+                "rule": "protocol",
+                "level": GREEN,
+                "text": (
+                    "the official written protocol of %s is n/a: the drill is not in the "
+                    "drill lock file of the delivered file" % drill
+                ),
+            }
+        )
 
     # rule d — the drills the host named are red whatever the numbers say.
     host_record = HOST_NAMED_DRILLS.get(drill)
@@ -301,6 +364,22 @@ def evaluate_drill(result):
                 ),
             }
         )
+    elif shift_yellow_classes:
+        reasons.append(
+            {
+                "rule": "shift",
+                "level": GREEN,
+                "text": (
+                    "the class mean shift reaches %.2f pooled standard deviations in %d position "
+                    "class (%s) but the test does not survive the family correction"
+                    % (
+                        THRESHOLDS["shift_yellow"],
+                        len(shift_yellow_classes),
+                        ", ".join(sorted(record["class"] for record in shift_yellow_classes)),
+                    )
+                ),
+            }
+        )
 
     # the log variance ratio rule.
     variance_classes = result.get("variance_classes") or []
@@ -336,7 +415,23 @@ def evaluate_drill(result):
             }
         )
         verdict = _worse(verdict, YELLOW)
-
+    elif variance_hits:
+        reasons.append(
+            {
+                "rule": "variance",
+                "level": GREEN,
+                "text": (
+                    "the log variance ratio reaches %.2f with a bootstrap interval that excludes "
+                    "zero in %d position class (%s) but the test does not survive the family "
+                    "correction"
+                    % (
+                        THRESHOLDS["variance_ratio_yellow"],
+                        len(variance_hits),
+                        ", ".join(sorted(record["class"] for record in variance_hits)),
+                    )
+                ),
+            }
+        )
     # the rank separation rule.
     rank_classes = result.get("rank_classes") or []
     holm_rank = (result.get("holm") or {}).get("rank") or {}
@@ -368,6 +463,22 @@ def evaluate_drill(result):
             }
         )
         verdict = _worse(verdict, YELLOW)
+    elif rank_hits:
+        reasons.append(
+            {
+                "rule": "rank",
+                "level": GREEN,
+                "text": (
+                    "the rank separation of two years reaches %.2f in absolute value in %d "
+                    "position class (%s) but the test does not survive the family correction"
+                    % (
+                        THRESHOLDS["rank_separation_yellow"],
+                        len(rank_hits),
+                        ", ".join(sorted(record["class"] for record in rank_hits)),
+                    )
+                ),
+            }
+        )
 
     # the single attempt rule.
     single_attempt_share = result.get("single_attempt_share") or {}

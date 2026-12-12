@@ -1,0 +1,22 @@
+# Derived files of the audit — keep them local.
+#
+# The competition data is CC BY-NC 4.0 and may not be redistributed. Three things
+# under this folder are derived from it and must never be committed:
+#
+#   _real_attempts.json   the real attempt durations of the real athletes,
+#                         cached by realcase.py
+#   _realrun/             the output of the frozen pipeline on nfl/data/raw/
+#                         (layer_a_cells.csv carries athlete-level metrics)
+#   _realrun_fixed/       the same output after the rev. 4 fixes
+#
+# They are excluded here so that an accidental `git add audits/` does not
+# publish them. Everything else in this folder — the code, the case table and
+# the audit report — contains no athlete-level data and is safe to commit.
+#
+# The same rule applies to the frozen manifest: src/11_freeze_hash.py skips
+# every path element whose name starts with an underscore, so these files are
+# not hashed into the freeze either.
+
+_real_attempts.json
+_realrun/
+_realrun_fixed/

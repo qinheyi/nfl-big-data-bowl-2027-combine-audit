@@ -253,4 +253,162 @@ manifest is re-hashed — the change would be logged here.
 
 ## After the freeze
 
-*(empty — the first freeze has not been made yet)*
+### 2026-12-12 — the second freeze of Layer A, and why there is one
+
+The N1 freeze stands as the record of the plan as it was first fixed: commit
+`1d3b573`, manifest `5f795cfa27b9de44bf03e9555f6865861f712c1fb34023f717a805940ef4d7e1`,
+timestamp `2026-12-12T00:40:38Z`. It is not rewritten and not amended. What follows
+happened after it, and is recorded here rather than folded into it.
+
+**Why there is a second freeze at all.** The audit below found six defects in the verdict
+engine. Four of them changed how a rule reads the statistics, so fixing them changes
+verdicts — and **the code we publish has to be the code that produced the numbers we
+publish**. A repository whose manifest no longer matches its own files cannot be
+published as a freeze, and a repository whose code produces different verdicts than the
+writeup reports cannot be published at all. So the corrected engine is frozen again, with
+its own timestamp, its own manifest hash and its own commit, and the writeup cites every
+one of them in the order they happened.
+
+**What the second freeze does and does not change.** It changes no threshold: all twelve
+threshold values were checked one by one against the N1 manifest and are identical. It
+changes no plan text: `plan/analysis_plan.md`, `plan/thresholds.json` and
+`plan/drills.lock.json` were not edited. It changes **no statistic either** — the two runs
+were compared cell by cell across the 140 drill-year cells, and **4,536 statistic values
+were identical, 0 differ**. What changed is the decision layer, and only the decision
+layer.
+
+
+### 2026-12-12 — a deviation: the frozen Layer A estimator was run on real identities before the freeze was public
+
+**What happened.** While auditing the frozen Layer A verdict engine, the
+frozen estimator was run on the real `nfl_id` values of `data/raw/`. The run
+returned **RED 51 / YELLOW 5 / GREEN 0** over the 56 drills.
+
+**Why it is a deviation.** Section 10 of the plan, Step 4: *"only now, run on
+real identities. The first run against real `nfl_id` values happens **after**
+Step 3 is public (commit published, notebook version saved)."* The frozen set
+was not public when that run happened.
+
+**Why the pre-registration is not broken.** The thresholds and the rule text
+were fixed and committed at `2026-12-12T00:40:38Z`, in commit `1d3b573`, under
+manifest hash `5f795cfa27b9de44bf03e9555f6865861f712c1fb34023f717a805940ef4d7e1`.
+**Not one threshold was moved after the verdicts were seen.** The fix below
+changes how the frozen rules are *applied*, and changes no number of
+`plan/thresholds.json`: `shift_red 0.30`, `shift_yellow 0.15`,
+`variance_ratio_yellow 0.20`, `rank_separation_yellow 0.10`,
+`coverage_red_ratio 0.50`, `coverage_yellow_ratio 0.80`,
+`single_attempt_yellow_share 0.40`, `min_class_size 10`,
+`min_classes_for_red_shift 2`, `censoring_p95_ratio 0.75`,
+`changepoint_gap_ratio 0.15` and `changepoint_min_mass 0.05` are all exactly
+what they were at the freeze.
+
+**Disclosure.** This deviation is reported in the writeup's Limitations
+section.
+
+### 2026-12-12 — rev. 4: six defects of the verdict engine, found by an audit of the frozen engine
+
+The frozen engine was audited rule by rule against the frozen plan: every
+section 5.2 condition was given an oracle case (a state in which the rule must
+**not** fire) and a shortcut case (a state in which it **must** fire), and the
+cases were run against the frozen code. Six defects were found; five are
+fixed here and one is a disclosure that is **not** a defect and is **not**
+fixed.
+
+The fix → plan clause table:
+
+| # | defect | what changed | the clause of the frozen plan it implements | does it change a verdict |
+| --- | --- | --- | --- | --- |
+| **D1** | the change-point scan took the largest gap of the **whole** distribution, so a gap under the body (one short attempt separated from the rest) was reported as "the duration distribution of X has a hard ceiling" | `src/layer_a/stats.py`, `changepoint_scan`: only the gaps of the **upper tail** are candidates (at least half of the cell at or below the gap); the thresholds `0.15` and `0.05` are untouched | §5.2 RED: *"the attempt-duration distribution for that drill in that year is **truncated at the upper end** ... or a hard ceiling in the duration distribution"* | **yes** — 12 drills lose the truncation rule |
+| **D2** | the yellow condition *"the drill has no official written protocol"* was in the plan and **not in the code** | `src/layer_a/verdicts.py`: the rule, reading `plan/drills.lock.json` (`official_written_protocol`); `src/layer_a/run_layer_a.py` unchanged for it | §5.2 YELLOW, sixth condition; §4.1: *"whether a drill has an official written protocol is itself a graded property ... and that difference is one of the yellow conditions in §5.2"* | **yes** — 52 drills gain the rule; none of them changes level unless another rule stops firing |
+| **D3** | the change-point scan had **no floor** on the number of athletes, so a cell of three attempts could red a drill | `src/layer_a/stats.py`, `changepoint_scan`: a cell below `min_class_size` is not evaluated (`flag = None`); `src/layer_a/run_layer_a.py` passes the athlete count and the floor | §4.3's minimum cell rule (*"excluded from the pass/fail rules"*) and D14's floor of two athletes on any reported statistic; the threshold `min_class_size = 10` is unchanged | **yes** — 3 drills lose the truncation rule: `FOUR_BAG_SHUFFLE_DRILL`, `SHUFFLE_SPRINT_AND_COD_DRILL`, `WAVE_DRILL` |
+| **D4** | the Holm-Bonferroni family was **three families of one metric each** (45 tests each) instead of the one family of drill × metric (135 tests) that `plan/thresholds.json` names | `src/layer_a/run_layer_a.py`, `family_decisions`: one family over drill × metric, the three metrics corrected together | D10 and `plan/thresholds.json` → `multiplicity.family = "drill_x_metric"`, `family_size = "drill x {class_mean_shift, log_variance_ratio, rank_separation}"` | **yes** — the pooled family rejects 71 of its tests where the three families rejected 76 |
+| **D5** | the test that entered the family was the p value of the class with the **largest effect whatever its interval**, so a class whose interval crossed zero could veto the classes that carried the rule — the opposite of *"the shift persists in at least two position classes"* | `src/layer_a/run_layer_a.py`, `qualifying_record` / `rule_shift` / `rule_variance` / `rule_rank`: the test comes from the class with the largest effect **among the classes that satisfy the metric's own conditions**, and the year pair the rules count the classes in is the pair that carries that class | §5.2 RED: *"|class_mean_shift_sd| ≥ 0.30 **and** the 95% bootstrap CI excludes 0 **and** the shift persists in at least two position classes"* | **yes** — it removes the veto, and it drops 30 drill × metric pairs that carry no class with an interval excluding zero out of the family (the family is 105 tests, not 135) |
+| **D7** | an effect that crossed its threshold and whose interval excluded zero, but that the family correction did not reject, produced **no reason at all**, so "checked and inconclusive" and "not checked" looked the same in the report | `src/layer_a/verdicts.py`: the shift, variance and rank branches now report a green reason in that case | §5.1: the comparability table reports the statistic of every rule | **no** — only reasons are added, no verdict moves |
+
+**D6 is not fixed, on purpose.** The rank bar `|rank_separation_r| ≥ 0.10` is
+a **threshold**, and it was fixed at the freeze. Changing it after the verdicts
+were seen is section 7.1 item 8. It stays at 0.10. What is disclosed instead:
+the rank rule is **dominated by its own significance test**, so its effective
+floor is far above 0.10 on the cohorts of this layer. Measured on real
+cohorts of the file:
+
+| athletes per year | rank separation | p value | the rule fires |
+| --- | --- | --- | --- |
+| 11 | 0.4050 | 0.114625 | no |
+| 17 | 0.3702 | 0.067882 | no |
+| 20 | 0.4000 | 0.030866 | yes |
+| 65 | 0.395408 | 0.011129 | yes |
+
+A rank separation of 0.40 is a separation of about 0.74 pooled standard
+deviations, which has already crossed the class mean shift bars of 0.15 and
+0.30 long before it reaches 0.10; so in practice the rank rule does not carry
+evidence that the shift rule has not already carried. The writeup says so.
+
+**The audit itself** lives in `nfl/audits/`: the case table
+(`verdict_cases.md`), the report (`verdict_audit.md`), the harness
+(`verdict_cases.py`, `realcase.py`) and the run comparison (`compare_runs.py`).
+The cases are 50: **45 passed and 5 failed against the frozen engine**, and
+**all 50 pass against the fixed engine**.
+
+### 2026-12-12 — rev. 4: the verdict comparison, drill by drill
+
+The frozen pipeline was run on the real data before the fixes and after them,
+with the same seed and the same 2,000 resamples.
+
+| | RED | YELLOW | GREEN |
+| --- | --- | --- | --- |
+| before the fixes (frozen engine) | 51 | 5 | 0 |
+| after the fixes (rev. 4) | **41** | **15** | **0** |
+
+**Ten drills changed, all of them from RED to YELLOW, and none in the other
+direction:**
+
+| drill | before | after | rules before → after |
+| --- | --- | --- | --- |
+| `BOX_DRILL` | RED | YELLOW | b, rank, attempts → protocol, rank, attempts |
+| `FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE` | RED | YELLOW | b, shift, rank, attempts → protocol, shift, rank, attempts |
+| `FOUR_BAG_AGILITY_DRILL` | RED | YELLOW | b, shift, rank, attempts → protocol, shift, rank, attempts |
+| `FRONT_START_WAVE_DRILL_AND_LATERAL_REACTION` | RED | YELLOW | b, shift, rank, attempts → protocol, shift, rank, attempts |
+| `OL_PULL_DRILL_LONG_PULL_RIGHT` | RED | YELLOW | a, b, shift, rank, attempts → protocol, a, shift, rank, attempts |
+| `RUN_AND_CLUB_DRILL` | RED | YELLOW | b, shift, rank, attempts → protocol, shift, rank, attempts |
+| `SHORT_SHUTTLE` | RED | YELLOW | b, shift, variance, attempts → shift, variance, attempts |
+| `SLOT_SAIL_ROUTE_RIGHT` | RED | YELLOW | b, shift, rank, attempts → protocol, shift, rank, attempts |
+| `SLOT_STRIKE_ROUTE_LEFT` | RED | YELLOW | b, shift, rank, attempts → protocol, shift, rank, attempts |
+| `THREE_CONE_DRILL` | RED | YELLOW | b, attempts → attempts |
+
+Eight of the ten are drills the host published no protocol for, so they carry
+the yellow protocol rule after the fix; `SHORT_SHUTTLE` and `THREE_CONE_DRILL`
+are two of the four drills the host did document, and they are yellow on their
+own numbers.
+
+**The rule level changes over the 56 drills:**
+
+| rule | drills it lost | drills it gained |
+| --- | --- | --- |
+| `b` (truncation) | 15 | 0 |
+| `rank` (rank separation) | 2 | 0 |
+| `shift` (class mean shift) | 1 | 0 |
+| `protocol` (no official protocol) | 0 | 52 |
+
+The two lost rank rules and the lost shift rule are the price of **D4**: the
+single drill × metric family is stricter than the three per-metric families, so
+`BACK_PEDAL_AND_REACT` (rank p = 0.003153), `GO_ROUTE_RIGHT` (rank
+p = 0.001610) and `HOOK_ROUTE_RIGHT` (shift p = 0.001774) are no longer
+rejected. The truncation rule lost 15 drills: on 12 of them the gap the scan used to
+find was under the body of the distribution, not a ceiling (**D1**), and on 3
+of them the cell held fewer than ten athletes (**D3**).
+
+**No statistic moved.** The two runs were compared cell by cell: of the
+**4,536** statistical values of the 140 drill-year cells — the counts, the
+coverage, the duration distribution, the three invariance statistics, their
+intervals and their p values, the detection limits — **0 differ**. Only the
+decision layer changed.
+
+### 2026-12-12 — rev. 4: the test suite
+
+`tests/test_layer_a.py` grew from 60 to 72 cases: 5 cases for the ceiling
+scan (the upper tail only, a ceiling still found, a long tail still not
+flagged, the floor, and the floor met), 4 cases for the family and for the
+class that carries a rule, 1 case for the green reasons of a non-rejected
+effect, and 4 cases for the protocol rule. All 72 pass.
+

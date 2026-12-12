@@ -378,14 +378,37 @@ def p95_censoring_flag(p95_value, other_p95_values, tolerance=FLOAT_TOLERANCE):
     return False, "p95 at or above 75% of the median of the other years' p95"
 
 
-def changepoint_scan(values, gap_ratio_limit=0.15, mass_limit=0.05):
-    """Look for a hard ceiling in a duration distribution (D11 b).
+def changepoint_scan(values, n_athletes=None, min_athletes=None,
+                     gap_ratio_limit=0.15, mass_limit=0.05):
+    """Look for a hard ceiling in the upper tail of a duration distribution (D11 b).
 
-    The largest gap between two neighbouring sorted values is measured as a share
-    of the range of the distribution. The cell is flagged when that share is
-    above the limit and at least the required share of the attempts still sits
-    above the gap. Returns a dictionary.
+    The rule of section 5.2 is about a distribution that is **truncated at the
+    upper end**: a hard ceiling is a gap at the *top* of the distribution, and
+    the attempts that sit above the gap are the ones that piled up against the
+    ceiling.  The scan therefore reads the gaps of the **upper tail** only: a
+    gap counts as a candidate when at least half of the cell is at or below
+    it, so the isolated short attempt that sits under the body of the
+    distribution cannot be read as a ceiling.
+
+    The largest candidate gap is measured as a share of the range of the
+    distribution.  The cell is flagged when that share is above the limit and
+    at least the required share of the attempts still sits above the gap.
+
+    A cell that holds fewer than `min_athletes` athletes carries no reported
+    statistic of the layer (D14) and cannot establish a ceiling: the flag is
+    then ``None`` (not evaluated) rather than ``False``.
+
+    Returns a dictionary.
     """
+    if min_athletes is not None and n_athletes is not None and n_athletes < min_athletes:
+        return {
+            "gap": None,
+            "range": None,
+            "gap_ratio": None,
+            "mass_above": None,
+            "flag": None,
+            "reason": "the cell holds fewer than %d athletes" % min_athletes,
+        }
     if len(values) < 2:
         return {
             "gap": None,
@@ -406,22 +429,27 @@ def changepoint_scan(values, gap_ratio_limit=0.15, mass_limit=0.05):
             "flag": False,
             "reason": "zero range, no gap to scan",
         }
+    size = len(ordered)
     gap = 0.0
     lower = ordered[0]
-    for index in range(len(ordered) - 1):
+    for index in range(size - 1):
+        # only the gaps of the upper tail are candidates: at least half of the
+        # cell has to be at or below the gap for the gap to be a ceiling
+        if (index + 1) * 2 < size:
+            continue
         candidate = ordered[index + 1] - ordered[index]
         if candidate > gap:
             gap = candidate
             lower = ordered[index]
-    mass_above = sum(1 for value in ordered if value > lower) / float(len(ordered))
+    mass_above = sum(1 for value in ordered if value > lower) / float(size)
     ratio = gap / spread
     flag = bool(ratio > gap_ratio_limit and mass_above >= mass_limit)
     if flag:
-        reason = "largest gap above the limit with enough attempts above it"
+        reason = "largest gap of the upper tail above the limit with enough attempts above it"
     elif ratio > gap_ratio_limit:
-        reason = "largest gap above the limit but too few attempts above it"
+        reason = "largest gap of the upper tail above the limit but too few attempts above it"
     else:
-        reason = "no gap above the limit"
+        reason = "no gap of the upper tail above the limit"
     return {
         "gap": gap,
         "range": spread,

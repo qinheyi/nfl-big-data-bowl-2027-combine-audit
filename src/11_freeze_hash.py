@@ -52,6 +52,7 @@ import sys
 FROZEN_PATHS = [
     "CHANGELOG.md",
     "README.md",
+    "audits",
     "plan/analysis_plan.md",
     "plan/drills.lock.json",
     "plan/environment.md",
@@ -65,6 +66,13 @@ FROZEN_PATHS = [
 # Files that are never hashed even when they sit inside a frozen directory.
 EXCLUDED_NAMES = {".DS_Store", "__pycache__", ".pytest_cache"}
 EXCLUDED_SUFFIXES = (".pyc", ".pyo", ".swp")
+# A path element whose name starts with an underscore holds a run artefact, not
+# a source file. The audit keeps the two real-data runs of the verdict engine
+# there so the before-and-after comparison can be reproduced, and it keeps the
+# per-athlete attempt durations it built from the real file. Those are derived
+# from the competition data, which is CC BY-NC 4.0, so they are neither hashed
+# into the freeze nor committed to the repository.
+EXCLUDED_DIR_PREFIXES = ("_",)
 
 MANIFEST_TEXT = "plan/manifest.sha256"
 MANIFEST_JSON = "plan/manifest.json"
@@ -88,9 +96,11 @@ def collect_files(root, paths):
         if not os.path.isdir(absolute):
             continue
         for directory, subdirectories, names in os.walk(absolute):
-            subdirectories[:] = sorted(d for d in subdirectories if not is_excluded(d))
+            subdirectories[:] = sorted(
+                d for d in subdirectories
+                if not is_excluded(d) and not d.startswith(EXCLUDED_DIR_PREFIXES))
             for name in sorted(names):
-                if is_excluded(name):
+                if is_excluded(name) or name.startswith(EXCLUDED_DIR_PREFIXES):
                     continue
                 full = os.path.join(directory, name)
                 relative = os.path.relpath(full, root).replace(os.sep, "/")

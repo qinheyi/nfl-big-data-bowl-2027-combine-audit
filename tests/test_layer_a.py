@@ -534,6 +534,38 @@ class CensoringTest(LayerATestCase):
         self.assertFalse(scan["flag"])
         self.assertIn("zero range", scan["reason"])
 
+    def test_the_change_point_branch_reads_the_upper_tail_only(self):
+        # the shape of the real SHORT_SHUTTLE cell of 2023: one short attempt
+        # and a continuous body above it. The largest gap of the distribution
+        # is under the body, so there is no ceiling and no flag.
+        values = [3.0] + [round(4.4 + 0.0375 * index, 4) for index in range(64)]
+        scan = stats.changepoint_scan(values)
+        self.assertFalse(scan["flag"])
+        self.assertLess(scan["mass_above"], 0.5)
+
+    def test_the_change_point_branch_still_finds_a_ceiling_in_the_upper_tail(self):
+        # a body up to 10.0 and a pile up at 12.0: the ceiling is at the top
+        values = [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0] * 4 + [12.0] * 40
+        scan = stats.changepoint_scan(values)
+        self.assertTrue(scan["flag"])
+        self.assertGreater(scan["gap_ratio"], 0.15)
+
+    def test_the_change_point_branch_does_not_flag_a_long_tail(self):
+        # one long attempt: the tail is long, not cut
+        values = [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0] * 4 + [100.0]
+        scan = stats.changepoint_scan(values)
+        self.assertFalse(scan["flag"])
+
+    def test_the_change_point_branch_is_not_evaluated_below_the_floor(self):
+        # a cell that holds fewer than ten athletes carries no statistic of
+        # the layer and cannot establish a ceiling
+        scan = stats.changepoint_scan([11.2, 12.3, 12.7], n_athletes=3, min_athletes=10)
+        self.assertIsNone(scan["flag"])
+        self.assertIn("fewer than 10 athletes", scan["reason"])
+        # the same cell with the floor met is scanned
+        scan = stats.changepoint_scan([11.2, 12.3, 12.7], n_athletes=10, min_athletes=10)
+        self.assertIsNotNone(scan["flag"])
+
 
 # --- D12, the detection limit --------------------------------------------------
 
@@ -565,30 +597,35 @@ class DetectionLimitTest(LayerATestCase):
 # --- section 5.2, the verdict rules ---------------------------------------------
 
 
+def base_verdict_result(drill="DRILL_A"):
+    """A drill in which nothing fires: the oracle state of every rule."""
+    return {
+        "drill": drill,
+        "coverage": {
+            year: {"coverage": 1.0, "participants": 12, "eligible": 12, "reason": None}
+            for year in ("2023", "2024", "2025")
+        },
+        "censoring": {
+            year: {
+                "p95_flag": False,
+                "p95_reason": "",
+                "changepoint_flag": False,
+                "changepoint_reason": "",
+            }
+            for year in ("2023", "2024", "2025")
+        },
+        "single_attempt_share": {year: 0.0 for year in ("2023", "2024", "2025")},
+        "shift_classes": [],
+        "variance_classes": [],
+        "rank_classes": [],
+        "holm": {"shift": {"reject": False}, "log_vr": {"reject": False},
+                 "rank": {"reject": False}},
+    }
+
+
 class VerdictTest(LayerATestCase):
     def _base_result(self, drill="DRILL_A"):
-        return {
-            "drill": drill,
-            "coverage": {
-                "2023": {"coverage": 1.0, "participants": 12, "eligible": 12, "reason": None},
-                "2024": {"coverage": 1.0, "participants": 12, "eligible": 12, "reason": None},
-                "2025": {"coverage": 1.0, "participants": 12, "eligible": 12, "reason": None},
-            },
-            "censoring": {
-                "2023": {"p95_flag": False, "p95_reason": "", "changepoint_flag": False,
-                         "changepoint_reason": ""},
-                "2024": {"p95_flag": False, "p95_reason": "", "changepoint_flag": False,
-                         "changepoint_reason": ""},
-                "2025": {"p95_flag": False, "p95_reason": "", "changepoint_flag": False,
-                         "changepoint_reason": ""},
-            },
-            "single_attempt_share": {"2023": 0.0, "2024": 0.0, "2025": 0.0},
-            "shift_classes": [],
-            "variance_classes": [],
-            "rank_classes": [],
-            "holm": {"shift": {"reject": False}, "log_vr": {"reject": False},
-                     "rank": {"reject": False}},
-        }
+        return base_verdict_result(drill)
 
     def test_a_clean_drill_is_green(self):
         verdict, _reasons = verdicts.evaluate_drill(self._base_result())
@@ -708,8 +745,158 @@ class VerdictTest(LayerATestCase):
         self.assertEqual(verdict, verdicts.RED)
 
 
+class VerdictFamilyTest(LayerATestCase):
+    """The family of the family correction and the class that carries a rule."""
+
+    @staticmethod
+    def _summary(estimate, ci, p_value):
+        return {
+            "estimate": estimate,
+            "ci": ci,
+            "ci_low": ci[0] if ci else None,
+            "ci_high": ci[1] if ci else None,
+            "p_value": p_value,
+            "bootstrap_se": 0.1,
+        }
+
+    @staticmethod
+    def _drill_result(drill, classes):
+        """One drill, one year pair, the given classes with their shift."""
+        pair_classes = {}
+        for name, (estimate, ci, p_value) in classes.items():
+            pair_classes[name] = {
+                "class": name,
+                "eligible": True,
+                "excluded_reason": None,
+                "n_y1": 20,
+                "n_y2": 20,
+                "shift": VerdictFamilyTest._summary(estimate, ci, p_value),
+                "log_vr": VerdictFamilyTest._summary(estimate, ci, p_value),
+                "rank": VerdictFamilyTest._summary(estimate, ci, p_value),
+                "detection_limit_sd": 0.2,
+                "detection_limit_s": 0.2,
+                "pooled_sd_s": 1.0,
+            }
+        return {
+            "drill": drill,
+            "class_table": {},
+            "pairs": [
+                {
+                    "pair": "2023-2024",
+                    "y1": "2023",
+                    "y2": "2024",
+                    "classes": pair_classes,
+                    "n_classes": len(pair_classes),
+                    "n_usable_classes": len(pair_classes),
+                    "status": "ok",
+                    "reason": None,
+                    "excluded": [],
+                }
+            ],
+        }
+
+    def test_the_family_is_one_family_over_drill_and_metric(self):
+        # three drills and three metrics: nine tests in one family, so the
+        # smallest p value is compared against alpha / 9 and not alpha / 3
+        results = [
+            self._drill_result("DRILL_A", {"DB": (0.40, (0.30, 0.50), 0.001)}),
+            self._drill_result("DRILL_B", {"DB": (0.40, (0.30, 0.50), 0.002)}),
+            self._drill_result("DRILL_C", {"DB": (0.40, (0.30, 0.50), 0.003)}),
+        ]
+        decisions, p_values, family_size = run_layer_a.family_decisions(results)
+        self.assertEqual(family_size, 9)
+        self.assertEqual(len([v for v in p_values.values() if v is not None]), 9)
+        smallest = decisions["shift|DRILL_A"]
+        self.assertAlmostEqual(smallest["threshold"], 0.05 / 9.0, places=9)
+        # the last of the family is compared against alpha
+        self.assertAlmostEqual(decisions["rank|DRILL_C"]["threshold"], 0.05, places=9)
+
+    def test_the_test_of_a_drill_comes_from_the_class_that_carries_the_rule(self):
+        # the class with the largest effect has an interval that crosses zero,
+        # so it carries no evidence and must not veto the two classes that do
+        result = self._drill_result(
+            "DRILL_A",
+            {
+                "DB": (0.45, (-0.05, 0.95), 0.060),
+                "WR": (0.35, (0.20, 0.50), 0.001),
+                "TE": (0.32, (0.18, 0.46), 0.002),
+            },
+        )
+        record = run_layer_a.rule_shift(result)
+        self.assertEqual(record["class"], "WR")
+        self.assertAlmostEqual(record["p_value"], 0.001, places=9)
+        self.assertEqual(record["pair"], "2023-2024")
+
+    def test_a_drill_without_a_carrying_class_is_not_in_the_family(self):
+        # every class has an interval that crosses zero: nothing carries the
+        # shift, so the drill is not part of the family of that metric
+        result = self._drill_result("DRILL_A", {"DB": (0.45, (-0.05, 0.95), 0.060)})
+        self.assertIsNone(run_layer_a.rule_shift(result))
+        _decisions, p_values, _size = run_layer_a.family_decisions([result])
+        self.assertIsNone(p_values["shift|DRILL_A"])
+
+    def test_the_reason_of_a_non_rejected_effect_is_reported(self):
+        # an effect that crosses its threshold and whose interval excludes zero
+        # but that the family correction does not reject is reported as green,
+        # so that "checked and inconclusive" is not the same as "not checked"
+        result = base_verdict_result()
+        result["variance_classes"] = [
+            {"class": "DB", "eligible": True, "estimate": 0.35, "ci": (0.10, 0.60),
+             "p_value": 0.01}
+        ]
+        result["rank_classes"] = [
+            {"class": "DB", "eligible": True, "estimate": 0.25, "ci": None,
+             "p_value": 0.01}
+        ]
+        result["shift_classes"] = [
+            {"class": "DB", "eligible": True, "estimate": 0.20, "ci": (0.10, 0.30),
+             "p_value": 0.01}
+        ]
+        verdict, reasons = verdicts.evaluate_drill(result)
+        self.assertEqual(verdict, verdicts.GREEN)
+        green = [reason for reason in reasons if reason["level"] == verdicts.GREEN]
+        for rule in ("variance", "rank", "shift"):
+            self.assertTrue(any(reason["rule"] == rule for reason in green), rule)
+
+
+class ProtocolRuleTest(LayerATestCase):
+    """The yellow condition of section 5.2 on the official written protocol."""
+
+    def test_the_drill_lock_file_carries_the_protocol_of_every_drill(self):
+        self.assertEqual(len(verdicts.PROTOCOL_BY_DRILL), 56)
+        known = [name for name, value in verdicts.PROTOCOL_BY_DRILL.items()
+                 if value == "known"]
+        self.assertEqual(sorted(known), [
+            "BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION",
+            "FORTY_YARD_DASH",
+            "SHORT_SHUTTLE",
+            "THREE_CONE_DRILL",
+        ])
+
+    def test_a_drill_without_an_official_protocol_is_yellow(self):
+        result = base_verdict_result(drill="GAUNTLET_DRILL")
+        verdict, reasons = verdicts.evaluate_drill(result)
+        self.assertEqual(verdict, verdicts.YELLOW)
+        self.assertTrue(any(reason["rule"] == "protocol" for reason in reasons))
+
+    def test_a_drill_with_an_official_protocol_is_not_yellow_for_it(self):
+        result = base_verdict_result(drill="FORTY_YARD_DASH")
+        verdict, reasons = verdicts.evaluate_drill(result)
+        self.assertEqual(verdict, verdicts.GREEN)
+        self.assertFalse(any(reason["rule"] == "protocol" and
+                             reason["level"] == verdicts.YELLOW for reason in reasons))
+
+    def test_a_drill_that_is_not_in_the_lock_file_is_not_evaluated(self):
+        result = base_verdict_result(drill="DRILL_A")
+        verdict, reasons = verdicts.evaluate_drill(result)
+        self.assertEqual(verdict, verdicts.GREEN)
+        protocol = [reason for reason in reasons if reason["rule"] == "protocol"]
+        self.assertEqual(len(protocol), 1)
+        self.assertEqual(protocol[0]["level"], verdicts.GREEN)
+        self.assertIn("n/a", protocol[0]["text"])
+
+
 class MixedPositionClassTest(LayerATestCase):
-    """A drill that two position classes share, so a year pair holds two classes."""
 
     def _build(self, directory):
         players = []
