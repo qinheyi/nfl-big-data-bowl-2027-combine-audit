@@ -1,13 +1,12 @@
-# Freeze A
+# Freeze A (engine conformance)
 
 | item | value |
 | --- | --- |
-| **freeze timestamp (UTC)** | `2026-12-12T00:40:38Z` |
-| **freeze timestamp (local)** | `2026-12-12 08:40:38 CST` |
-| **manifest hash (SHA-256)** | `5f795cfa27b9de44bf03e9555f6865861f712c1fb34023f717a805940ef4d7e1` |
-| **files in the frozen set** | 29 |
-| **the commit the frozen set was verified against** | `0b9145a` |
-| **the freeze commit itself** | this file's commit — read it with `git log -1`, and cite it with its date in the writeup |
+| **freeze timestamp (UTC)** | `2026-12-12T15:58:16Z` |
+| **freeze timestamp (local)** | `2026-12-12 23:58:16 CST` |
+| **manifest hash (SHA-256)** | `47f0027ef6139e8adb1417216d1dfee2fb40e81df79dca86cabcd43f65bb67f7` |
+| **files in the frozen set** | 35 |
+| **the commit this freeze sits on** | `4e11345` |
 
 The manifest hash is the SHA-256 of `plan/manifest.sha256`, which lists the
 SHA-256 of every file of the frozen set, sorted by path. It is verified by:
