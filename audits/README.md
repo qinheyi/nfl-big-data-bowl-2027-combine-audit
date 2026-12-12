@@ -16,8 +16,8 @@ python3 audits/verdict_cases.py --list     # the table, no run
 python3 audits/compare_runs.py audits/_realrun audits/_realrun_fixed
 ```
 
-The two states: against the engine as first frozen (`1d3b573`, manifest
-`5f795cfa…ef4d7e1`) the harness reports **45 of 50 passing**; after the
+The two states: against the engine as first frozen (the commit `1d3b573`)
+the harness reports **45 of 50 passing**; after the
 conformance fixes it reports **50 of 50**. The fixes are logged in
 `nfl/CHANGELOG.md`. The freeze the audit ran against is named above; the
 current freeze is the one named in `plan/FREEZE.md`.
