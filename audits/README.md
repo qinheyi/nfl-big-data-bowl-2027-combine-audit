@@ -16,9 +16,11 @@ python3 audits/verdict_cases.py --list     # the table, no run
 python3 audits/compare_runs.py audits/_realrun audits/_realrun_fixed
 ```
 
-The two states: against the **frozen** engine (`1d3b573`, manifest
-`5f795cfa…ef4d7e1`) the harness reports **45 of 50 passing**; after the rev. 4
-fixes it reports **50 of 50**. The fixes are logged in `nfl/CHANGELOG.md`.
+The two states: against the engine as first frozen (`1d3b573`, manifest
+`5f795cfa…ef4d7e1`) the harness reports **45 of 50 passing**; after the
+conformance fixes it reports **50 of 50**. The fixes are logged in
+`nfl/CHANGELOG.md`. The freeze the audit ran against is named above; the
+current freeze is the one named in `plan/FREEZE.md`.
 
 `plan/thresholds.json` and `plan/analysis_plan.md` were not edited by the
 audit or by the fixes: the code was brought to the frozen text, not the other

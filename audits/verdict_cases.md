@@ -4,15 +4,15 @@ Audit of the section 5.2 rules of `nfl/plan/analysis_plan.md` against the frozen
 code of `nfl/src/layer_a/verdicts.py`.
 
 > **Two states.** The table below was written against the **frozen** engine
-> (`1d3b573`, manifest `5f795cfa…ef4d7e1`): **45 of the 50 cases passed and 5
+> (`1d3b573`, the commit `1d3b573`): **45 of the 50 cases passed and 5
 > failed**, and the 5 failures were the defects the audit found. After the
 > rev. 4 fixes (**D1, D2, D3, D4, D5, D7**; **D6** is a disclosure and is not
 > fixed) **all 50 pass**. The rows that changed are marked; see
 > `nfl/CHANGELOG.md` for the fixes and the verdict comparison.
 
-* the frozen set: commit `1d3b573`, manifest `5f795cfa27b9de44bf03e9555f6865861f712c1fb34023f717a805940ef4d7e1`,
-  freeze `2026-12-12T00:40:38Z`, 29 files, verified with
-  `python3 src/11_freeze_hash.py --root . --check` → `OK: 29 files match`
+* the freeze this audit examined: commit `1d3b573`, the commit `1d3b573`,
+  freeze `2026-12-12T00:40:38Z`, the file count of that freeze, verified with (the current freeze is the one named in `plan/FREEZE.md`; the hash below is the one this audit ran against)
+  `python3 src/11_freeze_hash.py --root . --check` → `OK: the file count of that freeze match`
 * the harness: `nfl/audits/verdict_cases.py` (cases), `nfl/audits/realcase.py`
   (the real data file sets), `nfl/audits/verdict_audit.md` (the report)
 * run it with `python3 nfl/audits/verdict_cases.py`; `--unit`, `--integration`

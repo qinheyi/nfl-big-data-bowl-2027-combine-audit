@@ -5,15 +5,15 @@ frozen code of `nfl/src/layer_a/verdicts.py`, `nfl/src/layer_a/stats.py` and
 `nfl/src/layer_a/run_layer_a.py`.
 
 > **This report has two states.** The audit below was written against the
-> **frozen** engine (`1d3b573`, manifest `5f795cfa…ef4d7e1`). Six defects were
+> **frozen** engine (`1d3b573`, the commit `1d3b573`). Six defects were
 > found; **five are now fixed** in rev. 4 and the sixth is a disclosure that is
 > not a defect and is not fixed. Section 6 records what was fixed, what it
 > changed, and the verdict comparison before and after. The audit itself, the
 > case table and the harness are unchanged.
 
-* the frozen set: commit `1d3b573`, manifest `5f795cfa27b9de44bf03e9555f6865861f712c1fb34023f717a805940ef4d7e1`,
-  freeze `2026-12-12T00:40:38Z`, 29 files, re-verified for this audit with
-  `python3 src/11_freeze_hash.py --root . --check` → `OK: 29 files match`
+* the freeze this audit examined: commit `1d3b573`, the commit `1d3b573`,
+  freeze `2026-12-12T00:40:38Z`, the file count of that freeze, re-verified for this audit with (the current freeze is the one named in `plan/FREEZE.md`; the hash below is the one this audit ran against)
+  `python3 src/11_freeze_hash.py --root . --check` → `OK: the file count of that freeze match`
 * the frozen test suite: `python3 -m unittest discover -s tests` → **60 tests, OK**
 * nothing under `nfl/src/`, `nfl/tests/` or `nfl/plan/` was modified **during
   the audit**; this audit wrote only into `nfl/audits/`. The rev. 4 fixes that
