@@ -412,3 +412,59 @@ flagged, the floor, and the floor met), 4 cases for the family and for the
 class that carries a rule, 1 case for the green reasons of a non-rejected
 effect, and 4 cases for the protocol rule. All 72 pass.
 
+### 2026-12-14 — the licence file the plan promised, and the writeup framing
+
+**Allowed.** Two changes, neither of which touches a statistic, a threshold, a
+window rule or an exclusion rule, so §7.2 applies and this entry is the record.
+
+**1 — `LICENSE` (MIT) added at the repository root.** The plan's §10 Step 1
+describes the published repository as "a public Git repository (MIT-licensed
+code)" and the README has said "MIT for the code in this repository" since
+before the freeze, but the file itself was never written — the claim had no
+artefact behind it. It matters beyond tidiness: the competition rules make the
+licence an obligation, not a courtesy. Rules §2.5 a requires a winner to
+license the submission and the source code that generated it under "an Open
+Source Initiative-approved license … that in no event limits commercial use",
+and §3.6 b deems publicly shared Competition Code licensed under an OSI
+approved license. An unlicensed repository satisfies neither. The text is the
+OSI MIT text as published by SPDX (`MIT.txt`, `license-list-data`), with the
+copyright line set to the Kaggle display name the writeup will carry. **The
+file sits outside the hashed set** — `plan/manifest.json` freezes
+`CHANGELOG.md`, `README.md`, `audits/`, `plan/…`, `src/` and `tests/`, and the
+repository root is not in it — so the manifest hash and the freeze check are
+unaffected. Verified after the commit:
+`python3 src/11_freeze_hash.py --root . --check` → `OK: 35 files match`.
+
+**2 — the freeze commit message and `plan/FREEZE.md` no longer assert something
+that is not true.** Both said, in the same words, *"No statistic of this layer
+was computed on real athlete identities before it."* For the first freeze
+(`1d3b573`, 2026-12-12T00:40:38Z) that was true. For the three freezes that
+followed it — `c6cdfca` (15:58:16Z), `64ff80b` (16:29:48Z) and `e16dbff`
+(16:36:23Z) — it was not: the engine audit ran the frozen estimator on real
+athlete identities before those timestamps, and this file records that
+deviation two sections above. So the commit message of a freeze and the
+change log inside the same frozen set contradicted each other, in permanent
+history that a reviewer can read. **The history is not rewritten** — rewriting
+it would destroy the very verifiability the freeze exists to provide, and it
+is not ours to rewrite. The sentence is removed from the template instead, and
+both templates now point at the record: the deviation is named, dated and
+located, and the writeup reports it in Limitations. This is §7.2 item 8 (re-
+issuing the frozen plan with prose corrections; a new hash is posted and both
+are kept) and §7.2 item 1 (a defect in the message, not in any computation):
+no statistic, threshold, decision rule, window rule, seed or hypothesis
+changed, and the verdict engine was not touched.
+
+**3 — `writeup/framing.md` gained a section.** It records two facts that the
+writeup now has to carry, both read verbatim from the competition discussion
+on 2026-12-14: that the host has **not** said whether Gate 1 additionally
+requires a play-level outcome (separation / pressure / EPA) while our
+pre-declared outcome metric is in-game movement, and that the organizers have
+stated they are "primarily focused on submissions that predominantly use the
+data provided as the core of their submission". The framing document is not in
+the hashed set either, and it contains no number that a verdict depends on.
+
+**Not changed:** no file in `plan/`, `src/` (other than the two message
+templates inside `13_freeze.py`, which compute no statistic), `tests/` or
+`audits/`; no hypothesis, statistic, threshold, decision rule, drill list,
+attempt-window rule or seed.
+

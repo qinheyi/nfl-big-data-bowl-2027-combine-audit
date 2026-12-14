@@ -1,5 +1,5 @@
 {
-  "manifest_sha256": "37b3c81e3ab1ec8f52ba7013d07b778ffbc8e17b006e70ad03e8ef6b667e2373",
+  "manifest_sha256": "b1a56d3c893e59d7d0b068055c0ae858dbd77e532ce755933b8087929ff80d60",
   "manifest_sha256_of": "plan/manifest.sha256",
   "file_count": 35,
   "frozen_paths": [
@@ -19,8 +19,8 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "296bab865902cd4e725ac0d4823cd71fdf67f97314c4a27a1c7becf9363f5189",
-      "bytes": 30880
+      "sha256": "f6f6201170f82558ecdde57b8edad6dd9635bdb541d77423f2776e80bdfc9ff5",
+      "bytes": 34598
     },
     {
       "path": "README.md",
@@ -144,8 +144,8 @@
     },
     {
       "path": "src/13_freeze.py",
-      "sha256": "f12e8e38a36f51e794d4d4c85e4eb108975f8d8cec76cb88f387115d776bc7b7",
-      "bytes": 8139
+      "sha256": "7eea068cc1fc6eea6a3d570d87a916d7a11d42e4b3ff55c446f91f59e7561953",
+      "bytes": 8607
     },
     {
       "path": "src/check_leakage.py",

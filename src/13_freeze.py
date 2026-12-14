@@ -142,9 +142,12 @@ manifest it records.
 - **Frozen:** the hypotheses and their explicit nulls, the drill list and its
   order, every threshold and the seed, the operational definitions of the
   statistics, the code that computes them, and the test suite.
-- **Not frozen:** the results. No statistic of this layer was computed on real
-  athlete identities before this timestamp. The code refuses to run on real
-  identities without an explicit confirmation flag for exactly this reason.
+- **Not frozen:** the results. The frozen set fixes the method; it contains no
+  reported number. The estimator refuses to run on real athlete identities
+  without an explicit confirmation flag, which is what keeps the plan's ordering
+  (§10 Step 4) — and the one time that gate was opened is recorded rather than
+  hidden: see `CHANGELOG.md`, 2026-12-12, "a deviation", and the writeup's
+  Limitations.
 - **Not in this repository:** the competition data, and the player-level derived
   table that is work on it.
 """.format(layer=args.layer, utc=utc_text, local=local_text,
@@ -165,11 +168,15 @@ manifest it records.
                "Manifest hash (SHA-256): {manifest}\n"
                "Files in the frozen set: {count}\n\n"
                "The analysis plan, the locked parameters, the drill list, the code and\n"
-               "the test suite are frozen at this timestamp. No statistic of this layer\n"
-               "was computed on real athlete identities before it. The competition data\n"
-               "is not part of this repository: it is CC BY-NC 4.0 and the rules forbid\n"
+               "the test suite are frozen at this timestamp. This freeze fixes the\n"
+               "method; it contains no reported number. The competition data is not\n"
+               "part of this repository: it is CC BY-NC 4.0 and the rules forbid\n"
                "redistributing it, so every published number is rebuilt from the official\n"
                "CSVs by the code in this set.\n\n"
+               "One deviation from the plan's ordering is recorded rather than hidden:\n"
+               "during the engine audit the frozen estimator was run on real athlete\n"
+               "identities, before the freeze was public. See CHANGELOG.md and the\n"
+               "writeup's Limitations.\n\n"
                "Verify with: python3 src/11_freeze_hash.py --root . --check\n"
                ).format(layer=args.layer, utc=utc_text, local=local_text,
                         manifest=manifest_hash, count=file_count)

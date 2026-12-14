@@ -141,3 +141,64 @@ that run, and no number from the audit run is quoted as a result.
 | athletes with no on-field play | 13 | named in the plan §3 |
 | minimum detectable shift at 80% power | `[FINAL]` | §5.3 |
 | statistic values identical between the two engine versions | 4,536 of 4,536 | the audit's cell-by-cell comparison |
+
+---
+
+## 8. Added 2026-12-14 — two things the writeup must now carry
+
+### 8.1 A gate risk we had not seen: does Gate 1 require a *play outcome*?
+
+On 2026-12-14 the discussion thread we already relied on (**760644**) was re-read in full. It
+has **three** replies, not the two our archive recorded. The one we had missed is a question
+from another participant:
+
+> *…does that in-game movement count as "regular-season NFL game performance" for Gate 1? Or
+> does Gate 1 also require a play outcome such as separation, pressure, or EPA?*
+> — Yi Yu, 760644 (verbatim, `competitions/nfl-new-threads-verbatim-2026-12-14.md` §2.3)
+
+Tom Bliss answered the first half twice — `Yes -- that would qualify as a performance
+outcome.` and `Using in game movement such as speed or acceleration is fine to use as an
+outcome metric.` — but **the second half, "does Gate 1 also require a play outcome", has no
+answer.** Our Layer A′ outcome metric is exactly *in-game movement* (regular-season in-game
+top speed), so this is not somebody else's problem: a judge who reads Gate 1 as requiring
+separation / pressure / EPA could hold that our explicit linkage does not satisfy the gate.
+
+**What this changes.** It does not change route B — route B is still the stronger submission
+— but it changes what route B has to *say*. The writeup must:
+
+1. quote the host twice, verbatim, so the reader sees the metric was blessed;
+2. state plainly that the host has **not** said whether a play-level outcome is additionally
+   required, and that we therefore chose the outcome metric the host blessed and named the
+   unresolved question in Limitations;
+3. say that our linkage is a **measurement** linkage — the same kinematic quantity on the
+   10 Hz scale, in the Combine and on the field — not a claim that Combine predicts outcome.
+
+**What this changes about the host question.** The two-question draft needs a third question
+or a widened first question: "if the linkage is explicit but the association is not
+significant — **and** if the outcome is an in-game movement measure rather than a play
+outcome — does Gate 1 still hold?" Both halves are unanswered; both are generic; both bear
+directly on our submission's shape. The draft now carries the third question as an optional
+block (`competitions/nfl-host-question-draft.md` §3B) with a recommendation.
+
+### 8.2 A quote that belongs in the method section, not only in the internal notes
+
+> `…however the judges are primarily focused on submissions that predominantly use the data
+> provided as the core of their submission`
+> — Addison Howard (Kaggle Staff), 759641 (verbatim, `competitions/nfl-new-threads-verbatim-2026-12-14.md` §3.3)
+
+Every estimate we report is computed from the competition's own CSVs and nothing else — no
+external roster, contract, injury or media data enters any published number. The writeup's
+method section should say that in one sentence **and cite this quote**, because it turns "we
+used no external data" from a limitation into a demonstration that we sit exactly where the
+judges are looking. The same applies to 760842: `Anything like above derived from the 2027
+Big Data Bowl data is of course fine to use` — the aggregate tables we publish are officially
+permitted, so the method section can say so instead of hoping.
+
+### 8.3 One closed item
+
+The official default Project Description template **does not exist in the public forum**: the
+participant who deleted theirs asked for a copy on 767625 and got **zero replies**
+(`competitions/nfl-new-threads-verbatim-2026-12-14.md` §9). Together with the official
+submission checklist, which checks five items and no sections at all, this settles the open
+question — **we do not build a draft to go looking for the template.** The writeup structure
+is ours, per this document.
