@@ -11,3 +11,8 @@ docs/
 # The project virtual environment. It carries the Kaggle client, which only
 # downloads the competition files; it is not part of the frozen set.
 .venv/
+
+# The writeup drafting notes are working documents, not the published surface.
+# They carry internal decisions and the draft's own open questions; the writeup
+# itself is published separately, at submission time, with the repository link.
+writeup/
