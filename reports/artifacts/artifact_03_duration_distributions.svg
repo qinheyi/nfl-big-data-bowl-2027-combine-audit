@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1316" viewBox="0 0 980 1316" role="img">
+<title>Attempt duration distribution by drill and draft year</title>
+<desc>The empirical distribution of the attempt durations of the drill with the strongest truncation evidence, and the truncation ratio of every drill and year.</desc>
+<rect x="0" y="0" width="980" height="1316" fill="#ffffff"/>
+<text x="16" y="26" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#111111" font-weight="bold">Is a year's duration cut at the top? — attempt durations by drill and year</text>
+<text x="16" y="45" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555">Attempt durations in seconds (the span of the tracking frames of the attempt, player only). Upper panel: the drill with the strongest truncation evidence. Lower panel: the</text>
+<text x="16" y="58" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555">p95 of every drill and year over the median of the p95 of the other two years; the rule fires below 0.75.</text>
+<line x1="16" y1="82" x2="964" y2="82" stroke="#333333" stroke-width="1" stroke-linecap="butt"/>
+<text x="16" y="112" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#111111" font-weight="bold">BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION — empirical distribution of the attempt durations</text>
+<circle cx="514" cy="109" r="3.4" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<text x="523" y="112" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#0072b2">2023: n = 69 attempts</text>
+<rect x="660.6" y="105.6" width="6.8" height="6.8" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<text x="673" y="112" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#d55e00">2024: n = 99 attempts</text>
+<polygon points="814,104.92 810.26,112.06 817.74,112.06" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="823" y="112" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#009e73">2025: n = 73 attempts</text>
+<line x1="74" y1="314" x2="810" y2="314" stroke="#8a8a8a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="74" y1="124" x2="74" y2="314" stroke="#8a8a8a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="74" y1="314" x2="810" y2="314" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="68" y="317" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">0%</text>
+<line x1="74" y1="266.5" x2="810" y2="266.5" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="68" y="269.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">25%</text>
+<line x1="74" y1="219" x2="810" y2="219" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="68" y="222" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">50%</text>
+<line x1="74" y1="171.5" x2="810" y2="171.5" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="68" y="174.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">75%</text>
+<line x1="74" y1="124" x2="810" y2="124" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="68" y="127" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">100%</text>
+<text x="74" y="327" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">0.0 s</text>
+<text x="221.2" y="327" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">3.6 s</text>
+<text x="368.4" y="327" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">7.2 s</text>
+<text x="515.6" y="327" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">10.8 s</text>
+<text x="662.8" y="327" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">14.4 s</text>
+<text x="810" y="327" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">18.1 s</text>
+<text x="442" y="342" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555" text-anchor="middle">attempt duration (seconds)</text>
+<polyline points="74,314 338.89,314 338.89,311.25 481.53,311.25 481.53,308.49 485.61,308.49 485.61,305.74 485.61,305.74 485.61,302.99 489.68,302.99 489.68,300.23 493.76,300.23 493.76,297.48 497.83,297.48 497.83,294.72 497.83,294.72 497.83,291.97 501.91,291.97 501.91,289.22 501.91,289.22 501.91,286.46 501.91,286.46 501.91,283.71 505.98,283.71 505.98,280.96 510.06,280.96 510.06,278.2 514.13,278.2 514.13,275.45 518.21,275.45 518.21,272.7 518.21,272.7 518.21,269.94 518.21,269.94 518.21,267.19 518.21,267.19 518.21,264.43 522.28,264.43 522.28,261.68 526.36,261.68 526.36,258.93 526.36,258.93 526.36,256.17 530.43,256.17 530.43,253.42 530.43,253.42 530.43,250.67 530.43,250.67 530.43,247.91 530.43,247.91 530.43,245.16 534.51,245.16 534.51,242.41 534.51,242.41 534.51,239.65 534.51,239.65 534.51,236.9 538.58,236.9 538.58,234.14 538.58,234.14 538.58,231.39 538.58,231.39 538.58,228.64 538.58,228.64 538.58,225.88 538.58,225.88 538.58,223.13 542.66,223.13 542.66,220.38 542.66,220.38 542.66,217.62 542.66,217.62 542.66,214.87 546.74,214.87 546.74,212.12 546.74,212.12 546.74,209.36 546.74,209.36 546.74,206.61 546.74,206.61 546.74,203.86 546.74,203.86 546.74,201.1 550.81,201.1 550.81,198.35 550.81,198.35 550.81,195.59 550.81,195.59 550.81,192.84 554.89,192.84 554.89,190.09 558.96,190.09 558.96,187.33 558.96,187.33 558.96,184.58 558.96,184.58 558.96,181.83 558.96,181.83 558.96,179.07 563.04,179.07 563.04,176.32 563.04,176.32 563.04,173.57 567.11,173.57 567.11,170.81 575.26,170.81 575.26,168.06 575.26,168.06 575.26,165.3 579.34,165.3 579.34,162.55 583.41,162.55 583.41,159.8 583.41,159.8 583.41,157.04 587.49,157.04 587.49,154.29 587.49,154.29 587.49,151.54 595.64,151.54 595.64,148.78 599.71,148.78 599.71,146.03 607.86,146.03 607.86,143.28 616.02,143.28 616.02,140.52 616.02,140.52 616.02,137.77 624.17,137.77 624.17,135.01 624.17,135.01 624.17,132.26 673.07,132.26 673.07,129.51 709.75,129.51 709.75,126.75 774.95,126.75 774.95,124" fill="none" stroke="#0072b2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="624.17" y1="124" x2="624.17" y2="314" stroke="#0072b2" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3,3"/>
+<text x="627.17" y="134" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#0072b2">2023 p95 13.50 s</text>
+<polyline points="74,314 289.99,314 289.99,312.08 289.99,312.08 289.99,310.16 294.07,310.16 294.07,308.24 294.07,308.24 294.07,306.32 294.07,306.32 294.07,304.4 298.14,304.4 298.14,302.48 298.14,302.48 298.14,300.57 298.14,300.57 298.14,298.65 298.14,298.65 298.14,296.73 298.14,296.73 298.14,294.81 298.14,294.81 298.14,292.89 298.14,292.89 298.14,290.97 302.22,290.97 302.22,289.05 302.22,289.05 302.22,287.13 302.22,287.13 302.22,285.21 302.22,285.21 302.22,283.29 302.22,283.29 302.22,281.37 302.22,281.37 302.22,279.45 302.22,279.45 302.22,277.54 302.22,277.54 302.22,275.62 302.22,275.62 302.22,273.7 302.22,273.7 302.22,271.78 306.29,271.78 306.29,269.86 306.29,269.86 306.29,267.94 306.29,267.94 306.29,266.02 306.29,266.02 306.29,264.1 306.29,264.1 306.29,262.18 306.29,262.18 306.29,260.26 306.29,260.26 306.29,258.34 306.29,258.34 306.29,256.42 306.29,256.42 306.29,254.51 306.29,254.51 306.29,252.59 306.29,252.59 306.29,250.67 306.29,250.67 306.29,248.75 306.29,248.75 306.29,246.83 306.29,246.83 306.29,244.91 310.37,244.91 310.37,242.99 310.37,242.99 310.37,241.07 310.37,241.07 310.37,239.15 310.37,239.15 310.37,237.23 314.44,237.23 314.44,235.31 314.44,235.31 314.44,233.39 314.44,233.39 314.44,231.47 314.44,231.47 314.44,229.56 314.44,229.56 314.44,227.64 314.44,227.64 314.44,225.72 314.44,225.72 314.44,223.8 314.44,223.8 314.44,221.88 314.44,221.88 314.44,219.96 314.44,219.96 314.44,218.04 314.44,218.04 314.44,216.12 318.52,216.12 318.52,214.2 318.52,214.2 318.52,212.28 318.52,212.28 318.52,210.36 318.52,210.36 318.52,208.44 318.52,208.44 318.52,206.53 322.59,206.53 322.59,204.61 322.59,204.61 322.59,202.69 322.59,202.69 322.59,200.77 322.59,200.77 322.59,198.85 322.59,198.85 322.59,196.93 322.59,196.93 322.59,195.01 322.59,195.01 322.59,193.09 322.59,193.09 322.59,191.17 322.59,191.17 322.59,189.25 322.59,189.25 322.59,187.33 322.59,187.33 322.59,185.41 322.59,185.41 322.59,183.49 322.59,183.49 322.59,181.58 326.67,181.58 326.67,179.66 326.67,179.66 326.67,177.74 326.67,177.74 326.67,175.82 326.67,175.82 326.67,173.9 326.67,173.9 326.67,171.98 326.67,171.98 326.67,170.06 326.67,170.06 326.67,168.14 326.67,168.14 326.67,166.22 326.67,166.22 326.67,164.3 326.67,164.3 326.67,162.38 326.67,162.38 326.67,160.46 326.67,160.46 326.67,158.55 326.67,158.55 326.67,156.63 326.67,156.63 326.67,154.71 326.67,154.71 326.67,152.79 326.67,152.79 326.67,150.87 330.74,150.87 330.74,148.95 330.74,148.95 330.74,147.03 330.74,147.03 330.74,145.11 330.74,145.11 330.74,143.19 330.74,143.19 330.74,141.27 330.74,141.27 330.74,139.35 330.74,139.35 330.74,137.43 330.74,137.43 330.74,135.52 334.82,135.52 334.82,133.6 338.89,133.6 338.89,131.68 338.89,131.68 338.89,129.76 338.89,129.76 338.89,127.84 342.97,127.84 342.97,125.92 342.97,125.92 342.97,124" fill="none" stroke="#d55e00" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="335.23" y1="124" x2="335.23" y2="314" stroke="#d55e00" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3,3"/>
+<text x="338.23" y="145" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#d55e00">2024 p95 6.41 s</text>
+<polyline points="74,314 420.4,314 420.4,311.4 440.78,311.4 440.78,308.79 440.78,308.79 440.78,306.19 444.85,306.19 444.85,303.59 448.93,303.59 448.93,300.99 448.93,300.99 448.93,298.38 448.93,298.38 448.93,295.78 448.93,295.78 448.93,293.18 448.93,293.18 448.93,290.58 457.08,290.58 457.08,287.97 457.08,287.97 457.08,285.37 457.08,285.37 457.08,282.77 457.08,282.77 457.08,280.16 461.15,280.16 461.15,277.56 461.15,277.56 461.15,274.96 461.15,274.96 461.15,272.36 465.23,272.36 465.23,269.75 465.23,269.75 465.23,267.15 465.23,267.15 465.23,264.55 469.3,264.55 469.3,261.95 469.3,261.95 469.3,259.34 469.3,259.34 469.3,256.74 469.3,256.74 469.3,254.14 469.3,254.14 469.3,251.53 469.3,251.53 469.3,248.93 473.38,248.93 473.38,246.33 473.38,246.33 473.38,243.73 473.38,243.73 473.38,241.12 473.38,241.12 473.38,238.52 477.46,238.52 477.46,235.92 477.46,235.92 477.46,233.32 477.46,233.32 477.46,230.71 477.46,230.71 477.46,228.11 477.46,228.11 477.46,225.51 477.46,225.51 477.46,222.9 481.53,222.9 481.53,220.3 481.53,220.3 481.53,217.7 481.53,217.7 481.53,215.1 485.61,215.1 485.61,212.49 485.61,212.49 485.61,209.89 489.68,209.89 489.68,207.29 489.68,207.29 489.68,204.68 489.68,204.68 489.68,202.08 489.68,202.08 489.68,199.48 493.76,199.48 493.76,196.88 493.76,196.88 493.76,194.27 493.76,194.27 493.76,191.67 497.83,191.67 497.83,189.07 501.91,189.07 501.91,186.47 501.91,186.47 501.91,183.86 501.91,183.86 501.91,181.26 501.91,181.26 501.91,178.66 501.91,178.66 501.91,176.05 501.91,176.05 501.91,173.45 505.98,173.45 505.98,170.85 510.06,170.85 510.06,168.25 510.06,168.25 510.06,165.64 514.13,165.64 514.13,163.04 514.13,163.04 514.13,160.44 514.13,160.44 514.13,157.84 522.28,157.84 522.28,155.23 522.28,155.23 522.28,152.63 522.28,152.63 522.28,150.03 522.28,150.03 522.28,147.42 522.28,147.42 522.28,144.82 526.36,144.82 526.36,142.22 530.43,142.22 530.43,139.62 530.43,139.62 530.43,137.01 534.51,137.01 534.51,134.41 538.58,134.41 538.58,131.81 575.26,131.81 575.26,129.21 575.26,129.21 575.26,126.6 583.41,126.6 583.41,124" fill="none" stroke="#009e73" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="536.14" y1="124" x2="536.14" y2="314" stroke="#009e73" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3,3"/>
+<text x="539.14" y="156" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#009e73">2025 p95 11.34 s</text>
+<line x1="453.61" y1="124" x2="453.61" y2="314" stroke="#333333" stroke-width="1.4" stroke-linecap="butt" stroke-dasharray="5,3"/>
+<text x="456.61" y="306" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#333333">the 0.75 limit of the rule (9.31 s)</text>
+<text x="16" y="368" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#111111" font-weight="bold">Truncation ratio of every drill and year: the p95 of the year over the median of the p95 of the other two years</text>
+<line x1="266" y1="390" x2="266" y2="1230" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt"/>
+<text x="266" y="1243" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">0.00</text>
+<line x1="342.73" y1="390" x2="342.73" y2="1230" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt"/>
+<text x="342.73" y="1243" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">0.25</text>
+<line x1="419.46" y1="390" x2="419.46" y2="1230" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt"/>
+<text x="419.46" y="1243" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">0.50</text>
+<line x1="496.19" y1="390" x2="496.19" y2="1230" stroke="#333333" stroke-width="1.4" stroke-linecap="butt" stroke-dasharray="5,3"/>
+<text x="496.19" y="1243" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">0.75</text>
+<line x1="572.92" y1="390" x2="572.92" y2="1230" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt"/>
+<text x="572.92" y="1243" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">1.00</text>
+<line x1="726.38" y1="390" x2="726.38" y2="1230" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt"/>
+<text x="726.38" y="1243" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">1.50</text>
+<text x="270" y="382" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#333333">the dashed line is the rule of the plan (0.75)</text>
+<text x="258" y="400.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BACK_PEDAL_AND_TRANSITION_45_DEGREE_REA…</text>
+<circle cx="732.86" cy="397.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="421.2" y="394.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<text x="430.4" y="400.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">R</text>
+<polygon points="615.62,393.66 612.1,400.38 619.14,400.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="400.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.52</text>
+<text x="258" y="415.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">OL_PULL_DRILL_FOLD_BLOCK_RIGHT</text>
+<circle cx="752.69" cy="412.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="445.39" y="409.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<text x="454.59" y="415.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">R</text>
+<polygon points="566.3,408.66 562.78,415.38 569.82,415.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="415.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.59</text>
+<text x="258" y="430.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SLANT_ROUTE_LEFT</text>
+<circle cx="668.79" cy="427.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="618" y="424.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="456.93,423.66 453.41,430.38 460.45,430.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="462.93" y="430.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">R</text>
+<text x="860" y="430.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.62</text>
+<text x="258" y="445.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BLOCK_EXPLOSION</text>
+<circle cx="698.75" cy="442.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="583" y="439.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="463.8,438.66 460.28,445.38 467.32,445.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="469.8" y="445.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">R</text>
+<text x="860" y="445.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.64</text>
+<text x="258" y="460.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">COMEBACK_ROUTE_RIGHT</text>
+<circle cx="493.25" cy="457.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<text x="499.25" y="460.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">R</text>
+<rect x="472.3" y="454.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<text x="481.5" y="460.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">R</text>
+<polygon points="822.19,453.66 818.67,460.38 825.71,460.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="460.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.68</text>
+<text x="258" y="475.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">RED_ZONE_FADE_RIGHT</text>
+<circle cx="528.36" cy="472.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="745.77" y="469.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="481.93,468.66 478.41,475.38 485.45,475.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="487.93" y="475.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">R</text>
+<text x="860" y="475.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.70</text>
+<text x="258" y="490.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FRONT_START_WAVE_DRILL_AND_LATERAL_REAC…</text>
+<circle cx="606.62" cy="487.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="615.89" y="484.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="502.31,483.66 498.79,490.38 505.83,490.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="490.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.77</text>
+<text x="258" y="505.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">WHEEL_ROUTE_LEFT</text>
+<circle cx="578.08" cy="502.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="632.51" y="499.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="513.16,498.66 509.64,505.38 516.68,505.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="505.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.81</text>
+<text x="258" y="520.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE</text>
+<circle cx="605.01" cy="517.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="603.18" y="514.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="513.69,513.66 510.17,520.38 517.21,520.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="520.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.81</text>
+<text x="258" y="535.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">CORNER_ROUTE</text>
+<circle cx="516.86" cy="532.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="667.33" y="529.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="545.22,528.66 541.7,535.38 548.74,535.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="535.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.82</text>
+<text x="258" y="550.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FOUR_BAG_AGILITY_DRILL</text>
+<circle cx="600.55" cy="547.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="603.66" y="544.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="516.98,543.66 513.46,550.38 520.5,550.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="550.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.82</text>
+<text x="258" y="565.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SLOT_SAIL_ROUTE_RIGHT</text>
+<circle cx="579.55" cy="562.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="616.05" y="559.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="524.87,558.66 521.35,565.38 528.39,565.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="565.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.84</text>
+<text x="258" y="580.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BODY_CONTROL_DRILL</text>
+<circle cx="597.87" cy="577.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="592.88" y="574.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="528.31,573.66 524.79,580.38 531.83,580.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="580.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.85</text>
+<text x="258" y="595.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">GAUNTLET_DRILL</text>
+<circle cx="528.32" cy="592.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="589.88" y="589.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="600.88,588.66 597.36,595.38 604.4,595.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="595.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.85</text>
+<text x="258" y="610.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FLAT_ROUTE_LEFT</text>
+<circle cx="529.36" cy="607.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="669.28" y="604.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="530.81,603.66 527.29,610.38 534.33,610.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="610.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.86</text>
+<text x="258" y="625.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">IN_ROUTE_LEFT</text>
+<circle cx="550.77" cy="622.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="642.11" y="619.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="530.55,618.66 527.03,625.38 534.07,625.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="625.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.86</text>
+<text x="258" y="640.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SHORT_SHUTTLE</text>
+<circle cx="532.13" cy="637.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="642.73" y="634.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="548.61,633.66 545.09,640.38 552.13,640.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="640.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.87</text>
+<text x="258" y="655.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL</text>
+<circle cx="619.11" cy="652.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="566.85" y="649.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="533.58,648.66 530.06,655.38 537.1,655.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="655.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.87</text>
+<text x="258" y="670.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">OL_PULL_DRILL_DEEP_SHORT_PULL_LEFT</text>
+<circle cx="656.9" cy="667.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="530.85" y="664.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="537.92,663.66 534.4,670.38 541.44,670.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="670.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.87</text>
+<text x="258" y="685.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">W_DRILL</text>
+<circle cx="621.69" cy="682.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="533.32" y="679.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="564.58,678.66 561.06,685.38 568.1,685.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="685.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.88</text>
+<text x="258" y="700.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">TERYL_AUSTIN_DRILL_1</text>
+<circle cx="604.13" cy="697.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="534.92" y="694.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="578.94,693.66 575.42,700.38 582.46,700.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="700.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.89</text>
+<text x="258" y="715.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">DAGGER_ROUTE_LEFT</text>
+<circle cx="629.47" cy="712.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="539.57" y="709.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="551.33,708.66 547.81,715.38 554.85,715.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="715.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.90</text>
+<text x="258" y="730.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">CURL_ROUTE_RIGHT</text>
+<circle cx="563.49" cy="727.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="609.21" y="724.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="545.43,723.66 541.91,730.38 548.95,730.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="730.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.91</text>
+<text x="258" y="745.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">POST_CORNER_ROUTE_RIGHT</text>
+<circle cx="552.53" cy="742.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="621.57" y="739.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="545.52,738.66 542,745.38 549.04,745.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="745.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.91</text>
+<text x="258" y="760.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">PASS_RUSH_DROP</text>
+<circle cx="556.1" cy="757.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="616.82" y="754.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="546.05,753.66 542.53,760.38 549.57,760.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="760.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.91</text>
+<text x="258" y="775.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">HOOK_ROUTE_RIGHT</text>
+<circle cx="547.81" cy="772.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="577.34" y="769.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="591.54,768.66 588.02,775.38 595.06,775.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="775.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.92</text>
+<text x="258" y="790.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">RUN_AND_CLUB_DRILL</text>
+<circle cx="552.59" cy="787.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="546.56" y="784.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="619.74,783.66 616.22,790.38 623.26,790.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="790.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.92</text>
+<text x="258" y="805.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BOX_DRILL</text>
+<circle cx="550.01" cy="802.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="582.21" y="799.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="584.23,798.66 580.71,805.38 587.75,805.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="805.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.93</text>
+<text x="258" y="820.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">OL_PULL_DRILL_LONG_PULL_RIGHT</text>
+<circle cx="588.64" cy="817.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="548.81" y="814.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="578.89,813.66 575.37,820.38 582.41,820.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="820.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.93</text>
+<text x="258" y="835.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">TERYL_AUSTIN_DRILL_2</text>
+<circle cx="552.05" cy="832.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="611.44" y="829.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="554.73,828.66 551.21,835.38 558.25,835.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="835.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.93</text>
+<text x="258" y="850.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SCREEN_DRILL</text>
+<circle cx="586.64" cy="847.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="550.72" y="844.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="578.84,843.66 575.32,850.38 582.36,850.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="850.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.94</text>
+<text x="258" y="865.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BACK_PEDAL_AND_REACT</text>
+<circle cx="574.62" cy="862.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="585.07" y="859.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="556.43,858.66 552.91,865.38 559.95,865.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="865.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.95</text>
+<text x="258" y="880.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">THREE_CONE_DRILL</text>
+<circle cx="579.96" cy="877.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="556.97" y="874.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="578.9,873.66 575.38,880.38 582.42,880.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="880.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.96</text>
+<text x="258" y="895.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SLOT_STRIKE_ROUTE_LEFT</text>
+<circle cx="595.42" cy="892.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="558.18" y="889.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="562.75,888.66 559.23,895.38 566.27,895.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="895.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.96</text>
+<text x="258" y="910.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">OVER_SHOULDER_ADJUST</text>
+<circle cx="568.87" cy="907.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="558.71" y="904.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="588.39,903.66 584.87,910.38 591.91,910.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="910.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.96</text>
+<text x="258" y="925.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">GO_ROUTE_RIGHT</text>
+<circle cx="571.77" cy="922.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="563.45" y="919.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="580.44,918.66 576.92,925.38 583.96,925.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="925.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.98</text>
+<text x="258" y="940.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">RUN_THE_HOOP_DRILL</text>
+<circle cx="569.19" cy="937.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="564.36" y="934.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="582.14,933.66 578.62,940.38 585.66,940.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="940.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.98</text>
+<text x="258" y="955.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FORTY_YARD_DASH</text>
+<circle cx="567.63" cy="952.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="572.39" y="949.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="575.59,948.66 572.07,955.38 579.11,955.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="955.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.98</text>
+<text x="258" y="970.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">PASS_RUSH_DRILL</text>
+<circle cx="568.35" cy="967.5" r="3.2" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<rect x="575.27" y="964.3" width="6.4" height="6.4" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<polygon points="572,963.66 568.48,970.38 575.52,970.38" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="860" y="970.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">0.99</text>
+<text x="258" y="985.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">CIRCUS_ROUTE_LEFT</text>
+<text x="258" y="1000.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">END_ZONE_FADE_RIGHT</text>
+<text x="258" y="1015.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FOUR_BAG_SHUFFLE_DRILL</text>
+<text x="258" y="1030.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">LINE</text>
+<text x="258" y="1045.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">LINE_DRILL</text>
+<text x="258" y="1060.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">OVER_THE_SHOULDER_ADJUST</text>
+<text x="258" y="1075.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">PASS_PRO-MIRROR_DRILL</text>
+<text x="258" y="1090.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">PASS_PRO_MIRROR_DRILL</text>
+<text x="258" y="1105.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">POST_CORNER_ROUTE_LEFT</text>
+<text x="258" y="1120.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SHORT_ZONE_BREAKS</text>
+<text x="258" y="1135.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SHORT_ZONE_BREAK_FLAT_WHEEL</text>
+<text x="258" y="1150.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SHORT_ZONE_BREAK_FORWARD</text>
+<text x="258" y="1165.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SHORT_ZONE_BREAK_INSIDE</text>
+<text x="258" y="1180.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SHUFFLE_SPRINT_AND_COD_DRILL</text>
+<text x="258" y="1195.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SPEED_OUT_LEFT</text>
+<text x="258" y="1210.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SPEED_OUT_ROUTE_LEFT</text>
+<text x="258" y="1225.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">WAVE_DRILL</text>
+<text x="860" y="1243" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">smallest ratio</text>
+<circle cx="16" cy="1253" r="3.4" fill="#0072b2" stroke="#0072b2" stroke-width="1"/>
+<text x="25" y="1256" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111">2023</text>
+<rect x="132.6" y="1249.6" width="6.8" height="6.8" fill="#d55e00" stroke="#d55e00" stroke-width="1"/>
+<text x="145" y="1256" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111">2024</text>
+<polygon points="256,1248.92 252.26,1256.06 259.74,1256.06" fill="#009e73" stroke="#009e73" stroke-width="1"/>
+<text x="265" y="1256" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111">2025</text>
+<text x="376" y="1256" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b">R = the truncation rule fired (red)</text>
+<text x="16" y="1278" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* The rows of the lower panel are sorted by the smallest ratio of the drill, so the drills with the strongest evidence are at the top; the upper panel shows that drill.</text>
+<text x="16" y="1290" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* The rule of the plan (D11) fires when the p95 of a year is below 0.75 times the median of the p95 of the other two years, or when the change-point scan finds a hard ceiling.</text>
+<text x="16" y="1302" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* A duration is the span of the frames of the attempt at 10 Hz, not the clock time of the drill and not the published duration of the drill.</text>
+</svg>

@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="1362" viewBox="0 0 912 1362" role="img">
+<title>Cross year rank agreement by drill</title>
+<desc>A matrix of the rank-biserial correlation between the draft years of every drill, one row per drill and one column per year pair.</desc>
+<rect x="0" y="0" width="912" height="1362" fill="#ffffff"/>
+<text x="16" y="26" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#111111" font-weight="bold">Where two drafts rank the athletes alike — rank separation by drill and year pair</text>
+<text x="16" y="45" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555">The rank-biserial correlation of the athlete level metric between the two cohorts of a year pair, inside one position class; 0 means the two cohorts are</text>
+<text x="16" y="58" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555">exchangeable in rank. The value of a cell is the largest absolute value over the position classes.</text>
+<line x1="16" y1="82" x2="896" y2="82" stroke="#333333" stroke-width="1" stroke-linecap="butt"/>
+<text x="431" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#111111" text-anchor="middle" font-weight="bold">2023-2024</text>
+<text x="581" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#111111" text-anchor="middle" font-weight="bold">2023-2025</text>
+<text x="731" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#111111" text-anchor="middle" font-weight="bold">2024-2025</text>
+<text x="851" y="104" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#111111" text-anchor="middle" font-weight="bold">verdict</text>
+<text x="348" y="131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL ★</text>
+<rect x="358" y="119" width="146" height="17" fill="#7aa2cb" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.583</text>
+<rect x="508" y="119" width="146" height="17" fill="#8aadd1" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.509</text>
+<rect x="658" y="119" width="146" height="17" fill="#e3b6bc" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.291</text>
+<text x="818" y="131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="138" x2="896" y2="138" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">BACK_PEDAL_AND_REACT</text>
+<rect x="358" y="139" width="146" height="17" fill="#c6d6e6" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.228</text>
+<rect x="508" y="139" width="146" height="17" fill="#84a9cf" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.539</text>
+<rect x="658" y="139" width="146" height="17" fill="#a7c1db" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.376</text>
+<text x="818" y="151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="158" x2="896" y2="158" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">BACK_PEDAL_AND_TRANSITION_45_DEGREE_REACTION ★</text>
+<rect x="358" y="159" width="146" height="17" fill="#2166ac" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-1.000</text>
+<rect x="508" y="159" width="146" height="17" fill="#437db8" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.841</text>
+<rect x="658" y="159" width="146" height="17" fill="#b2182b" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+1.000</text>
+<text x="818" y="171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="178" x2="896" y2="178" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">BLOCK_EXPLOSION</text>
+<rect x="358" y="179" width="146" height="17" fill="#a7c0db" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.376</text>
+<rect x="508" y="179" width="146" height="17" fill="#598cc0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.739</text>
+<rect x="658" y="179" width="146" height="17" fill="#a2bdd9" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.398</text>
+<text x="818" y="191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="198" x2="896" y2="198" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">BODY_CONTROL_DRILL ★</text>
+<rect x="358" y="199" width="146" height="17" fill="#c24d5c" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.762</text>
+<rect x="508" y="199" width="146" height="17" fill="#d07a85" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.558</text>
+<rect x="658" y="199" width="146" height="17" fill="#6b98c6" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.653</text>
+<text x="818" y="211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="218" x2="896" y2="218" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">BOX_DRILL ★</text>
+<rect x="358" y="219" width="146" height="17" fill="#d8939c" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.447</text>
+<rect x="508" y="219" width="146" height="17" fill="#ca6773" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.647</text>
+<rect x="658" y="219" width="146" height="17" fill="#eedbdd" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.127</text>
+<text x="818" y="231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="238" x2="896" y2="238" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="251" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">CIRCUS_ROUTE_LEFT</text>
+<rect x="358" y="239" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="251" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="239" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="251" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="239" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="251" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="251" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="258" x2="896" y2="258" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="271" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">COMEBACK_ROUTE_RIGHT ★</text>
+<rect x="358" y="259" width="146" height="17" fill="#c0d2e4" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="271" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.257</text>
+<rect x="508" y="259" width="146" height="17" fill="#b72738" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="271" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.934</text>
+<rect x="658" y="259" width="146" height="17" fill="#b62537" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="271" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.941</text>
+<text x="818" y="271" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="278" x2="896" y2="278" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="291" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">CORNER_ROUTE ★</text>
+<rect x="358" y="279" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="291" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="279" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="291" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="279" width="146" height="17" fill="#3573b3" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="291" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.909</text>
+<text x="818" y="291" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="298" x2="896" y2="298" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="311" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">CURL_ROUTE_RIGHT ★</text>
+<rect x="358" y="299" width="146" height="17" fill="#c8606d" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="311" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.677</text>
+<rect x="508" y="299" width="146" height="17" fill="#ecf0f3" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="311" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.050</text>
+<rect x="658" y="299" width="146" height="17" fill="#447db8" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="311" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.838</text>
+<text x="818" y="311" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="318" x2="896" y2="318" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="331" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">DAGGER_ROUTE_LEFT</text>
+<rect x="358" y="319" width="146" height="17" fill="#c3d3e5" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="331" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.245</text>
+<rect x="508" y="319" width="146" height="17" fill="#c6d6e6" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="331" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.231</text>
+<rect x="658" y="319" width="146" height="17" fill="#f7f6f6" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="331" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.005</text>
+<text x="818" y="331" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="338" x2="896" y2="338" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="351" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">END_ZONE_FADE_RIGHT</text>
+<rect x="358" y="339" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="351" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="339" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="351" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="339" width="146" height="17" fill="#e4b9bf" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="351" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.277</text>
+<text x="818" y="351" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="358" x2="896" y2="358" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="371" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE ★</text>
+<rect x="358" y="359" width="146" height="17" fill="#efdddf" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="371" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.118</text>
+<rect x="508" y="359" width="146" height="17" fill="#3d79b6" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="371" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.868</text>
+<rect x="658" y="359" width="146" height="17" fill="#3070b1" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="371" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.930</text>
+<text x="818" y="371" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="378" x2="896" y2="378" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="391" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">FLAT_ROUTE_LEFT ★</text>
+<rect x="358" y="379" width="146" height="17" fill="#b31c2f" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="391" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.981</text>
+<rect x="508" y="379" width="146" height="17" fill="#a3beda" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="391" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.392</text>
+<rect x="658" y="379" width="146" height="17" fill="#276aae" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="391" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.973</text>
+<text x="818" y="391" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="398" x2="896" y2="398" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="411" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">FORTY_YARD_DASH ★</text>
+<rect x="358" y="399" width="146" height="17" fill="#89acd0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="411" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.515</text>
+<rect x="508" y="399" width="146" height="17" fill="#c9636f" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="411" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.665</text>
+<rect x="658" y="399" width="146" height="17" fill="#bf4251" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="411" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.812</text>
+<text x="818" y="411" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="418" x2="896" y2="418" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="431" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">FOUR_BAG_AGILITY_DRILL ★</text>
+<rect x="358" y="419" width="146" height="17" fill="#f5f2f2" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="431" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.023</text>
+<rect x="508" y="419" width="146" height="17" fill="#3775b4" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="431" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.898</text>
+<rect x="658" y="419" width="146" height="17" fill="#427cb7" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="431" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.847</text>
+<text x="818" y="431" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="438" x2="896" y2="438" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="451" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">FOUR_BAG_SHUFFLE_DRILL</text>
+<rect x="358" y="439" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="451" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="439" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="451" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="439" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="451" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="451" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="458" x2="896" y2="458" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="471" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">FRONT_START_WAVE_DRILL_AND_LATERAL_REACTION ★</text>
+<rect x="358" y="459" width="146" height="17" fill="#c14958" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="471" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.781</text>
+<rect x="508" y="459" width="146" height="17" fill="#3b78b5" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="471" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.876</text>
+<rect x="658" y="459" width="146" height="17" fill="#2166ac" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="471" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-1.000</text>
+<text x="818" y="471" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="478" x2="896" y2="478" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="491" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">GAUNTLET_DRILL ★</text>
+<rect x="358" y="479" width="146" height="17" fill="#b7293a" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="491" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.925</text>
+<rect x="508" y="479" width="146" height="17" fill="#b2182b" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="491" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+1.000</text>
+<rect x="658" y="479" width="146" height="17" fill="#b2182b" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="491" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+1.000</text>
+<text x="818" y="491" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="498" x2="896" y2="498" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="511" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">GO_ROUTE_RIGHT</text>
+<rect x="358" y="499" width="146" height="17" fill="#94b4d4" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="511" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.461</text>
+<rect x="508" y="499" width="146" height="17" fill="#bed0e3" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="511" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.268</text>
+<rect x="658" y="499" width="146" height="17" fill="#e8c8cc" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="511" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.213</text>
+<text x="818" y="511" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="518" x2="896" y2="518" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="531" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">HOOK_ROUTE_RIGHT ★</text>
+<rect x="358" y="519" width="146" height="17" fill="#c14a59" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="531" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.776</text>
+<rect x="508" y="519" width="146" height="17" fill="#d2818b" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="531" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.529</text>
+<rect x="658" y="519" width="146" height="17" fill="#91b2d3" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="531" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.475</text>
+<text x="818" y="531" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="538" x2="896" y2="538" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="551" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">IN_ROUTE_LEFT ★</text>
+<rect x="358" y="539" width="146" height="17" fill="#be3f4f" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="551" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.823</text>
+<rect x="508" y="539" width="146" height="17" fill="#dde5ee" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="551" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.124</text>
+<rect x="658" y="539" width="146" height="17" fill="#3272b2" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="551" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.919</text>
+<text x="818" y="551" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="558" x2="896" y2="558" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="571" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">LINE</text>
+<rect x="358" y="559" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="571" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="559" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="571" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="559" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="571" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="571" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="578" x2="896" y2="578" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="591" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">LINE_DRILL</text>
+<rect x="358" y="579" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="591" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="579" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="591" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="579" width="146" height="17" fill="#eff2f4" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="591" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.037</text>
+<text x="818" y="591" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="598" x2="896" y2="598" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="611" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">OL_PULL_DRILL_DEEP_SHORT_PULL_LEFT ★</text>
+<rect x="358" y="599" width="146" height="17" fill="#457eb9" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="611" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.833</text>
+<rect x="508" y="599" width="146" height="17" fill="#6292c3" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="611" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.698</text>
+<rect x="658" y="599" width="146" height="17" fill="#d17d87" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="611" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.549</text>
+<text x="818" y="611" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="618" x2="896" y2="618" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="631" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">OL_PULL_DRILL_FOLD_BLOCK_RIGHT ★</text>
+<rect x="358" y="619" width="146" height="17" fill="#4e84bc" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="631" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.790</text>
+<rect x="508" y="619" width="146" height="17" fill="#edf0f3" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="631" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.047</text>
+<rect x="658" y="619" width="146" height="17" fill="#c04554" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="631" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.799</text>
+<text x="818" y="631" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="638" x2="896" y2="638" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="651" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">OL_PULL_DRILL_LONG_PULL_RIGHT ★</text>
+<rect x="358" y="639" width="146" height="17" fill="#77a1ca" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="651" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.596</text>
+<rect x="508" y="639" width="146" height="17" fill="#6f9bc7" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="651" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.634</text>
+<rect x="658" y="639" width="146" height="17" fill="#cedbe8" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="651" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.193</text>
+<text x="818" y="651" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="658" x2="896" y2="658" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="671" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">OVER_SHOULDER_ADJUST ★</text>
+<rect x="358" y="659" width="146" height="17" fill="#ebd1d4" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="671" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.170</text>
+<rect x="508" y="659" width="146" height="17" fill="#cf7580" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="671" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.585</text>
+<rect x="658" y="659" width="146" height="17" fill="#4c83bb" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="671" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.801</text>
+<text x="818" y="671" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="678" x2="896" y2="678" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="691" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">OVER_THE_SHOULDER_ADJUST</text>
+<rect x="358" y="679" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="691" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="679" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="691" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="679" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="691" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="691" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="698" x2="896" y2="698" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="711" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">PASS_PRO-MIRROR_DRILL ★</text>
+<rect x="358" y="699" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="711" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="699" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="711" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="699" width="146" height="17" fill="#96b5d5" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="711" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.453</text>
+<text x="818" y="711" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="718" x2="896" y2="718" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="731" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">PASS_PRO_MIRROR_DRILL</text>
+<rect x="358" y="719" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="731" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="719" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="731" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="719" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="731" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="731" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="738" x2="896" y2="738" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="751" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">PASS_RUSH_DRILL ★</text>
+<rect x="358" y="739" width="146" height="17" fill="#d3848e" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="751" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.516</text>
+<rect x="508" y="739" width="146" height="17" fill="#cd6f7b" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="751" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.608</text>
+<rect x="658" y="739" width="146" height="17" fill="#e5bbc0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="751" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.267</text>
+<text x="818" y="751" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="758" x2="896" y2="758" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="771" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">PASS_RUSH_DROP ★</text>
+<rect x="358" y="759" width="146" height="17" fill="#d4e0eb" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="771" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.162</text>
+<rect x="508" y="759" width="146" height="17" fill="#97b6d5" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="771" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.450</text>
+<rect x="658" y="759" width="146" height="17" fill="#abc4dc" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="771" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.354</text>
+<text x="818" y="771" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="778" x2="896" y2="778" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="791" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">POST_CORNER_ROUTE_LEFT</text>
+<rect x="358" y="779" width="146" height="17" fill="#f2e6e8" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="791" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.074</text>
+<rect x="508" y="779" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="791" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="779" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="791" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="791" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="798" x2="896" y2="798" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="811" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">POST_CORNER_ROUTE_RIGHT ★</text>
+<rect x="358" y="799" width="146" height="17" fill="#bb3444" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="811" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.876</text>
+<rect x="508" y="799" width="146" height="17" fill="#c45361" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="811" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.735</text>
+<rect x="658" y="799" width="146" height="17" fill="#5f90c2" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="811" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.709</text>
+<text x="818" y="811" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="818" x2="896" y2="818" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="831" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">RED_ZONE_FADE_RIGHT ★</text>
+<rect x="358" y="819" width="146" height="17" fill="#eef1f4" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="831" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.042</text>
+<rect x="508" y="819" width="146" height="17" fill="#7ba3cb" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="831" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.582</text>
+<rect x="658" y="819" width="146" height="17" fill="#85aacf" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="831" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.532</text>
+<text x="818" y="831" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="838" x2="896" y2="838" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="851" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">RUN_AND_CLUB_DRILL ★</text>
+<rect x="358" y="839" width="146" height="17" fill="#e9edf2" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="851" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.067</text>
+<rect x="508" y="839" width="146" height="17" fill="#bf4150" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="851" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.817</text>
+<rect x="658" y="839" width="146" height="17" fill="#ba3142" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="851" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.887</text>
+<text x="818" y="851" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="858" x2="896" y2="858" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="871" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">RUN_THE_HOOP_DRILL</text>
+<rect x="358" y="859" width="146" height="17" fill="#dee6ee" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="871" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.118</text>
+<rect x="508" y="859" width="146" height="17" fill="#ebd2d5" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="871" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.168</text>
+<rect x="658" y="859" width="146" height="17" fill="#e4babf" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="871" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.273</text>
+<text x="818" y="871" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="878" x2="896" y2="878" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="891" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SCREEN_DRILL ★</text>
+<rect x="358" y="879" width="146" height="17" fill="#8eb0d2" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="891" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.489</text>
+<rect x="508" y="879" width="146" height="17" fill="#88acd0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="891" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.520</text>
+<rect x="658" y="879" width="146" height="17" fill="#f6f7f7" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="891" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.003</text>
+<text x="818" y="891" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="898" x2="896" y2="898" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="911" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SHORT_SHUTTLE</text>
+<rect x="358" y="899" width="146" height="17" fill="#c75d6a" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="911" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.692</text>
+<rect x="508" y="899" width="146" height="17" fill="#c85e6b" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="911" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.685</text>
+<rect x="658" y="899" width="146" height="17" fill="#5f90c2" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="911" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.711</text>
+<text x="818" y="911" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="918" x2="896" y2="918" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="931" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SHORT_ZONE_BREAKS ★</text>
+<rect x="358" y="919" width="146" height="17" fill="#2267ac" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="931" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.995</text>
+<rect x="508" y="919" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="931" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="919" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="931" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="931" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="938" x2="896" y2="938" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="951" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SHORT_ZONE_BREAK_FLAT_WHEEL</text>
+<rect x="358" y="939" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="951" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="939" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="951" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="939" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="951" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="951" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="958" x2="896" y2="958" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="971" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SHORT_ZONE_BREAK_FORWARD</text>
+<rect x="358" y="959" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="971" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="959" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="971" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="959" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="971" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="971" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="978" x2="896" y2="978" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="991" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SHORT_ZONE_BREAK_INSIDE</text>
+<rect x="358" y="979" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="991" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="979" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="991" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="979" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="991" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="991" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="998" x2="896" y2="998" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1011" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SHUFFLE_SPRINT_AND_COD_DRILL</text>
+<rect x="358" y="999" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1011" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="999" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1011" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="999" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1011" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="1011" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="1018" x2="896" y2="1018" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1031" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SLANT_ROUTE_LEFT ★</text>
+<rect x="358" y="1019" width="146" height="17" fill="#568abf" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1031" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.751</text>
+<rect x="508" y="1019" width="146" height="17" fill="#2166ac" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1031" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-1.000</text>
+<rect x="658" y="1019" width="146" height="17" fill="#2166ac" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1031" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-1.000</text>
+<text x="818" y="1031" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="1038" x2="896" y2="1038" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1051" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SLOT_SAIL_ROUTE_RIGHT ★</text>
+<rect x="358" y="1039" width="146" height="17" fill="#578bbf" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1051" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.747</text>
+<rect x="508" y="1039" width="146" height="17" fill="#5388bd" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1051" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.768</text>
+<rect x="658" y="1039" width="146" height="17" fill="#e7c5c9" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1051" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.226</text>
+<text x="818" y="1051" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="1058" x2="896" y2="1058" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1071" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SLOT_STRIKE_ROUTE_LEFT ★</text>
+<rect x="358" y="1059" width="146" height="17" fill="#80a6cd" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1071" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.557</text>
+<rect x="508" y="1059" width="146" height="17" fill="#cedbe8" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1071" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.194</text>
+<rect x="658" y="1059" width="146" height="17" fill="#d58992" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1071" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.494</text>
+<text x="818" y="1071" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="1078" x2="896" y2="1078" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1091" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SPEED_OUT_LEFT</text>
+<rect x="358" y="1079" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1091" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="1079" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1091" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="1079" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1091" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="1091" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="1098" x2="896" y2="1098" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1111" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">SPEED_OUT_ROUTE_LEFT ★</text>
+<rect x="358" y="1099" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1111" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="1099" width="146" height="17" fill="#b62537" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1111" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.942</text>
+<rect x="658" y="1099" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1111" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="1111" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="1118" x2="896" y2="1118" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">TERYL_AUSTIN_DRILL_1 ★</text>
+<rect x="358" y="1119" width="146" height="17" fill="#3171b1" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.927</text>
+<rect x="508" y="1119" width="146" height="17" fill="#81a7ce" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.552</text>
+<rect x="658" y="1119" width="146" height="17" fill="#c14857" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.784</text>
+<text x="818" y="1131" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="1138" x2="896" y2="1138" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">TERYL_AUSTIN_DRILL_2 ★</text>
+<rect x="358" y="1139" width="146" height="17" fill="#ca6672" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.652</text>
+<rect x="508" y="1139" width="146" height="17" fill="#cad8e7" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">-0.211</text>
+<rect x="658" y="1139" width="146" height="17" fill="#6292c3" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-0.696</text>
+<text x="818" y="1151" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="1158" x2="896" y2="1158" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">THREE_CONE_DRILL</text>
+<rect x="358" y="1159" width="146" height="17" fill="#e3b6bc" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.292</text>
+<rect x="508" y="1159" width="146" height="17" fill="#c14a58" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.778</text>
+<rect x="658" y="1159" width="146" height="17" fill="#bc3848" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.856</text>
+<text x="818" y="1171" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<line x1="16" y1="1178" x2="896" y2="1178" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">WAVE_DRILL</text>
+<rect x="358" y="1179" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="508" y="1179" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<rect x="658" y="1179" width="146" height="17" fill="#f0f0f0" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">n/a</text>
+<text x="818" y="1191" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="1198" x2="896" y2="1198" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">WHEEL_ROUTE_LEFT ★</text>
+<rect x="358" y="1199" width="146" height="17" fill="#c8606d" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.678</text>
+<rect x="508" y="1199" width="146" height="17" fill="#2166ac" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-1.000</text>
+<rect x="658" y="1199" width="146" height="17" fill="#2166ac" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">-1.000</text>
+<text x="818" y="1211" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b" font-weight="bold">RED</text>
+<line x1="16" y1="1218" x2="896" y2="1218" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="348" y="1231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#111111" text-anchor="end">W_DRILL ★</text>
+<rect x="358" y="1219" width="146" height="17" fill="#da9ba2" stroke="#ffffff" stroke-width="0.5"/>
+<text x="431" y="1231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.415</text>
+<rect x="508" y="1219" width="146" height="17" fill="#d58993" stroke="#ffffff" stroke-width="0.5"/>
+<text x="581" y="1231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">+0.492</text>
+<rect x="658" y="1219" width="146" height="17" fill="#f2e8e9" stroke="#ffffff" stroke-width="0.5"/>
+<text x="731" y="1231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" text-anchor="middle">+0.067</text>
+<text x="818" y="1231" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="16" y="1262" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" font-weight="bold">rank separation r</text>
+<rect x="126" y="1253" width="11" height="10" fill="#2166ac"/>
+<rect x="136" y="1253" width="11" height="10" fill="#3272b2"/>
+<rect x="146" y="1253" width="11" height="10" fill="#437db8"/>
+<rect x="156" y="1253" width="11" height="10" fill="#5489be"/>
+<rect x="166" y="1253" width="11" height="10" fill="#6594c4"/>
+<rect x="176" y="1253" width="11" height="10" fill="#77a0ca"/>
+<rect x="186" y="1253" width="11" height="10" fill="#88acd0"/>
+<rect x="196" y="1253" width="11" height="10" fill="#99b7d6"/>
+<rect x="206" y="1253" width="11" height="10" fill="#aac3dc"/>
+<rect x="216" y="1253" width="11" height="10" fill="#bbcee2"/>
+<rect x="226" y="1253" width="11" height="10" fill="#ccdae8"/>
+<rect x="236" y="1253" width="11" height="10" fill="#dde6ee"/>
+<rect x="246" y="1253" width="11" height="10" fill="#eef1f4"/>
+<rect x="256" y="1253" width="11" height="10" fill="#f4eeef"/>
+<rect x="266" y="1253" width="11" height="10" fill="#efdcdf"/>
+<rect x="276" y="1253" width="11" height="10" fill="#e9cace"/>
+<rect x="286" y="1253" width="11" height="10" fill="#e4b9be"/>
+<rect x="296" y="1253" width="11" height="10" fill="#dea7ae"/>
+<rect x="306" y="1253" width="11" height="10" fill="#d9959d"/>
+<rect x="316" y="1253" width="11" height="10" fill="#d3838d"/>
+<rect x="326" y="1253" width="11" height="10" fill="#ce717d"/>
+<rect x="336" y="1253" width="11" height="10" fill="#c85f6c"/>
+<rect x="346" y="1253" width="11" height="10" fill="#c34e5c"/>
+<rect x="356" y="1253" width="11" height="10" fill="#bd3c4c"/>
+<rect x="366" y="1253" width="11" height="10" fill="#b82a3b"/>
+<rect x="376" y="1253" width="11" height="10" fill="#b2182b"/>
+<text x="126" y="1277" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">-1.0</text>
+<text x="191" y="1277" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">-0.5</text>
+<text x="256" y="1277" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">+0.0</text>
+<text x="321" y="1277" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">+0.5</text>
+<text x="386" y="1277" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">+1.0</text>
+<text x="410" y="1262" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">blue: the second cohort ranks below the first; red: above</text>
+<text x="410" y="1275" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">★ = the rank test of the drill survives the Holm-Bonferroni correction</text>
+<text x="16" y="1298" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* The three draft cohorts are disjoint, so no athlete is measured in two drafts and a paired rank correlation does not exist; the statistic is the rank-biserial correlation of the pooled ranks (plan</text>
+<text x="16" y="1310" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">section 4.3).</text>
+<text x="16" y="1322" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* The rule of the plan fires at |r| = 0.10 with the Holm-Bonferroni correction over the family of drill by metric tests.</text>
+<text x="16" y="1334" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* A cell without a value is a year pair without a position class that carries a statistic.</text>
+</svg>

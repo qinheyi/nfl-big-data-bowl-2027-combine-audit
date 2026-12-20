@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="978" viewBox="0 0 1000 978" role="img">
+<title>Class mean shift by drill, in pooled standard deviations</title>
+<desc>A forest plot of the largest class mean shift of every drill over the position classes and the year pairs, with its 95% bootstrap interval.</desc>
+<rect x="0" y="0" width="1000" height="978" fill="#ffffff"/>
+<text x="16" y="26" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#111111" font-weight="bold">Which drills moved, and by how much — class mean shift in pooled SD units</text>
+<text x="16" y="45" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555">The largest class mean shift of every drill over the position classes and the three year pairs, with the 95% percentile bootstrap interval of the frozen estimator (2000</text>
+<text x="16" y="58" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555">resamples, seed 20261210). A filled marker is an interval that excludes zero; an interval that runs past the edge of the axis is cut and marked with an arrow.</text>
+<line x1="16" y1="82" x2="984" y2="82" stroke="#333333" stroke-width="1" stroke-linecap="butt"/>
+<line x1="448" y1="102" x2="448" y2="844" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4,3"/>
+<text x="448" y="858" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#555555" text-anchor="middle">-0.75</text>
+<line x1="553.6" y1="102" x2="553.6" y2="844" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4,3"/>
+<text x="553.6" y="858" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#555555" text-anchor="middle">-0.30</text>
+<line x1="588.8" y1="102" x2="588.8" y2="844" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4,3"/>
+<text x="588.8" y="858" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#555555" text-anchor="middle">-0.15</text>
+<line x1="624" y1="102" x2="624" y2="844" stroke="#333333" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="624" y="858" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#555555" text-anchor="middle">+0.00</text>
+<line x1="659.2" y1="102" x2="659.2" y2="844" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4,3"/>
+<text x="659.2" y="858" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#555555" text-anchor="middle">+0.15</text>
+<line x1="694.4" y1="102" x2="694.4" y2="844" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4,3"/>
+<text x="694.4" y="858" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#555555" text-anchor="middle">+0.30</text>
+<line x1="800" y1="102" x2="800" y2="844" stroke="#dcdcdc" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4,3"/>
+<text x="800" y="858" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#555555" text-anchor="middle">+0.75</text>
+<text x="624" y="872" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555" text-anchor="middle">class mean shift (pooled standard deviations of the athlete level metric)</text>
+<text x="440" y="98" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#555555" text-anchor="end">shift</text>
+<text x="300" y="129" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BACK_PEDAL_AND_TRANSITION_45_DEGREE_REA…</text>
+<text x="424" y="129" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DB 2024-2025</text>
+<line x1="2606.99" y1="126" x2="800" y2="126" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="2606.99" y1="123" x2="2606.99" y2="129" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,122 805,130 800,126" fill="#555555"/>
+<circle cx="800" cy="126" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,122 808,130 800,126" fill="#b2182b"/>
+<text x="816" y="129" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+9.62  [8.45, 11.68]</text>
+<text x="920" y="129" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=50/37</text>
+<text x="962" y="129" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="145" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SLANT_ROUTE_LEFT</text>
+<text x="424" y="145" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2023-2025</text>
+<line x1="448" y1="142" x2="-914.33" y2="142" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,138 443,146 448,142" fill="#555555"/>
+<line x1="-914.33" y1="139" x2="-914.33" y2="145" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="142" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,138 440,146 448,142" fill="#b2182b"/>
+<text x="816" y="145" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-7.59  [-9.28, -6.56]</text>
+<text x="920" y="145" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=39/37</text>
+<text x="962" y="145" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="161" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">GAUNTLET_DRILL</text>
+<text x="424" y="161" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">TE 2023-2025</text>
+<line x1="1745.07" y1="158" x2="800" y2="158" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="1745.07" y1="155" x2="1745.07" y2="161" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,154 805,162 800,158" fill="#555555"/>
+<circle cx="800" cy="158" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,154 808,162 800,158" fill="#b2182b"/>
+<text x="816" y="161" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+5.90  [4.78, 8.53]</text>
+<text x="920" y="161" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=12/16</text>
+<text x="962" y="161" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="177" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">WHEEL_ROUTE_LEFT</text>
+<text x="424" y="177" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">TE 2023-2025</text>
+<line x1="448" y1="174" x2="-572.49" y2="174" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,170 443,178 448,174" fill="#555555"/>
+<line x1="-572.49" y1="171" x2="-572.49" y2="177" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="174" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,170 440,178 448,174" fill="#b2182b"/>
+<text x="816" y="177" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-5.82  [-7.61, -5.10]</text>
+<text x="920" y="177" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=11/16</text>
+<text x="962" y="177" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="193" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FRONT_START_WAVE_DRILL_AND_LATERAL_REAC…</text>
+<text x="424" y="193" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DL 2024-2025</text>
+<line x1="448" y1="190" x2="-401.72" y2="190" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,186 443,194 448,190" fill="#555555"/>
+<line x1="-401.72" y1="187" x2="-401.72" y2="193" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="190" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,186 440,194 448,190" fill="#b2182b"/>
+<text x="816" y="193" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-5.05  [-6.02, -4.37]</text>
+<text x="920" y="193" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=36/44</text>
+<text x="962" y="193" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="209" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE</text>
+<text x="424" y="209" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">OL 2024-2025</text>
+<line x1="448" y1="206" x2="128.66" y2="206" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,202 443,210 448,206" fill="#555555"/>
+<line x1="128.66" y1="203" x2="128.66" y2="209" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="206" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,202 440,210 448,206" fill="#b2182b"/>
+<text x="816" y="209" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-2.61  [-3.30, -2.11]</text>
+<text x="920" y="209" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=46/38</text>
+<text x="962" y="209" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="225" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">TERYL_AUSTIN_DRILL_1</text>
+<text x="424" y="225" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DB 2023-2024</text>
+<line x1="448" y1="222" x2="169.08" y2="222" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,218 443,226 448,222" fill="#555555"/>
+<line x1="169.08" y1="219" x2="169.08" y2="225" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="222" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,218 440,226 448,222" fill="#b2182b"/>
+<text x="816" y="225" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-2.45  [-3.32, -1.94]</text>
+<text x="920" y="225" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=17/47</text>
+<text x="962" y="225" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="241" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SHORT_ZONE_BREAKS</text>
+<text x="424" y="241" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DL 2023-2024</text>
+<line x1="448" y1="238" x2="206.57" y2="238" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,234 443,242 448,238" fill="#555555"/>
+<line x1="206.57" y1="235" x2="206.57" y2="241" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="238" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,234 440,242 448,238" fill="#b2182b"/>
+<text x="816" y="241" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-2.30  [-3.73, -1.78]</text>
+<text x="920" y="241" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=23/17</text>
+<text x="962" y="241" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="257" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FOUR_BAG_AGILITY_DRILL</text>
+<text x="424" y="257" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DL 2023-2025</text>
+<line x1="448" y1="254" x2="232.16" y2="254" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,250 443,258 448,254" fill="#555555"/>
+<line x1="232.16" y1="251" x2="232.16" y2="257" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="254" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,250 440,258 448,254" fill="#b2182b"/>
+<text x="816" y="257" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-2.29  [-3.25, -1.67]</text>
+<text x="920" y="257" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=33/44</text>
+<text x="962" y="257" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="273" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">COMEBACK_ROUTE_RIGHT</text>
+<text x="424" y="273" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2024-2025</text>
+<line x1="1048.64" y1="270" x2="800" y2="270" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="1048.64" y1="267" x2="1048.64" y2="273" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,266 805,274 800,270" fill="#555555"/>
+<circle cx="800" cy="270" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,266 808,274 800,270" fill="#b2182b"/>
+<text x="816" y="273" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+2.29  [1.81, 3.56]</text>
+<text x="920" y="273" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=28/34</text>
+<text x="962" y="273" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="289" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">CORNER_ROUTE</text>
+<text x="424" y="289" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">TE 2024-2025</text>
+<line x1="448" y1="286" x2="255.47" y2="286" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,282 443,290 448,286" fill="#555555"/>
+<line x1="255.47" y1="283" x2="255.47" y2="289" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="286" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,282 440,290 448,286" fill="#b2182b"/>
+<text x="816" y="289" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-2.26  [-3.48, -1.57]</text>
+<text x="920" y="289" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=13/16</text>
+<text x="962" y="289" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="305" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">POST_CORNER_ROUTE_RIGHT</text>
+<text x="424" y="305" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2023-2024</text>
+<line x1="993.9" y1="302" x2="800" y2="302" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="993.9" y1="299" x2="993.9" y2="305" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,298 805,306 800,302" fill="#555555"/>
+<circle cx="800" cy="302" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,298 808,306 800,302" fill="#b2182b"/>
+<text x="816" y="305" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+2.16  [1.58, 3.08]</text>
+<text x="920" y="305" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=36/29</text>
+<text x="962" y="305" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="321" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">RUN_AND_CLUB_DRILL</text>
+<text x="424" y="321" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DL 2024-2025</text>
+<line x1="980.94" y1="318" x2="800" y2="318" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="980.94" y1="315" x2="980.94" y2="321" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,314 805,322 800,318" fill="#555555"/>
+<circle cx="800" cy="318" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,314 808,322 800,318" fill="#b2182b"/>
+<text x="816" y="321" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+1.88  [1.52, 2.43]</text>
+<text x="920" y="321" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=36/43</text>
+<text x="962" y="321" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="337" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FORTY_YARD_DASH</text>
+<text x="424" y="337" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">TE 2024-2025</text>
+<line x1="880.97" y1="334" x2="800" y2="334" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="880.97" y1="331" x2="880.97" y2="337" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,330 805,338 800,334" fill="#555555"/>
+<circle cx="800" cy="334" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,330 808,338 800,334" fill="#b2182b"/>
+<text x="816" y="337" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+1.87  [1.10, 3.18]</text>
+<text x="920" y="337" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=11/14</text>
+<text x="962" y="337" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="353" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">CURL_ROUTE_RIGHT</text>
+<text x="424" y="353" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2024-2025</text>
+<line x1="448" y1="350" x2="306.13" y2="350" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,346 443,354 448,350" fill="#555555"/>
+<line x1="306.13" y1="347" x2="306.13" y2="353" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="350" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,346 440,354 448,350" fill="#b2182b"/>
+<text x="816" y="353" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-1.76  [-2.41, -1.35]</text>
+<text x="920" y="353" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=30/36</text>
+<text x="962" y="353" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="369" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SPEED_OUT_ROUTE_LEFT</text>
+<text x="424" y="369" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2023-2025</text>
+<line x1="957.94" y1="366" x2="800" y2="366" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="957.94" y1="363" x2="957.94" y2="369" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,362 805,370 800,366" fill="#555555"/>
+<circle cx="800" cy="366" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,362 808,370 800,366" fill="#b2182b"/>
+<text x="816" y="369" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+1.75  [1.42, 2.70]</text>
+<text x="920" y="369" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=39/37</text>
+<text x="962" y="369" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="385" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">FLAT_ROUTE_LEFT</text>
+<text x="424" y="385" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">TE 2024-2025</text>
+<line x1="448" y1="382" x2="300.52" y2="382" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,378 443,386 448,382" fill="#555555"/>
+<line x1="300.52" y1="379" x2="300.52" y2="385" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="382" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,378 440,386 448,382" fill="#b2182b"/>
+<text x="816" y="385" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-1.72  [-3.70, -1.38]</text>
+<text x="920" y="385" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=13/17</text>
+<text x="962" y="385" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="401" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">THREE_CONE_DRILL</text>
+<text x="424" y="401" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2024-2025</text>
+<line x1="883.2" y1="398" x2="800" y2="398" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="883.2" y1="395" x2="883.2" y2="401" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,394 805,402 800,398" fill="#555555"/>
+<circle cx="800" cy="398" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,394 808,402 800,398" fill="#b2182b"/>
+<text x="816" y="401" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+1.68  [1.10, 2.98]</text>
+<text x="920" y="401" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=10/9</text>
+<text x="962" y="401" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="417" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">HOOK_ROUTE_RIGHT</text>
+<text x="424" y="417" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">TE 2023-2024</text>
+<line x1="836.95" y1="414" x2="800" y2="414" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="836.95" y1="411" x2="836.95" y2="417" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,410 805,418 800,414" fill="#555555"/>
+<circle cx="800" cy="414" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,410 808,418 800,414" fill="#b2182b"/>
+<text x="816" y="417" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+1.62  [0.91, 2.91]</text>
+<text x="920" y="417" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=11/13</text>
+<text x="962" y="417" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="433" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">IN_ROUTE_LEFT</text>
+<text x="424" y="433" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">TE 2024-2025</text>
+<line x1="448" y1="430" x2="333.15" y2="430" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,426 443,434 448,430" fill="#555555"/>
+<line x1="333.15" y1="427" x2="333.15" y2="433" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="430" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,426 440,434 448,430" fill="#b2182b"/>
+<text x="816" y="433" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-1.57  [-2.28, -1.24]</text>
+<text x="920" y="433" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=13/17</text>
+<text x="962" y="433" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="449" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BLOCK_EXPLOSION</text>
+<text x="424" y="449" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">TE 2023-2025</text>
+<line x1="448" y1="446" x2="438.71" y2="446" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,442 443,450 448,446" fill="#555555"/>
+<line x1="438.71" y1="443" x2="438.71" y2="449" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="446" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,442 440,450 448,446" fill="#b2182b"/>
+<text x="816" y="449" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-1.50  [-2.84, -0.79]</text>
+<text x="920" y="449" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=9/17</text>
+<text x="962" y="449" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="465" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BODY_CONTROL_DRILL</text>
+<text x="424" y="465" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DL 2024-2025</text>
+<line x1="448" y1="462" x2="406.32" y2="462" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,458 443,466 448,462" fill="#555555"/>
+<line x1="406.32" y1="459" x2="406.32" y2="465" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="462" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,458 440,466 448,462" fill="#b2182b"/>
+<text x="816" y="465" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-1.41  [-2.01, -0.93]</text>
+<text x="920" y="465" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=36/42</text>
+<text x="962" y="465" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="481" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">OVER_SHOULDER_ADJUST</text>
+<text x="424" y="481" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2024-2025</text>
+<line x1="805.8" y1="478" x2="800" y2="478" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="805.8" y1="475" x2="805.8" y2="481" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,474 805,482 800,478" fill="#555555"/>
+<circle cx="800" cy="478" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,474 808,482 800,478" fill="#b2182b"/>
+<text x="816" y="481" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+1.23  [0.77, 1.79]</text>
+<text x="920" y="481" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=29/34</text>
+<text x="962" y="481" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="497" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">TERYL_AUSTIN_DRILL_2</text>
+<text x="424" y="497" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DB 2024-2025</text>
+<line x1="448" y1="494" x2="426.93" y2="494" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,490 443,498 448,494" fill="#555555"/>
+<line x1="426.93" y1="491" x2="426.93" y2="497" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="494" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,490 440,498 448,494" fill="#b2182b"/>
+<text x="816" y="497" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-1.23  [-1.80, -0.84]</text>
+<text x="920" y="497" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=46/32</text>
+<text x="962" y="497" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="513" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">OL_PULL_DRILL_FOLD_BLOCK_RIGHT</text>
+<text x="424" y="513" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">OL 2024-2025</text>
+<line x1="839.32" y1="510" x2="800" y2="510" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="839.32" y1="507" x2="839.32" y2="513" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,506 805,514 800,510" fill="#555555"/>
+<circle cx="800" cy="510" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,506 808,514 800,510" fill="#b2182b"/>
+<text x="816" y="513" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+1.17  [0.92, 1.87]</text>
+<text x="920" y="513" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=46/38</text>
+<text x="962" y="513" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="529" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SHORT_SHUTTLE</text>
+<text x="424" y="529" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2023-2025</text>
+<line x1="722.54" y1="526" x2="800" y2="526" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="722.54" y1="523" x2="722.54" y2="529" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,522 805,530 800,526" fill="#555555"/>
+<circle cx="800" cy="526" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="808,522 808,530 800,526" fill="#b2182b"/>
+<text x="816" y="529" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+1.14  [0.42, 2.43]</text>
+<text x="920" y="529" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=12/9</text>
+<text x="962" y="529" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="545" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">OL_PULL_DRILL_LONG_PULL_RIGHT</text>
+<text x="424" y="545" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">OL 2023-2024</text>
+<line x1="448" y1="542" x2="485.64" y2="542" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,538 443,546 448,542" fill="#555555"/>
+<line x1="485.64" y1="539" x2="485.64" y2="545" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="542" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,538 440,546 448,542" fill="#b2182b"/>
+<text x="816" y="545" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-1.13  [-1.81, -0.59]</text>
+<text x="920" y="545" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=32/23</text>
+<text x="962" y="545" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="561" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SLOT_SAIL_ROUTE_RIGHT</text>
+<text x="424" y="561" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2023-2025</text>
+<line x1="448" y1="558" x2="418.73" y2="558" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,554 443,562 448,558" fill="#555555"/>
+<line x1="418.73" y1="555" x2="418.73" y2="561" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="558" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,554 440,562 448,558" fill="#b2182b"/>
+<text x="816" y="561" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-1.08  [-1.77, -0.87]</text>
+<text x="920" y="561" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=33/35</text>
+<text x="962" y="561" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="577" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">OL_PULL_DRILL_DEEP_SHORT_PULL_LEFT</text>
+<text x="424" y="577" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">OL 2023-2024</text>
+<line x1="448" y1="574" x2="427.65" y2="574" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,570 443,578 448,574" fill="#555555"/>
+<line x1="427.65" y1="571" x2="427.65" y2="577" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="574" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,570 440,578 448,574" fill="#b2182b"/>
+<text x="816" y="577" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-1.08  [-2.41, -0.84]</text>
+<text x="920" y="577" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=37/23</text>
+<text x="962" y="577" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="593" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SCREEN_DRILL</text>
+<text x="424" y="593" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">OL 2023-2024</text>
+<line x1="448" y1="590" x2="499.94" y2="590" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,586 443,594 448,590" fill="#555555"/>
+<line x1="499.94" y1="587" x2="499.94" y2="593" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="590" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,586 440,594 448,590" fill="#b2182b"/>
+<text x="816" y="593" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-0.97  [-1.45, -0.53]</text>
+<text x="920" y="593" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=35/46</text>
+<text x="962" y="593" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="609" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BACK_PEDAL_AND_REACT</text>
+<text x="424" y="609" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DL 2023-2025</text>
+<line x1="448" y1="606" x2="551.5" y2="606" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,602 443,610 448,606" fill="#555555"/>
+<line x1="551.5" y1="603" x2="551.5" y2="609" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="606" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,602 440,610 448,606" fill="#b2182b"/>
+<text x="816" y="609" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-0.90  [-1.91, -0.31]</text>
+<text x="920" y="609" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=24/18</text>
+<text x="962" y="609" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="625" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">RED_ZONE_FADE_RIGHT</text>
+<text x="424" y="625" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2023-2025</text>
+<line x1="448" y1="622" x2="490.54" y2="622" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,618 443,626 448,622" fill="#555555"/>
+<line x1="490.54" y1="619" x2="490.54" y2="625" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="622" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,618 440,626 448,622" fill="#b2182b"/>
+<text x="816" y="625" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-0.82  [-1.38, -0.57]</text>
+<text x="920" y="625" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=36/33</text>
+<text x="962" y="625" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="641" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BACK_PEDAL_AND_90_DEGREE_BREAK_TO_BALL</text>
+<text x="424" y="641" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DB 2023-2025</text>
+<line x1="448" y1="638" x2="509.01" y2="638" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,634 443,642 448,638" fill="#555555"/>
+<line x1="509.01" y1="635" x2="509.01" y2="641" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="448" cy="638" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<polygon points="440,634 440,642 448,638" fill="#b2182b"/>
+<text x="816" y="641" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-0.81  [-1.15, -0.49]</text>
+<text x="920" y="641" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=35/37</text>
+<text x="962" y="641" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="657" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">SLOT_STRIKE_ROUTE_LEFT</text>
+<text x="424" y="657" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2024-2025</text>
+<line x1="725.33" y1="654" x2="800" y2="654" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="725.33" y1="651" x2="725.33" y2="657" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,650 805,658 800,654" fill="#555555"/>
+<circle cx="799.65" cy="654" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<text x="816" y="657" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+0.75  [0.43, 1.32]</text>
+<text x="920" y="657" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=28/36</text>
+<text x="962" y="657" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="673" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">PASS_PRO-MIRROR_DRILL</text>
+<text x="424" y="673" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">OL 2024-2025</text>
+<line x1="448" y1="670" x2="568.79" y2="670" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,666 443,674 448,670" fill="#555555"/>
+<line x1="568.79" y1="667" x2="568.79" y2="673" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="461.5" cy="670" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<text x="816" y="673" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-0.69  [-1.30, -0.24]</text>
+<text x="920" y="673" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=46/38</text>
+<text x="962" y="673" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="689" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">GO_ROUTE_RIGHT</text>
+<text x="424" y="689" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2023-2024</text>
+<line x1="448" y1="686" x2="588.92" y2="686" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,682 443,690 448,686" fill="#555555"/>
+<line x1="588.92" y1="683" x2="588.92" y2="689" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="475.88" cy="686" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<text x="816" y="689" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-0.63  [-1.23, -0.15]</text>
+<text x="920" y="689" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=35/29</text>
+<text x="962" y="689" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="705" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">RUN_THE_HOOP_DRILL</text>
+<text x="424" y="705" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DL 2024-2025</text>
+<line x1="648.35" y1="702" x2="800" y2="702" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="648.35" y1="699" x2="648.35" y2="705" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,698 805,706 800,702" fill="#555555"/>
+<circle cx="748.46" cy="702" r="3.6" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<text x="816" y="705" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+0.53  [0.10, 0.97]</text>
+<text x="920" y="705" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=35/42</text>
+<text x="962" y="705" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="721" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">PASS_RUSH_DRILL</text>
+<text x="424" y="721" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DL 2023-2025</text>
+<line x1="614.48" y1="718" x2="800" y2="718" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="614.48" y1="715" x2="614.48" y2="721" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,714 805,722 800,718" fill="#555555"/>
+<circle cx="727.96" cy="718" r="3.6" fill="#ffffff" stroke="#b2182b" stroke-width="1"/>
+<text x="816" y="721" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+0.44  [-0.04, 1.75]</text>
+<text x="920" y="721" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=37/44</text>
+<text x="962" y="721" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="737" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">BOX_DRILL</text>
+<text x="424" y="737" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DB 2023-2025</text>
+<line x1="607.15" y1="734" x2="800" y2="734" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="607.15" y1="731" x2="607.15" y2="737" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,730 805,738 800,734" fill="#555555"/>
+<circle cx="721.78" cy="734" r="3.6" fill="#ffffff" stroke="#b2182b" stroke-width="1"/>
+<text x="816" y="737" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+0.42  [-0.07, 1.52]</text>
+<text x="920" y="737" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=35/37</text>
+<text x="962" y="737" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="753" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">PASS_RUSH_DROP</text>
+<text x="424" y="753" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">OL 2024-2025</text>
+<line x1="448" y1="750" x2="626.72" y2="750" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="443,746 443,754 448,750" fill="#555555"/>
+<line x1="626.72" y1="747" x2="626.72" y2="753" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="528.98" cy="750" r="3.6" fill="#ffffff" stroke="#b2182b" stroke-width="1"/>
+<text x="816" y="753" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-0.40  [-0.86, 0.01]</text>
+<text x="920" y="753" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=46/38</text>
+<text x="962" y="753" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="769" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">DAGGER_ROUTE_LEFT</text>
+<text x="424" y="769" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2023-2024</text>
+<line x1="463.28" y1="766" x2="624.61" y2="766" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="463.28" y1="763" x2="463.28" y2="769" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="624.61" y1="763" x2="624.61" y2="769" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="537.5" cy="766" r="3.6" fill="#ffffff" stroke="#b2182b" stroke-width="1"/>
+<text x="816" y="769" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">-0.37  [-0.68, 0.00]</text>
+<text x="920" y="769" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=39/31</text>
+<text x="962" y="769" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="785" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">END_ZONE_FADE_RIGHT</text>
+<text x="424" y="785" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">TE 2024-2025</text>
+<line x1="513.51" y1="782" x2="800" y2="782" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="513.51" y1="779" x2="513.51" y2="785" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<polygon points="805,778 805,786 800,782" fill="#555555"/>
+<circle cx="685.55" cy="782" r="3.6" fill="#ffffff" stroke="#c98a12" stroke-width="1"/>
+<text x="816" y="785" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+0.26  [-0.47, 1.42]</text>
+<text x="920" y="785" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=13/15</text>
+<text x="962" y="785" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="801" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">W_DRILL</text>
+<text x="424" y="801" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DB 2024-2025</text>
+<line x1="581.24" y1="798" x2="775.24" y2="798" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="581.24" y1="795" x2="581.24" y2="801" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="775.24" y1="795" x2="775.24" y2="801" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="683.91" cy="798" r="3.6" fill="#ffffff" stroke="#c98a12" stroke-width="1"/>
+<text x="816" y="801" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+0.26  [-0.18, 0.64]</text>
+<text x="920" y="801" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=49/37</text>
+<text x="962" y="801" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#c98a12" font-weight="bold">YELLOW</text>
+<text x="300" y="817" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">POST_CORNER_ROUTE_LEFT</text>
+<text x="424" y="817" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">WR 2023-2024</text>
+<line x1="569.99" y1="814" x2="793.32" y2="814" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="569.99" y1="811" x2="569.99" y2="817" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="793.32" y1="811" x2="793.32" y2="817" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="672.56" cy="814" r="3.6" fill="#ffffff" stroke="#c98a12" stroke-width="1"/>
+<text x="816" y="817" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+0.21  [-0.23, 0.72]</text>
+<text x="920" y="817" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=39/31</text>
+<text x="962" y="817" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="300" y="833" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="end">LINE_DRILL</text>
+<text x="424" y="833" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">DB 2024-2025</text>
+<line x1="546.82" y1="830" x2="748.7" y2="830" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="546.82" y1="827" x2="546.82" y2="833" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="748.7" y1="827" x2="748.7" y2="833" stroke="#555555" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="663.95" cy="830" r="3.6" fill="#ffffff" stroke="#c98a12" stroke-width="1"/>
+<text x="816" y="833" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111">+0.17  [-0.33, 0.53]</text>
+<text x="920" y="833" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555">n=48/37</text>
+<text x="962" y="833" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#b2182b" font-weight="bold">RED</text>
+<text x="16" y="896" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" font-weight="bold">the rules of the plan (section 5.2)</text>
+<text x="16" y="909" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">a filled marker is a 95% interval that excludes zero; the lines are the bars of the rules: yellow at 0.15 SD, red at 0.30 SD</text>
+<text x="16" y="922" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">a class with fewer than 10 athletes in one of the two years is reported here but kept out of the rules of the plan</text>
+<text x="16" y="935" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">the value of a row is the largest shift of the drill over its position classes and its year pairs; the class and the pair that carry it are named</text>
+<text x="16" y="954" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* The shift is the difference of the means of the two years inside one position class, in pooled standard deviations of the athlete level metric (the median of the attempt durations of the athlete in the cell).</text>
+<text x="16" y="966" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* The three draft cohorts do not overlap, so no athlete is measured twice; the interval is the percentile interval of a bootstrap that resamples the athletes inside their class.</text>
+</svg>

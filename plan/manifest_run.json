@@ -1,0 +1,20 @@
+{
+  "manifest_sha256": "246e06034fd29b0a0f0ef7484945798d9f911f82e8e56a860526ce572ed302ca",
+  "manifest_sha256_of": "plan/manifest_run.sha256",
+  "file_count": 10,
+  "run_paths": [
+    "reports/artifacts"
+  ],
+  "files": [
+    "reports/artifacts/artifact_01_verdict_table.md",
+    "reports/artifacts/artifact_02_coverage_heatmap.svg",
+    "reports/artifacts/artifact_03_duration_distributions.svg",
+    "reports/artifacts/artifact_04_class_mean_shift_forest.svg",
+    "reports/artifacts/artifact_05_rank_agreement_matrix.svg",
+    "reports/artifacts/artifact_06_h2_consequence.svg",
+    "reports/artifacts/artifact_07_green_drill_ranking.svg",
+    "reports/artifacts/artifact_08_protocol_checklist.md",
+    "reports/artifacts/layer_a_cells.csv",
+    "reports/artifacts/layer_a_comparability.md"
+  ]
+}

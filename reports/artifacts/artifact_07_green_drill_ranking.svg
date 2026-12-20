@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="844" viewBox="0 0 980 844" role="img">
+<title>Information value and cost of the green drills</title>
+<desc>The leave-one-drill-out information ranking of the green drills with the stability of the ranking under leave-one-draft-year-out, and the cost of every drill.</desc>
+<rect x="0" y="0" width="980" height="844" fill="#ffffff"/>
+<text x="16" y="26" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#111111" font-weight="bold">Which measurements are worth their cost — the green drill ranking</text>
+<text x="16" y="45" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555">Information value = the fall of the cross-validated R2 of the measurement profile when the drill is dropped (plan section 5.6). Stability = the Spearman rho between the full</text>
+<text x="16" y="58" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555">sample ranking and the ranking of the leave-one-draft-year-out fold; the plan calls a ranking stable at rho &gt;= 0.60 in every fold.</text>
+<line x1="16" y1="82" x2="964" y2="82" stroke="#333333" stroke-width="1" stroke-linecap="butt"/>
+<text x="16" y="108" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#111111" font-weight="bold">Information value of the green drills (leave-one-drill-out contribution)</text>
+<rect x="16" y="122" width="948" height="126" fill="#fdf3f3" stroke="#b2182b" stroke-width="1.2" rx="4"/>
+<text x="32" y="152" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#b2182b" font-weight="bold">The green set is empty: 0 of 56 drills are green on this run.</text>
+<text x="32" y="174" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111">The Layer B ranking of the plan is conditional on a non-empty green set, so it has no row here. The panel below carries the cost side, which is measured for every drill.</text>
+<text x="32" y="194" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111">This is the reported result of the run, not a missing figure: the writeup has to say that no drill of the battery is comparable across the three drafts as it is measured today.</text>
+<text x="32" y="218" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" fill="#111111" font-weight="bold">Counts of the run: 41 red, 15 yellow, 0 green.</text>
+<text x="16" y="392" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#111111" font-weight="bold">Cost of every drill: coverage per athlete against attempts per athlete</text>
+<line x1="86" y1="650" x2="750" y2="650" stroke="#8a8a8a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="86" y1="420" x2="86" y2="650" stroke="#8a8a8a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="86" y1="420" x2="86" y2="650" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="86" y="663" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">0%</text>
+<line x1="252" y1="420" x2="252" y2="650" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="252" y="663" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">25%</text>
+<line x1="418" y1="420" x2="418" y2="650" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="418" y="663" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">50%</text>
+<line x1="584" y1="420" x2="584" y2="650" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="584" y="663" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">75%</text>
+<line x1="750" y1="420" x2="750" y2="650" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="750" y="663" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="middle">100%</text>
+<text x="418" y="678" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555" text-anchor="middle">coverage per athlete (mean of the three draft years)</text>
+<line x1="86" y1="650" x2="750" y2="650" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="80" y="653" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">0.0</text>
+<line x1="86" y1="592.5" x2="750" y2="592.5" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="80" y="595.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">1.0</text>
+<line x1="86" y1="535" x2="750" y2="535" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="80" y="538" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">2.0</text>
+<line x1="86" y1="477.5" x2="750" y2="477.5" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="80" y="480.5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">3.0</text>
+<line x1="86" y1="420" x2="750" y2="420" stroke="#dcdcdc" stroke-width="0.5" stroke-linecap="butt"/>
+<text x="80" y="423" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#555555" text-anchor="end">4.0</text>
+<text x="86" y="414" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">attempts per athlete</text>
+<circle cx="750" cy="591.56" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="421.81" cy="589.58" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="750" cy="536.41" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="694.67" cy="591.03" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="710.03" cy="591.46" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="750" cy="591.09" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="307.33" cy="583.18" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="693.61" cy="585.46" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="534.09" cy="533.08" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="725.53" cy="588.59" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="750" cy="588.2" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="502.63" cy="578.12" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="744.02" cy="592.5" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="750" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="630.88" cy="540.92" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="714.11" cy="592.5" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="103.95" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="714.11" cy="592.5" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="740.28" cy="563" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="695.07" cy="588.39" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="731.56" cy="586.89" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="713.11" cy="588.19" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="294.69" cy="562.88" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="519.81" cy="537.03" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="639.33" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="738.04" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="609.42" cy="592.5" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="666.88" cy="590.29" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="307.33" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="528.67" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="307.33" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="750" cy="540.36" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="744.02" cy="535.48" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="528.67" cy="584.29" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="682.8" cy="583.52" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="694.77" cy="584.29" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="715.06" cy="591.99" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="698.07" cy="587.22" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="738.04" cy="592.02" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="306.51" cy="574.57" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="325.28" cy="478.94" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="186.61" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="186.61" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="176.55" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="109.93" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="750" cy="590.89" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="696.85" cy="587.81" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="711.25" cy="591.93" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="307.33" cy="581.37" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="528.67" cy="584.18" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="622.89" cy="591.36" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="689.74" cy="591.46" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="293.64" cy="577.05" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="109.93" cy="592.5" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="718.54" cy="585.31" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<circle cx="745.57" cy="591.07" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<circle cx="86" cy="697" r="3.4" fill="#b2182b" stroke="#b2182b" stroke-width="1"/>
+<text x="95" y="700" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#b2182b">RED (41 drills)</text>
+<circle cx="216" cy="697" r="3.4" fill="#c98a12" stroke="#c98a12" stroke-width="1"/>
+<text x="225" y="700" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#c98a12">YELLOW (15 drills)</text>
+<circle cx="346" cy="697" r="3.4" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<text x="355" y="700" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#1a7f37">GREEN (0 drills)</text>
+<text x="16" y="760" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* The information value is a local implementation of the rule of the plan (section 5.6): the profile of the standardised measurements of the green drills is reconstructed from the other drills, and the value of a</text>
+<text x="16" y="772" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">drill is the fall of the leave-one-athlete-out cross-validated R2 when the drill is dropped. The repository has no Layer B module, so the estimator lives in the figures package and is labelled there.</text>
+<text x="16" y="784" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* The cost is reported as three separate columns and never merged: the coverage per athlete, the attempts per athlete and the reporting effort proxy, which counts the derived quantities the layer publishes for the</text>
+<text x="16" y="796" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">drill (the attempt duration, the athlete level metric, and the combined span for the drills that carry a ball frame).</text>
+<text x="16" y="808" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" fill="#555555">* The layer fits no model of game performance and estimates no effect: the game side is not part of this figure.</text>
+</svg>

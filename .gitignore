@@ -21,3 +21,13 @@ writeup/
 # build their own synthetic file set in a temporary folder, so this copy is not
 # needed to reproduce anything and does not belong in the published repository.
 fixtures/aprime/
+
+# The Kaggle dataset that carries the pre-registration is assembled from the frozen
+# tree and uploaded with the Kaggle CLI; it is not part of the frozen set.
+kaggle/
+
+# The wrapper that makes the Kaggle CLI work on this machine's network: the upload
+# host is blackholed here and the SDK sends a chunked body the storage API does
+# not answer. It is a local network workaround, not part of the analysis, so it
+# stays out of the published repository.
+scripts/kaggle_ipv4.py
