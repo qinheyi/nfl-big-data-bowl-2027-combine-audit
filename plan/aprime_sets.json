@@ -1,0 +1,72 @@
+{
+  "_comment": "The pre-declared objects of Layer A-prime, fixed at the rev. 4 freeze (2026-12-20) BEFORE any game-side file was read and before any Layer A-prime number existed. The outcome metric and the computation rules are transcribed from the analysis plan sections 2.4, 4.5, 5.7 and 4.9; the drill sets are stated here so that the code has one place to read them from and so that a reader can see exactly what was fixed in advance. Changing any value in this file after the freeze invalidates the freeze and must be logged in CHANGELOG.md.",
+
+  "freeze": {
+    "layer": "A_prime",
+    "planned_freeze_utc": "2026-12-20T12:00:00Z",
+    "note": "This file is part of the rev. 4 hash set. It is fixed before the first run on real athlete identities."
+  },
+
+  "outcome_metric": {
+    "name": "regular-season in-game top speed",
+    "definition": "the 95th percentile of the athlete's in-game speed series, over regular-season plays only",
+    "source_files": ["game_tracking_2023.csv", "game_tracking_2024.csv", "game_tracking_2025.csv"],
+    "speed_column": "s",
+    "entity_type_filter": "PLAYER",
+    "entity_type_filter_note": "The game tracking files have no entity_type column (verified by reading their headers: game_id, play_id, nfl_id, time, x, y, s, a, dis, o, dir, event), so no ball is tracked there and the filter is a no-op. The code reports this rather than hiding it.",
+    "regular_season_only": true,
+    "season_scope": "rookie",
+    "season_scope_note": "'rookie' (the default and the primary reading) is the athlete's own season, which is the cohort-aligned reading: a prospect is compared with the season he actually played. '--outcome-variant all' pools every regular season in the files and enters the writeup only as a labelled sensitivity. The plan states 'regular-season plays only'; which seasons are pooled is fixed here, before any game-side number was read.",
+    "season_source": "games.csv, season_type == REG, joined on game_id (the three game tracking files and player_play.csv carry no season marker)",
+    "fallback_if_speed_column_absent": "in-game mean acceleration magnitude",
+    "authorisation": "Competition Host Tom Bliss, discussion 760644, verbatim: 'Yes -- that would qualify as a performance outcome.' and 'Using in game movement such as speed or acceleration is fine to use as an outcome metric.'",
+    "never_used_as": "predictor"
+  },
+
+  "cohort": {
+    "layer_a_prime": 497,
+    "definition": "the prospects who have on-field plays",
+    "excluded_13": "the 13 prospects with no on-field record, named in analysis plan section 3",
+    "note": "The cohort is named in the writeup; it is not left implicit."
+  },
+
+  "A_prime_1": {
+    "drill_rule": "If any drill is red or yellow, take the one whose drill_type sorts first in the frozen plan/drills.lock.json order (drill_type ascending, then drill_name ascending); if none is flagged, A-prime-1 reports H4-null and only A-prime-2 runs.",
+    "resolved_drill_from_lock_file": "FORTY_YARD_DASH",
+    "ranking_composite": "the Combine-derived ranking is the mean of the athlete's within-class, within-year standardised drill metrics, over the athletes who took every drill of their position class in that year (complete cases within the class), so that the 'unaffected drills only' ranking and the 'flagged drill included' ranking are built on one shared sample",
+    "ranking_composite_note": "The plan names the ranking but does not define the composite. It is fixed here, before any game-side file was read.",
+    "baseline_rule": "The pre-declared wording is 'the unaffected green drills only'. When the green set is empty that ranking cannot be built, and the green set IS empty on the delivered data (41 red, 15 yellow, 0 green, so every drill in the battery carries a flag). The baseline is then every drill of the frozen list except the flagged one, and the ranking is built inside a position class and a draft year over the athletes who took every drill of that class, so that the two rankings share one sample. The output names which baseline was used.",
+    "statistic": "count and list of the rank inversions between the 'unaffected green drills only' ranking and the 'flagged drill included' ranking, reported with the outcome-metric distribution of the inverted athletes",
+    "no_p_value": true,
+    "no_coefficient": true,
+    "no_effect_size": true
+  },
+
+  "A_prime_2": {
+    "primary_set_rule": "every drill Layer A judged green",
+    "primary_set_note": "If no drill is green, this set is reported as empty. That emptiness is itself a reported result, not a reason to skip the linkage.",
+    "second_set_rule": "in addition, every drill in the locked list, so the gate linkage is computed exhaustively on a set that was fixed before any game-side data was read. The set cannot be narrowed afterwards, and no drill is selected by its outcome.",
+    "second_set_source": "plan/drills.lock.json (all 56 drill names)",
+    "second_set_size": 56,
+    "per_cell": "per drill and per draft year",
+    "statistic": "within-position-class Spearman rho between the drill's athlete-level measurement m(a,d,y) and the athlete's regular-season in-game top speed",
+    "reporting_floor": "whenever A-prime-2 is reported for a cell, the writeup also states the minimum detectable effect at the realised n, so that 'not significant' is never reported without 'we could not have detected smaller than X'",
+    "detection_floor_rule": "the minimum detectable effect is the (1 - alpha/2) quantile of |rho| under the within-class permutation null at the realised n",
+    "detection_floor_note": "The plan says the floor is 'computed from the observed null distribution' without fixing the null; the within-class permutation null is fixed here, before any game-side file was read.",
+    "reported_whatever_the_outcome": true,
+    "interpretation_note": "On a drill Layer A flagged, the measurement itself moved between drafts, so the association on that drill is not interpretable as a link between measurement and game performance. That is the finding, and it is reported rather than hidden."
+  },
+
+  "bootstrap": {
+    "resamples": 2000,
+    "interval": "percentile",
+    "stratified_by": "position_class",
+    "clustered_by": "athlete",
+    "seed": 20261210
+  },
+
+  "isolation": {
+    "module": "src/layer_a_prime.py",
+    "rule": "This module is the only one allowed to open game_tracking_*.csv and player_play.csv. The check_leakage script asserts it."
+  }
+}

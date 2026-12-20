@@ -54,6 +54,11 @@ FROZEN_PATHS = [
     "README.md",
     "audits",
     "plan/analysis_plan.md",
+    # The pre-declared objects of Layer A' (outcome metric, cohort, the A'-1
+    # drill rule, the A'-2 drill sets, the resampling parameters). They are
+    # hashed because "we fixed it before we looked" is only true if the file
+    # that says so is in the freeze.
+    "plan/aprime_sets.json",
     "plan/drills.lock.json",
     "plan/environment.md",
     "plan/hypotheses.json",

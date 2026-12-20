@@ -468,3 +468,180 @@ templates inside `13_freeze.py`, which compute no statistic), `tests/` or
 `audits/`; no hypothesis, statistic, threshold, decision rule, drill list,
 attempt-window rule or seed.
 
+
+### 2026-12-20 — rev. 4, amended a second time: the Layer A′ drill set, before any game-side file was read
+
+**Allowed — §7.2 item 8 (re-issuing the frozen plan; a new hash is posted and both
+are kept), with the analysis-specification change recorded here in full.**
+
+**What changed.** §2.4 item 4 and §5.7 now state that A′-2's drill set is
+**every drill in `plan/drills.lock.json`** (all 56, per draft year), in addition
+to the original "green drills only" rule, which is retained and whose set is
+reported as the empty set it is. The pre-declared objects of Layer A′ — outcome
+metric, cohort, A′-1 drill rule, A′-2 drill sets, bootstrap parameters — moved
+into their own hashed file, `plan/aprime_sets.json`, so that the code reads them
+from one place and a reader can see what was fixed in advance.
+
+**Why, stated plainly because it is the kind of thing that should not be
+buried.** The Layer A run came back with **41 red, 15 yellow and 0 green**
+drills, so the pre-declared A′-2 rule — which runs on green drills — had nothing
+to run on, and A′-2 is the part that satisfies Gate 1. The extension was
+therefore decided *after* seeing the Layer A verdicts. Two things make it
+defensible rather than a post-hoc fit, and both are recorded rather than
+asserted: **it was decided before a single game-side file was read** (no
+game-side number existed, so no drill could have been chosen on its outcome),
+and **it enlarges the reported set from nothing to everything** — a set that
+covers all 56 drills leaves nothing to select on, and makes the result harder
+to look good rather than easier. On a drill Layer A flagged, the measurement
+itself moved between drafts, so the association on that drill is not
+interpretable as a link between measurement and game performance; that is the
+finding, and it is reported rather than hidden.
+
+**What did not change.** No hypothesis, statistic, threshold, decision rule,
+outcome metric, cohort or seed changed. The outcome stays regular-season
+in-game top speed (95th percentile, regular-season plays only), as pre-declared
+and as the host allowed in discussion 760644. The A′-1 rule is untouched: the
+flagged drill is the one whose `drill_type` sorts first in the frozen
+`drills.lock.json` order, which resolves to `FORTY_YARD_DASH`.
+
+**Also corrected, because it was wrong in our own writeup draft.** The claim
+that four drills have an organiser-published measurement protocol is not
+accurate: the organiser wrote out attempt boundaries for **three** — the
+forty-yard dash (thread 751371: `The dash starts at approximately x=10 and ends
+at approximately x=50`), the back-pedal and transition 45 degree reaction
+(thread 757318) and the pass-rush drill (thread 748656). The three-cone drill
+and the short shuttle have no organiser protocol; they use our own
+pre-registered window rule. The extended set does not rest on that claim — it
+is the whole locked list — but the writeup draft said it and has been fixed.
+
+**Timing.** This entry, the plan amendment and `plan/aprime_sets.json` are all
+inside the rev. 4 freeze, which is taken after the Layer A′ implementation is
+in place and **before** the first run on real athlete identities. The freeze
+that carries them is the one the writeup cites.
+
+### 2026-12-20 — Layer A′ is implemented, and the three interpretation choices it needed are declared
+
+**Allowed — §7.2 items 1 and 3: an added layer plus its descriptive outputs.
+No hypothesis, statistic, threshold, decision rule, outcome metric or seed
+changed.**
+
+**What was added.** `src/layer_a_prime.py` (the outcome side, A′-1 and A′-2, and
+a CLI that refuses the repository's data folder without `--confirm-freeze`,
+per plan §10 step 4), `tests/test_layer_a_prime.py` (42 tests), and a module
+isolation check in `src/check_leakage.py` for §8.3.1 rule 1 — the only module
+allowed to open `game_tracking_*.csv` and `player_play.csv` is now asserted,
+not assumed. **109 tests are green.**
+
+**The verdict layer is not reimplemented.** A′ calls Layer A's own
+`analyse_drill`, `family_decisions` and `evaluate_drill`; a parity test checks
+that the verdicts A′ computes are the verdicts Layer A writes out. The
+duplication is the 27 lines that assemble the verdict input, and it exists
+because A′ must not edit `src/layer_a/`.
+
+**Three choices the plan names but does not define. They are now written into
+`plan/aprime_sets.json` — the pre-declared file that is inside the hash set —
+so they are fixed in advance rather than buried in code:**
+
+1. **A′-1's "Combine-derived ranking"** — the mean of the athlete's
+   within-class, within-year standardised drill metrics, over the athletes who
+   took every drill of their position class in that year, so the two rankings
+   share one sample.
+2. **Which seasons the outcome pools** — the primary reading is the athlete's
+   **own** season (`rookie`), the cohort-aligned one; `--outcome-variant all`
+   pools every regular season in the files and enters the writeup only as a
+   labelled sensitivity. "Regular-season plays only" is the plan's wording;
+   which seasons are pooled was not stated, and it is stated now.
+3. **The detection floor** — the (1 − α/2) quantile of |ρ| under the
+   within-class permutation null at the realised n. The plan says the floor is
+   "computed from the observed null distribution" without fixing the null.
+
+**Two facts about the delivered files that the code now records instead of
+assuming.** The game tracking files carry **no `entity_type` column** (their
+headers are `game_id, play_id, nfl_id, time, x, y, s, a, dis, o, dir, event`),
+so the PLAYER filter is a no-op — no ball is tracked in the game files — and
+the report says so. And the game files and `player_play.csv` carry **no season
+marker**, so "regular season" comes from `games.csv` (`season_type == REG`,
+joined on `game_id`).
+
+**What was not done, by design.** No real game-side file was read and no
+Layer A′ number exists yet; the first run on real athlete identities happens
+after the rev.4 freeze is public, on 12/21–12/22.
+
+### 2026-12-20 — the eight writeup artifacts now render, and two of them cannot be computed as pre-declared
+
+**Allowed — §7.2 items 1 and 3: code and descriptive outputs. No statistic,
+threshold, decision rule, hypothesis or outcome metric changed.**
+
+**What was added.** `src/figures/` — a deterministic renderer that produces the
+eight artifacts the plan §6 pre-declares (two Markdown tables, six SVG figures)
+from the **machine-readable** Layer A output (`layer_a_cells.csv`); no Markdown
+table is parsed and no verdict is re-derived. The figures are hand-written SVG
+(standard library only — this machine has no matplotlib, and the frozen code uses
+no third-party library), carry the sample size and the year on their face, and
+write the verdict out in words next to any colour. `tests/test_figures.py`
+checks that all eight are produced, that every SVG parses as XML and names its
+drills, that two runs are byte-identical, that the figures' verdicts equal the
+frozen Layer A verdicts, and that no third-party module is imported.
+**125 tests are green.**
+
+**A fourth interpretation choice, declared like the other three.** A′-1's
+baseline: the pre-declared wording is "the unaffected green drills only", and
+the green set is empty on the delivered data, so that ranking cannot be built;
+the baseline is therefore every drill of the frozen list except the flagged one,
+with the two rankings built on the same athletes. It is now written into
+`plan/aprime_sets.json`.
+
+**Two of the eight artifacts are not computable as pre-declared, and the
+renderer says so instead of faking them.** Artifact 6 is the H2 consequence test
+— the plan pre-registers the estimator `metric ~ year + position class +
+other-green-drill-metrics` with a year × flag interaction, and with **no green
+drill there is no control group and no green-drill covariate**, so the model is
+not fitted. Artifact 7 is the green-drill information/cost ranking, for the same
+reason. Both render as an empty-state panel that states the reason. **This is a
+consequence of the Layer A result, not a defect in the renderer:** the layer's
+own finding is that the flag reaches every drill of the battery, and the
+writeup says so.
+
+**One dependency stated rather than hidden.** The repository has no Layer B
+module, so `src/figures/layer_b.py` is a local implementation of plan §5.6
+(information value) and §5.5 (year-fold LODO stability); the figure labels the
+estimator it used, and the file is the one place to change if the project wants
+a different Layer B.
+
+**One inconsistency fixed.** The writeup framing listed a different set of
+artifacts from plan §6. The plan wins: §6 is the pre-declared list, and the
+framing now matches it.
+### 2026-12-20 — the rev. 4 freeze is taken, and Layer A′ is inside it
+
+**What was frozen.** The rev. 4 freeze was taken at **2026-12-20T12:01:52Z**
+(UTC, from the machine clock). The frozen set is the plan, the locked
+parameters, the drill list, the pre-declared objects of Layer A′, the code, the
+tests, the environment note and this change log; the manifest hash and the file
+count are in `plan/FREEZE.md` and in the commit message of the freeze commit.
+
+**Layer A′ is inside the freeze.** `src/layer_a_prime.py`,
+`tests/test_layer_a_prime.py`, `plan/aprime_sets.json` and `src/figures/` are
+all inside the hashed set, and so are the two entries of `plan/manifest.json`
+that record them. This is deliberate: the A′-1 and A′-2 rules are part of the
+analysis, so the code that implements them and the file that declares them have
+to be in the hash, not beside it.
+
+**Two timestamps in the plan were written with the actual freeze instant.** The
+commitment block and §10 Step 4 both carried the *planned* value
+`2026-12-20T12:00:00Z`; they now carry `2026-12-20T12:01:52Z`, the instant the
+freeze was taken. Nothing else in the plan was touched for this: no hypothesis,
+statistic, threshold, decision rule, outcome metric, cohort, drill list or
+seed changed, and no result entered the plan. The §9.9 reserved clause keeps
+its own date-level statement, which is still true — the freeze is dated
+2026-12-20 and still falls after both earlier public pre-registrations.
+
+**No real-identity computation has been run.** The freeze precedes the
+real-identity run, which is scheduled for 12/21–12/22 and is permitted only
+after this commit is public. The estimator refuses the repository's data folder
+without `--confirm-freeze`, and no Layer A′ number exists yet.
+
+**The competition data is still not in the repository.** `data/` (5.3 GB) and the
+stand-in fixtures are git-ignored, the derived per-athlete audit runs under
+`audits/` are ignored by name, and the freeze hashes code and documents only.
+The data is CC BY-NC 4.0 and is never redistributed; every published number is
+rebuilt from the official CSVs by the code in this set.

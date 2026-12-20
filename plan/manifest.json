@@ -1,12 +1,13 @@
 {
-  "manifest_sha256": "b1a56d3c893e59d7d0b068055c0ae858dbd77e532ce755933b8087929ff80d60",
+  "manifest_sha256": "b22ad1da28e0dc14b09baf15923a4baa34ca4c174672679f8e10bd36e5ff8d3f",
   "manifest_sha256_of": "plan/manifest.sha256",
-  "file_count": 35,
+  "file_count": 47,
   "frozen_paths": [
     "CHANGELOG.md",
     "README.md",
     "audits",
     "plan/analysis_plan.md",
+    "plan/aprime_sets.json",
     "plan/drills.lock.json",
     "plan/environment.md",
     "plan/hypotheses.json",
@@ -19,8 +20,8 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "f6f6201170f82558ecdde57b8edad6dd9635bdb541d77423f2776e80bdfc9ff5",
-      "bytes": 34598
+      "sha256": "ffd249273318bef76e42692f160fa839a2801f922acf067149a83aae981e4079",
+      "bytes": 45558
     },
     {
       "path": "README.md",
@@ -64,8 +65,13 @@
     },
     {
       "path": "plan/analysis_plan.md",
-      "sha256": "c4a39362111275ab78eb0669213a3531ca47a7ef5533d5d13732a19222ea2592",
-      "bytes": 185274
+      "sha256": "e53f30900eba340cf502f72047b7bca12c6f50c12d24e7c63fcd67789a0b75fb",
+      "bytes": 187476
+    },
+    {
+      "path": "plan/aprime_sets.json",
+      "sha256": "4488f482697d366e3b8807eb255e39462824789864f23655f08e0b1798fa64c7",
+      "bytes": 6464
     },
     {
       "path": "plan/drills.lock.json",
@@ -134,8 +140,8 @@
     },
     {
       "path": "src/11_freeze_hash.py",
-      "sha256": "782c188d6e3b13152f9ee767bc7bfc4bd5ad75e441c8077826d5debe99d3db15",
-      "bytes": 7812
+      "sha256": "f44848c9862961f239345f8737e3b279ec35019ad65c8089c2c636bb69414ff7",
+      "bytes": 8108
     },
     {
       "path": "src/12_check_units.py",
@@ -149,13 +155,53 @@
     },
     {
       "path": "src/check_leakage.py",
-      "sha256": "414f22dd7d600287b2489a20b5e73a2eeaafb4ba32b5b61a27bbabe689eccabe",
-      "bytes": 37704
+      "sha256": "902f89f63459c0523802a4176dfe95713abb3326d64a8009b741e1533590d3f8",
+      "bytes": 43210
     },
     {
       "path": "src/fetch_data.sh",
       "sha256": "cf324233bdb9110612e615d6b3d35ce159a53f1e2dfe0377221fb83fa765976d",
       "bytes": 4042
+    },
+    {
+      "path": "src/figures/charts.py",
+      "sha256": "6f468dc87629ba8db79b99d2777ff5a1b5b3df81e5b009e27ff6489945c97c5e",
+      "bytes": 57248
+    },
+    {
+      "path": "src/figures/data.py",
+      "sha256": "0953fc5af57e4972f1aeb7dccc37921f95ec9146e7f48108a2c9bf53ca1bb436",
+      "bytes": 8589
+    },
+    {
+      "path": "src/figures/layer_a_data.py",
+      "sha256": "0c80afe0d7df4151872ef50a7b0dfcd365ca1984d464939688f777f3e7a843bf",
+      "bytes": 13662
+    },
+    {
+      "path": "src/figures/layer_b.py",
+      "sha256": "ecf80dc452578f7dc1c3ecda02487b800a797c245e827acf52b516854df91007",
+      "bytes": 12394
+    },
+    {
+      "path": "src/figures/palette.py",
+      "sha256": "2170df26c05acde11f2b38d3c950bebc8d5a6c12f54ae599b70f41d918377075",
+      "bytes": 3514
+    },
+    {
+      "path": "src/figures/render.py",
+      "sha256": "0691dcd673f7c61ba1b2f5a0b3bd49ef9140a61d42f45283c75eafa318f3907e",
+      "bytes": 9046
+    },
+    {
+      "path": "src/figures/svg.py",
+      "sha256": "8cd31093b89dadd298ab0d20513d33d7266e5a1cb8adbdbe26f873a90f31cfbb",
+      "bytes": 7209
+    },
+    {
+      "path": "src/figures/tables.py",
+      "sha256": "f17d7dfd5233ad7e3b8ef95519f9d99262d3688337b51423ec39297817e110a3",
+      "bytes": 11956
     },
     {
       "path": "src/layer_a/features.py",
@@ -178,6 +224,11 @@
       "bytes": 19314
     },
     {
+      "path": "src/layer_a_prime.py",
+      "sha256": "a4d0a341cc78d801342ccea9574173850e78a32998b5aa26f94908f1a570ea97",
+      "bytes": 60947
+    },
+    {
       "path": "src/nfl_common.py",
       "sha256": "1c44fe667cb6e7870ada5ec34a81d1153d4b9737dd37499d7a79167562a1da2e",
       "bytes": 35278
@@ -188,9 +239,19 @@
       "bytes": 786
     },
     {
+      "path": "tests/test_figures.py",
+      "sha256": "58d4be551122990d418777be369c59fb54130758415f42185b19b0fbcf463c2f",
+      "bytes": 15631
+    },
+    {
       "path": "tests/test_layer_a.py",
       "sha256": "04274b27ce4144e21f5fac1888acef65fba13299f2263822c5d88c27658fe663",
       "bytes": 55385
+    },
+    {
+      "path": "tests/test_layer_a_prime.py",
+      "sha256": "8baa141a93ffbb4fd499d879b6e0f52a14e16bbc802233565199606a985e6a53",
+      "bytes": 38884
     }
   ]
 }

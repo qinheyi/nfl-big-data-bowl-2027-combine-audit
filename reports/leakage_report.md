@@ -109,6 +109,33 @@ This table is the evidence that the submission really uses the player tracking d
 | game_tracking_2024.csv | time | play_id | nfl_id | s | a | — |
 | game_tracking_2025.csv | time | play_id | nfl_id | s | a | — |
 
+## 4b. Module isolation
+
+Plan section 8.3.1, rule 1: the three files that carry game or career information (`game_tracking_*`, `player_play.csv`, `player_career_successes.csv`) may be opened in exactly one module of the analysis, `layer_a_prime.py`, and by no other module of the analysis. The modules of the analysis layer are the ones that compute a number; the audit scripts read the schema and the row counts of the same files to write this audit, and they are listed here rather than left out.
+
+| module | kind | game side files it names | allowed |
+| --- | --- | --- | --- |
+| 01_download.py | other | — | no |
+| 02_profile.py | audit | — | no |
+| 02b_reconcile_row_counts.py | audit | — | no |
+| 03_check_stopwatch.py | other | — | no |
+| 04_check_drill_coverage.py | other | — | no |
+| 05_check_entity_aliases.py | audit | game_tracking, player_career_successes, player_play | no |
+| 06_build_data_dictionary.py | audit | game_tracking | no |
+| 10_shuffle_dry_run.py | audit | game_tracking, player_career_successes, player_play | no |
+| 11_freeze_hash.py | other | — | no |
+| 12_check_units.py | audit | — | no |
+| 13_freeze.py | other | — | no |
+| check_leakage.py | audit | game_tracking, player_career_successes, player_play | no |
+| layer_a/__init__.py | analysis | — | no |
+| layer_a/features.py | analysis | — | no |
+| layer_a/run_layer_a.py | analysis | — | no |
+| layer_a/stats.py | analysis | — | no |
+| layer_a/verdicts.py | analysis | — | no |
+| layer_a_prime.py | analysis | game_tracking, player_career_successes, player_play | yes |
+| nfl_common.py | audit | game_tracking, player_career_successes, player_play | no |
+- [ok] no module of the analysis layer names a game side file except layer_a_prime.py
+
 ## 6. Sources
 
 Every discussion post this project cites, in its canonical form. The short form kaggle.com/general/<id> redirects and is never used.

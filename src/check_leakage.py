@@ -463,12 +463,113 @@ def check_tracking_dependency(files):
     return mapping, present
 
 
+#: The files that carry game or career information. Plan section 8.3.1, rule 1
+#: reserves them to exactly one module of the analysis.
+RESTRICTED_FILE_PATTERNS = ("game_tracking", "player_play", "player_career_successes")
+
+#: The module of the analysis that may open them.
+ISOLATION_ALLOWED_MODULE = "layer_a_prime.py"
+
+#: The modules of the analysis layer. The isolation rule binds them: they are
+#: the modules that compute a number, and a game side file may not enter them
+#: except through the one module the plan names.
+ANALYSIS_LAYER = ("layer_a", "layer_a_prime.py")
+
+#: The audit scripts. They read the schema and the row counts of the game side
+#: files to write this audit, and they compute no statistic from them, so the
+#: rule of the analysis layer does not bind them. They are listed by name so
+#: that a reader can see that they were looked at and why.
+AUDIT_MODULES = (
+    "02_profile.py",
+    "02b_reconcile_row_counts.py",
+    "05_check_entity_aliases.py",
+    "06_build_data_dictionary.py",
+    "10_shuffle_dry_run.py",
+    "12_check_units.py",
+    "check_leakage.py",
+    "nfl_common.py",
+)
+
+
+def check_module_isolation(source_dir):
+    """Check 5: the game side files are opened by one module of the analysis only.
+
+    Plan section 8.3.1, rule 1: the three files that carry game or career
+    information (``game_tracking_*``, ``player_play.csv`` and
+    ``player_career_successes.csv``) may be opened in exactly one module,
+    ``layer_a_prime.py``, and by no other module of the analysis. The check
+    reads the source of every module and reports the ones that name one of
+    those files.
+
+    The scope is the **analysis layer**: the modules that compute a number.
+    The audit scripts read the schema and the row counts of the same files to
+    write this audit, and they are listed with their names so that the reader
+    can see them.
+
+    Returns (findings, rows). A finding is a module of the analysis layer that
+    names one of the restricted files and is not the module the plan allows.
+    """
+    findings = []
+    rows = []
+    for root, _dirs, names in os.walk(source_dir):
+        for name in sorted(names):
+            if not name.endswith(".py"):
+                continue
+            path = os.path.join(root, name)
+            relative = os.path.relpath(path, source_dir).replace(os.sep, "/")
+            try:
+                with open(path, encoding="utf-8") as handle:
+                    source = handle.read()
+            except OSError:
+                continue
+            hits = sorted({pattern for pattern in RESTRICTED_FILE_PATTERNS if pattern in source})
+            if relative.startswith("layer_a/"):
+                kind = "analysis"
+            elif relative == ISOLATION_ALLOWED_MODULE:
+                kind = "analysis"
+            elif relative in AUDIT_MODULES:
+                kind = "audit"
+            else:
+                kind = "other"
+            allowed = relative == ISOLATION_ALLOWED_MODULE
+            rows.append({
+                "module": relative,
+                "kind": kind,
+                "files_named": hits,
+                "allowed": allowed,
+            })
+            if kind == "analysis" and hits and not allowed:
+                findings.append({
+                    "severity": "high",
+                    "kind": "module isolation",
+                    "message": "%s names %s: only %s may open the game side files "
+                               "(plan section 8.3.1, rule 1)"
+                               % (relative, ", ".join(hits), ISOLATION_ALLOWED_MODULE),
+                })
+    rows.sort(key=lambda item: item["module"])
+    return findings, rows
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data-dir", default=None)
     parser.add_argument("--report", default="leakage_report.md")
     parser.add_argument("--statement", default="leakage_statement.md")
+    parser.add_argument(
+        "--isolation-only",
+        action="store_true",
+        help="run the module isolation check alone, without the competition data",
+    )
     args = parser.parse_args()
+
+    if args.isolation_only:
+        findings, rows = check_module_isolation(os.path.join(HERE, "src"))
+        for row in rows:
+            log("%-34s %-10s %s" % (row["module"], row["kind"],
+                                    ", ".join(row["files_named"]) or "—"))
+        for item in findings:
+            log("[%s] %s" % (item["severity"], item["message"]))
+        return 1 if findings else 0
 
     data_dir = resolve_data_dir(args.data_dir)
     if not data_dir:
@@ -481,7 +582,8 @@ def main():
     identity, cross_findings = check_cross_draft_leakage(files)
     forbidden, label_findings = check_label_leakage(files)
     mapping, present = check_tracking_dependency(files)
-    findings = time_findings + cross_findings + label_findings
+    isolation_findings, isolation_rows = check_module_isolation(os.path.join(HERE, "src"))
+    findings = time_findings + cross_findings + label_findings + isolation_findings
 
     lines = ["# Leakage audit — NFL Big Data Bowl 2027", ""]
     lines += fixture_warning(data_dir)
@@ -560,6 +662,23 @@ def main():
                    [[name, info["time"], info["attempt"], info["player"], info["speed"],
                      info["acceleration"], ", ".join(info["velocity"]) or "—"]
                     for name, info in sorted(present.items())])
+
+    lines += ["", "## 4b. Module isolation", "",
+              "Plan section 8.3.1, rule 1: the three files that carry game or career information "
+              "(`game_tracking_*`, `player_play.csv`, `player_career_successes.csv`) may be opened "
+              "in exactly one module of the analysis, `layer_a_prime.py`, and by no other module of "
+              "the analysis. The modules of the analysis layer are the ones that compute a number; "
+              "the audit scripts read the schema and the row counts of the same files to write this "
+              "audit, and they are listed here rather than left out.", ""]
+    lines += table(["module", "kind", "game side files it names", "allowed"],
+                   [[row["module"], row["kind"], ", ".join(row["files_named"]) or "—",
+                     "yes" if row["allowed"] else "no"]
+                    for row in isolation_rows])
+    for item in isolation_findings:
+        lines.append(f"- [{item['severity']}] {item['message']}")
+    if not isolation_findings:
+        lines.append("- [ok] no module of the analysis layer names a game side file except "
+                     "layer_a_prime.py")
 
     high = [item for item in findings if item["severity"] == "high"]
     lines += ["", "## 6. Sources", "",

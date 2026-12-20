@@ -16,3 +16,8 @@ docs/
 # They carry internal decisions and the draft's own open questions; the writeup
 # itself is published separately, at submission time, with the repository link.
 writeup/
+
+# The stand-in data written while implementing Layer A' is scratch: the tests
+# build their own synthetic file set in a temporary folder, so this copy is not
+# needed to reproduce anything and does not belong in the published repository.
+fixtures/aprime/
