@@ -22,6 +22,7 @@ import json
 import os
 import shutil
 import sys
+import zipfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(REPO, "kaggle", "dataset")
@@ -36,6 +37,15 @@ PLAN_FILES = [
     "plan/aprime_sets.json",
     "plan/environment.md",
     "plan/requirements.lock.txt",
+]
+
+ARCHIVE_FILES = [
+    "plan",
+    "src",
+    "tests",
+    "audits",
+    "CHANGELOG.md",
+    "README.md",
 ]
 
 CARD = """# NFL Big Data Bowl 2027 — the pre-registration, as a timestamped artefact
@@ -80,12 +90,56 @@ def main():
     shutil.copytree(os.path.join(REPO, "src"), os.path.join(OUT, "src"),
                     ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
 
-    with open(os.path.join(OUT, "README.md"), "w", encoding="utf-8") as handle:
+    # The test suite and the audit of the verdict engine are part of the frozen
+    # set, so the dataset carries them: the manifest check of the frozen set
+    # only passes when every file of it is here, and a reader who wants to
+    # recompute the manifest needs them.  The derived files of the audit --
+    # the ones whose name starts with an underscore -- stay out: they are built
+    # from the competition data, which is never redistributed.
+    shutil.copytree(os.path.join(REPO, "tests"), os.path.join(OUT, "tests"),
+                    ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    shutil.copytree(os.path.join(REPO, "audits"), os.path.join(OUT, "audits"),
+                    ignore=lambda directory, names: [
+                        name for name in names
+                        if name.startswith("_") or name in ("__pycache__", ".DS_Store")
+                    ])
+
+    # The card of the dataset is the frozen README.md of the repository, byte
+    # for byte: the manifest check of the frozen set only passes when every
+    # file of it is here, and the README is one of them. The card text of the
+    # dataset is written beside it as DATASET_CARD.md, which is not part of the
+    # frozen set and does not disturb the manifest.
+    shutil.copy2(os.path.join(REPO, "README.md"), os.path.join(OUT, "README.md"))
+    with open(os.path.join(OUT, "DATASET_CARD.md"), "w", encoding="utf-8") as handle:
         handle.write(CARD)
+
+    # The frozen set goes into the dataset as one archive. The upload of this
+    # network is the flakiest step of the whole project -- one file per upload
+    # meant dozens of resumable uploads, each of which can stall -- and
+    # Kaggle opens a zip of a dataset into the layout it holds, so one archive
+    # of the frozen set arrives as the frozen set, with the paths the manifest
+    # names. The archive holds the repository root as its base.
+    archive = os.path.join(OUT, "preregistration.zip")
+    with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as bundle:
+        for name in ARCHIVE_FILES:
+            source = os.path.join(OUT, name)
+            if os.path.isdir(source):
+                for directory, _dirs, files in os.walk(source):
+                    for entry in sorted(files):
+                        path = os.path.join(directory, entry)
+                        bundle.write(path, os.path.relpath(path, OUT))
+            else:
+                bundle.write(source, name)
+    for name in ARCHIVE_FILES:
+        target = os.path.join(OUT, name)
+        if os.path.isdir(target):
+            shutil.rmtree(target)
+        else:
+            os.remove(target)
 
     metadata = {
         "title": "NFL Big Data Bowl 2027 — the pre-registration of a Combine measurement audit",
-        "id": "qinheyi/nfl-big-data-bowl-2027-pre-registration",
+        "id": "qinheyieason/nfl-big-data-bowl-2027-pre-registration",
         "licenses": [{"name": "MIT"}],
         "keywords": ["nfl", "combine", "tracking", "measurement", "preregistration"],
         "subtitle": "The frozen analysis plan, its manifest and the code that produced the numbers",
